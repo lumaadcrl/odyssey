@@ -406,7 +406,7 @@ design and policy content, it does not directly provide:
 External links and third-party map or travel services may be referenced,
 but those services are independently operated.
 
-## 13. Technology Stack and Suggested Project Structure
+## 13. Technology Stack and Project Structure
 
 Odyssey is being developed with **vanilla HTML, CSS, and JavaScript**.
 The project does not require React, Laravel, Tailwind CSS, or another
@@ -419,39 +419,45 @@ responsive behavior.
 behavior, destination filtering or search, map interactions, and
 contact-form validation.
 
-The following is a suggested folder structure for a multi-page vanilla
-front-end project. It can be adjusted to match the existing repository:
+The project uses the following folder structure:
 
 ```
 odyssey/
-├── index.html
-├── destinations.html
-├── about.html
-├── contact.html
-├── explore-map.html
-│
-├── destination/
-│   └── basilica-minore-del-santo-nino.html
 │
 ├── pages/
-│   ├── privacy-policy.html
-│   └── terms-of-service.html
+│   ├── index.html
+│   ├── destinations.html
+│   ├── about.html
+│   ├── contact.html
+│   ├── explore-map.html
+│   │
+│   ├── destination/
+│   │   └── basilica-minore-del-santo-nino.html
+│   │
+|   | 
+│   └── documents/
+│       ├── privacy-policy.html
+│       └── terms-of-service.html
 │
 ├── assets/
 │   ├── images/
-│   └── icons/
+│   ├── icons/
+│   └── fonts/
 │
 ├── css/
 │   ├── style.css
 │   ├── responsive.css
 │   └── design-tokens.css
 │
-└── js/
-    ├── main.js
-    ├── navigation.js
-    ├── destinations.js
-    ├── map.js
-    └── contact.js
+├── js/
+│   ├── main.js
+│   ├── navigation.js
+│   ├── destinations.js
+│   ├── map.js
+│   └── contact.js
+│
+├── README.md
+└── DESIGN_SYSTEM.md
 ```
 
 **Implementation notes**
