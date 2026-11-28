@@ -1,18 +1,20 @@
+
 @import url("./design-tokens.css");
 
-/* Your main styles below */
+/* GENERAL */
 body {
     background-color: var(--color-page-background);
     color: var(--color-text-on-dark);
     font-family: var(--font-interface);
     padding-top: 1.5rem;
-    padding-left: 3.5rem;
-    padding-right: 4.5rem;
+    margin: 0;
 }
 
 /* HEADER */
 header {
     width: 100%;
+    padding: 0 4.5rem;
+    box-sizing: border-box;
 }
 
 /* NAVIGATION */
@@ -49,16 +51,15 @@ nav {
     align-items: center;
     gap: 10px;
     background-color: var(--color-sand);
-    color: var(--color-deep-ocean);
+    color: var(--color-text-primary);
     padding: 12px 18px;
     border-radius: 30px;
     box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.15);
     transition: transform 200ms ease;
 }
 
-/* EXPLORE MAP BUTTON HOVER */
 .navlinks .explore-map-btn:hover {
-    color: var(--color-deep-ocean);
+    color: var(--color-text-primary);
     transform: scale(1.05);
 }
 
@@ -93,4 +94,154 @@ nav {
     font-size: var(--text-heading-md);
 }
 
-/* FOOTER */
+/* MAIN */
+main {
+    padding: 0 4.5rem;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    width: 100%;
+    background-color: var(--color-footer-background);
+    color: var(--color-text-on-dark);
+    font-family: var(--font-interface);
+}
+
+/* MAIN CONTAINER */
+footer > div {
+    padding: 50px 5rem;
+}
+
+/* TOP SECTION */
+footer > div > div:first-child {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 75px;
+}
+
+/* BRAND SECTION */
+footer > div > div:first-child > div:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* BRAND LOGO AND NAME */
+footer a:has(.brand-logo) {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--color-text-on-dark);
+}
+
+footer .brand-logo {
+    display: block;
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    flex-shrink: 0;
+    filter: brightness(0) invert(1);
+}
+
+footer h2 {
+    margin: 0;
+    font-family: var(--font-editorial);
+    font-size: var(--text-wordmark);
+    font-weight: 700;
+}
+
+/* BRAND DESCRIPTION */
+footer > div > div:first-child > div:first-child > span {
+    max-width: 350px;
+    margin-top: 10px;
+    font-family: var(--font-interface);
+    font-size: var(--text-detail);
+    line-height: 1.8;
+    text-transform: uppercase;
+}
+
+/* SOCIAL MEDIA */
+footer > div > div:first-child > div:first-child > div {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 32px;
+}
+
+footer > div > div:first-child > div:first-child > div i {
+    font-size: 20px;
+    cursor: pointer;
+    transition: color 200ms ease, transform 200ms ease;
+}
+
+footer > div > div:first-child > div:first-child > div i:hover {
+    color: var(--color-sand);
+    transform: translateY(-3px);
+}
+
+/* FOOTER NAVIGATION COLUMNS */
+footer > div > div:first-child > div:nth-child(2) {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+}
+
+/* NAVIGATION HEADINGS */
+footer h3 {
+    margin: 0 0 12px;
+    font-family: var(--font-editorial);
+    font-size: var(--text-navigation);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* NAVIGATION LINKS */
+footer > div > div:first-child > div:nth-child(2) > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+footer > div > div:first-child > div:nth-child(2) a {
+    color: var(--color-text-on-dark);
+    font-family: var(--font-interface);
+    font-size: var(--text-lead-sm);
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 200ms ease;
+}
+
+footer > div > div:first-child > div:nth-child(2) a:hover {
+    color: var(--color-sand);
+}
+
+/* DIVIDER */
+footer hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid var(--color-mist);
+    opacity: 0.7;
+    margin: 0;
+}
+
+/* BOTTOM SECTION */
+footer > div > div:last-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 35px;
+}
+
+/* COPYRIGHT AND TAGLINE */
+footer > div > div:last-child span {
+    font-family: var(--font-editorial);
+    font-size: var(--text-detail);
+    text-transform: uppercase;
+}
