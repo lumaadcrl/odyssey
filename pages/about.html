@@ -1,632 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Odyssey</title>
-    <link rel="icon" href="../assets/icon/brand-icon.svg" type="image/svg+xml">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bona+Nova:wght@400;700&family=Arsenal+SC:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Boxicons -->
-    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
-    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
-    <style>
-        :root {
-            --color-ocean: #0C3A5C;
-            --color-deep-ocean: #082940;
-            --color-mist: #DDEBF2;
-            --color-sand: #F2A65A;
-            --color-white: #FFFFFF;
-            --color-neutral: #D9D9D9;
-            --color-plum: #807383;
-            --font-editorial: "Bona Nova", Georgia, serif;
-            --font-interface: "Arsenal SC", Arial, sans-serif;
-        }
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            font-family: var(--font-interface);
-            background: var(--color-ocean);
-            color: var(--color-mist);
-            line-height: 1.7;
-        }
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-        img {
-            max-width: 100%;
-            display: block;
-        }
-        /* HEADER */
-        header {
-            width: 100%;
-            background: var(--color-deep-ocean);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-        nav {
-            max-width: 1250px;
-            margin: auto;
-            padding: 18px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 25px;
-        }
-        .logo a {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .logo img {
-            width: 42px;
-            height: 42px;
-        }
-        .logo h2 {
-            font-family: var(--font-editorial);
-            font-size: 28px;
-            color: var(--color-white);
-            letter-spacing: 2px;
-        }
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 30px;
-        }
-        .nav-links a {
-            font-size: 16px;
-            color: var(--color-mist);
-            transition: 0.3s;
-        }
-        .nav-links a:hover,
-        .nav-links a.active {
-            color: var(--color-sand);
-        }
-        .nav-links .explore-btn {
-            background: var(--color-sand);
-            color: var(--color-deep-ocean);
-            padding: 11px 20px;
-            border-radius: 4px;
-            font-weight: bold;
-        }
-        .nav-links .explore-btn:hover {
-            background: var(--color-white);
-            color: var(--color-deep-ocean);
-        }
-        /* HERO SECTION */
-        .hero {
-            min-height: 520px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 100px 8%;
-            background:
-                linear-gradient(rgba(8, 41, 64, 0.78), rgba(8, 41, 64, 0.85)),
-                url("https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1800&q=85");
-            background-position: center;
-            background-size: cover;
-        }
-        .hero-content {
-            max-width: 850px;
-        }
-        .eyebrow {
-            color: var(--color-sand);
-            text-transform: uppercase;
-            letter-spacing: 4px;
-            font-size: 14px;
-            font-weight: bold;
-        }
-        .hero h1 {
-            font-family: var(--font-editorial);
-            font-size: clamp(45px, 7vw, 76px);
-            line-height: 1.15;
-            color: var(--color-white);
-            margin: 20px 0;
-        }
-        .hero h1 span {
-            color: var(--color-sand);
-        }
-        .hero p {
-            font-size: 19px;
-            max-width: 700px;
-            margin: auto;
-            color: var(--color-mist);
-        }
-        /* GENERAL SECTIONS */
-        section {
-            padding: 90px 8%;
-        }
-        .section-container {
-            max-width: 1150px;
-            margin: auto;
-        }
-        .section-title {
-            font-family: var(--font-editorial);
-            font-size: clamp(34px, 5vw, 48px);
-            line-height: 1.2;
-            color: var(--color-white);
-            margin-bottom: 20px;
-        }
-        .section-title span {
-            color: var(--color-sand);
-        }
-        .section-description {
-            font-size: 18px;
-            color: var(--color-mist);
-        }
-        /* INTRODUCTION */
-        .intro {
-            background: var(--color-ocean);
-        }
-        .intro-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: center;
-        }
-        .intro-image img {
-            width: 100%;
-            height: 420px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-        .intro-text p {
-            margin-bottom: 18px;
-        }
-        .intro-text .eyebrow {
-            display: block;
-            margin-bottom: 15px;
-        }
-        /* MISSION AND VISION */
-        .mission {
-            background: var(--color-deep-ocean);
-        }
-        .mission-header {
-            text-align: center;
-            max-width: 750px;
-            margin: 0 auto 50px;
-        }
-        .mission-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-        }
-        .mission-card {
-            padding: 40px;
-            border: 1px solid rgba(221, 235, 242, 0.2);
-            border-radius: 8px;
-            background: rgba(221, 235, 242, 0.05);
-            transition: 0.3s;
-        }
-        .mission-card:hover {
-            transform: translateY(-7px);
-            border-color: var(--color-sand);
-        }
-        .mission-card i {
-            font-size: 42px;
-            color: var(--color-sand);
-            margin-bottom: 20px;
-        }
-        .mission-card h3 {
-            font-family: var(--font-editorial);
-            font-size: 30px;
-            color: var(--color-white);
-            margin-bottom: 15px;
-        }
-        .mission-card p {
-            color: var(--color-mist);
-        }
-        /* WHAT WE OFFER */
-        .offer {
-            background: var(--color-ocean);
-        }
-        .offer-header {
-            text-align: center;
-            max-width: 750px;
-            margin: 0 auto 45px;
-        }
-        .offer-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
-        }
-        .offer-card {
-            background: var(--color-deep-ocean);
-            padding: 35px 25px;
-            border-radius: 8px;
-            text-align: center;
-            border-bottom: 3px solid transparent;
-            transition: 0.3s;
-        }
-        .offer-card:hover {
-            transform: translateY(-7px);
-            border-color: var(--color-sand);
-        }
-        .offer-card i {
-            font-size: 45px;
-            color: var(--color-sand);
-            margin-bottom: 18px;
-        }
-        .offer-card h3 {
-            font-family: var(--font-editorial);
-            font-size: 23px;
-            color: var(--color-white);
-            margin-bottom: 12px;
-        }
-        .offer-card p {
-            font-size: 16px;
-            color: var(--color-mist);
-        }
-        /* BRAND VALUES */
-        .values {
-            background: var(--color-deep-ocean);
-            text-align: center;
-        }
-        .values-content {
-            max-width: 850px;
-            margin: auto;
-        }
-        .values-content p {
-            font-size: 19px;
-            margin-top: 20px;
-        }
-        .value-tags {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-            margin-top: 35px;
-        }
-        .value-tags span {
-            border: 1px solid var(--color-sand);
-            color: var(--color-sand);
-            padding: 10px 22px;
-            border-radius: 30px;
-            font-size: 15px;
-        }
-        /* CTA */
-        .cta {
-            background: var(--color-ocean);
-            text-align: center;
-        }
-        .cta-box {
-            max-width: 900px;
-            margin: auto;
-            padding: 65px 30px;
-            background: var(--color-deep-ocean);
-            border-radius: 10px;
-            border: 1px solid rgba(221, 235, 242, 0.15);
-        }
-        .cta h2 {
-            font-family: var(--font-editorial);
-            font-size: clamp(35px, 5vw, 48px);
-            color: var(--color-white);
-            margin-bottom: 18px;
-        }
-        .cta p {
-            margin-bottom: 30px;
-            font-size: 18px;
-        }
-        .cta-btn {
-            display: inline-block;
-            padding: 14px 28px;
-            background: var(--color-sand);
-            color: var(--color-deep-ocean);
-            border-radius: 4px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-        .cta-btn:hover {
-            background: var(--color-white);
-            transform: translateY(-3px);
-        }
-        /* FOOTER */
-        footer {
-            background: var(--color-deep-ocean);
-            padding: 65px 8% 25px;
-        }
-        .footer-container {
-            max-width: 1150px;
-            margin: auto;
-        }
-        .footer-top {
-            display: grid;
-            grid-template-columns: 1.5fr 1fr;
-            gap: 70px;
-            padding-bottom: 45px;
-        }
-        .footer-brand a {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 18px;
-        }
-        .footer-brand img {
-            width: 42px;
-            height: 42px;
-        }
-        .footer-brand h2 {
-            font-family: var(--font-editorial);
-            font-size: 28px;
-            letter-spacing: 2px;
-            color: var(--color-white);
-        }
-        .footer-brand > span {
-            display: block;
-            max-width: 400px;
-            color: var(--color-mist);
-            margin-bottom: 20px;
-        }
-        .social-links {
-            display: flex;
-            gap: 18px;
-        }
-        .social-links a {
-            font-size: 25px;
-            color: var(--color-sand);
-            transition: 0.3s;
-        }
-        .social-links a:hover {
-            color: var(--color-white);
-        }
-        .footer-links {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 35px;
-        }
-        .footer-links h3 {
-            font-family: var(--font-editorial);
-            color: var(--color-white);
-            font-size: 23px;
-            margin-bottom: 18px;
-        }
-        .footer-links a {
-            display: block;
-            color: var(--color-mist);
-            margin-bottom: 12px;
-            font-size: 15px;
-            transition: 0.3s;
-        }
-        .footer-links a:hover {
-            color: var(--color-sand);
-        }
-        footer hr {
-            border: none;
-            border-top: 1px solid rgba(221, 235, 242, 0.2);
-            margin-bottom: 22px;
-        }
-        .footer-bottom {
-            display: flex;
-            justify-content: space-between;
-            gap: 15px;
-            flex-wrap: wrap;
-            font-size: 14px;
-            color: var(--color-mist);
-        }
-        /* RESPONSIVE DESIGN */
-        @media (max-width: 900px) {
-            .nav-links {
-                gap: 15px;
-            }
-            .intro-grid {
-                gap: 30px;
-            }
-            .offer-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-        @media (max-width: 700px) {
-            nav {
-                flex-direction: column;
-            }
-            .nav-links {
-                justify-content: center;
-                flex-wrap: wrap;
-                gap: 12px 20px;
-            }
-            .nav-links a {
-                font-size: 14px;
-            }
-            .hero {
-                min-height: 450px;
-                padding: 75px 6%;
-            }
-            section {
-                padding: 65px 6%;
-            }
-            .intro-grid {
-                grid-template-columns: 1fr;
-            }
-            .intro-image {
-                order: -1;
-            }
-            .intro-image img {
-                height: 300px;
-            }
-            .mission-grid {
-                grid-template-columns: 1fr;
-            }
-            .offer-grid {
-                grid-template-columns: 1fr;
-            }
-            .footer-top {
-                grid-template-columns: 1fr;
-                gap: 40px;
-            }
-            .footer-bottom {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-        @media (max-width: 400px) {
-            .logo h2 {
-                font-size: 23px;
-            }
-            .nav-links {
-                gap: 10px 14px;
-            }
-            .footer-links {
-                gap: 20px;
-            }
-        }
-    </style>
-</head>
-<body>
-    <!-- HEADER -->
-    <header>
-        <nav>
-            <!-- LEFT SIDE: LOGO -->
-            <div class="logo">
-                <a href="index.html" aria-label="Odyssey Home">
-                    <img src="../assets/icon/brand-icon.svg"
-                         alt="Odyssey logo">
-                    <h2>ODYSSEY</h2>
-                </a>
-            </div>
-            <!-- RIGHT SIDE: NAVIGATION -->
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="destinations.html">Destinations</a>
-                <a href="about.html" class="active"aria-current="page">About</a>
-                <a href="contact.html">Contact Us</a>
-                <a href="destinations.html" class="explore-btn">
-                    Explore Map
-                    <i class="bx bx-arrow-up-right-stroke"></i>
-                </a>
-            </div>
-        </nav>
-    </header>
-    <!-- HERO SECTION -->
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <span class="eyebrow">
-                    About Odyssey
-                </span>
-                <h1>
-                    Discover the Story Behind
-                    <span>Odyssey</span>
-                </h1>
-                <p>
-                    Discover More. Explore Beyond.
-                    Your guide to discovering Cebu's remarkable
-                    destinations, hidden gems, and unforgettable
-                    experiences.
-                </p>
-            </div>
-        </section>
-        <!-- INTRODUCTION SECTION -->
-        <section class="intro">
-            <div class="section-container intro-grid">
-                <div class="intro-text">
-                    <span class="eyebrow">
-                        Who We Are
-                    </span>
-                    <h2 class="section-title">
-                        Welcome to <span>Odyssey</span>
-                    </h2>
-                    <p class="section-description">
-                        Odyssey is a tourism discovery and
-                        destination-guide website focused on
-                        Cebu, Philippines.
-                    </p>
-                    <br>
-                    <p>
-                        We created Odyssey to help visitors
-                        discover the beauty of Cebu, from its
-                        beautiful beaches and waterfalls to its
-                        historical landmarks and cultural heritage.
-                    </p>
-                    <p>
-                        Our website brings destination stories,
-                        categorized browsing, and map-based
-                        exploration into one place.
-                    </p>
-                    <p>
-                        Whether you are a tourist planning your
-                        next adventure or a local resident looking
-                        for new places to visit, Odyssey is here
-                        to inspire your journey.
-                    </p>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About | Odyssey</title>
+        <link rel="icon" href="/assets/icon/brand-icon.svg" type="svg" media="screen">
+        <!-- Basic Icons -->
+        <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+        <!-- Filled Icons -->
+        <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+        <!-- Brand Icons -->
+        <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+        <!-- Basic Icons -->
+        <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">=
+        <!-- Brand Icons -->
+        <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+    </head>
+    <body>
+
+        <!-- HEADER -->
+        <header class="">
+            <nav class="">
+                <!-- LEFT SIDE -->
+                <div class="">
+                    <a href="/pages/index.html" aria-roledescription="index-link" target="_self" aria-label="default-index" rel="noopener noreferrer" title="go to home">
+                        <img src="/assets/icon/brand-icon.svg" alt="brand-logo" loading="lazy"/>
+                        <h2>ODYSSEY</h2>
+                    </a>
+                </div> 
+                <!-- RIGHT SIDE -->
+                <div class="">           
+                    <a href="/pages/index.html" aria-label="header-navlinks" target="_self"
+                       rel="noopener noreferrer" title="go to home"
+                    >Home</a>
+                    <a href="/pages/destinations.html" aria-label="header-navlinks" target="_self"
+                       rel="noopener noreferrer" title="go to destinations"
+                    >Destinations</a>
+                    <a href="/pages/about.html" aria-label="header-navlinks" target="_self"
+                       rel="noopener noreferrer" title="go to about"
+                    >About</a>
+                    <a href="/pages/contact.html" aria-label="header-navlinks" target="_self"
+                       rel="noopener noreferrer" title="go to contact"
+                    >Contact Us</a>
+                    <a href="/pages/destinations.html" aria-label="button-links" target="_self"
+                       rel="noopener noreferrer" title="go to destination"
+                    >Explore Map
+                    <i class="bxf bx-arrow-up-right-stroke" ></i>
+                    </a>
                 </div>
-                <div class="intro-image">
-                    <img
-                        src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=85"
-                        alt="Beautiful tropical island landscape in the Philippines"
-                        loading="lazy">
-                </div>
-            </div>
-        </section>
-        <!-- MISSION AND VISION -->
-        <section class="mission">
-            <div class="section-container">
-                <div class="mission-header">
-                    <span class="eyebrow">
-                        Our Purpose
-                    </span>
-                    <h2 class="section-title">
-                        Our Mission & <span>Vision</span>
-                    </h2>
-                    <p class="section-description">
-                        Everything we do is inspired by our love
-                        for exploration, culture, and discovery.             
-                    </p>
-                </div>
-                <div class="mission-grid">
-                    <!-- MISSION -->
-                    <div class="mission-card">
-                        <i class="bx bx-compass"></i>
-                        <h3>Our Mission</h3>
-                        <p>
-                            Our mission is to make discovering
-                            Cebu easier and more enjoyable by
-                            providing helpful destination
-                            information, travel inspiration,
-                            and accessible exploration tools.
-                        </p>
+            </nav>
+        </header> 
+        
+        <!-- FOOTER -->
+        <footer>
+            <div>
+                <!-- TOP -->
+                <div>
+                    <!-- RIGHT -->
+                    <div>
+                        <a href="/pages/index.html" aria-roledescription="index-link" target="_self" aria-label="default-index" rel="noopener noreferrer" title="go to home">
+                            <img src="/assets/icon/brand-icon.svg" alt="brand-logo" loading="lazy"/>
+                            <h2>ODYSSEY</h2>
+                        </a>
+                        <span>
+                            Your Guide to Discover Cebu's Remarkale Destinations, Hidden Gems, and Unforgettable Experiences.
+                        </span>
+                        <div>
+                            <i class="bxl bx-facebook"></i>
+                            <i class="bxl bx-instagram"></i>
+                        </div>
                     </div>
-                    <!-- VISION -->
-                    <div class="mission-card">
-                        <i class="bx bx-globe"></i>
-                        <h3>Our Vision</h3>
-                        <p>
-                            Our vision is to become a helpful
-                            digital guide that inspires people
-                            to explore Cebu's natural beauty,
-                            appreciate its cultural heritage,
-                            and discover places beyond the
-                            usual tourist destinations.
-                        </p>
+                    <!--  LEFT NAVIGATIONS -->
+                    <div>
+                        <div>
+                            <h3>Explore</h3>
+                            <a href="/pages/destinations.html" aria-label="footer-navlinks" 
+                                    title="go to destinations" rel="noopener noreferrer" target="_self"
+                                >Destinations</a>
+                            <a href="/pages/destinations.html" aria-label="footer-navlinks" 
+                                    title="go to destinations" rel="noopener noreferrer" target="_self"
+                                >Categories</a>
+                            <a href="/pages/destinations.html" aria-label="footer-navlinks" 
+                                    title="go to destinations" rel="noopener noreferrer" target="_self"
+                                >Travel Guides</a>
+                            <a href="/pages/destinations.html" aria-label="footer-navlinks" 
+                                    title="go to destinations" rel="noopener noreferrer" target="_self"
+                                >Interactive Map</a>
+                        </div>
+                        <div>
+                            <h3>Support</h3>
+                            <a href="/pages/about.html" aria-label="footer-navlinks" 
+                                    title="go to about" rel="noopener noreferrer" target="_self"
+                                >About</a>
+                            <a href="/pages/contact.html" aria-label="footer-navlinks" 
+                                    title="go to contact us" rel="noopener noreferrer" target="_self"
+                                >Contact Us</a>
+                            <a href="/pages/documents/privacy-policy.html" aria-label="footer-navlinks" 
+                                    title="go to privacy policy" rel="noopener noreferrer" target="_self"
+                                >Privacy Policy</a>
+                            <a href="/pages/documents/terms-of-service.html" aria-label="footer-navlinks" 
+                                    title="go to terms of service" rel="noopener noreferrer" target="_self"
+                                >Terms of Service</a>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
-        <!-- WHAT WE OFFER -->
-        <section class="offer">
-            <div class="section-container">
-                <div class="offer-header">
-                    <span class="eyebrow">
-                        Explore With Us
-                    </span>
-                    <h2 class="section-title">
-                        What You Can <span>Discover</span>
-                    </h2>
-                    <p class="section-description">
-                        Find inspiration and explore different
-                        experiences that make Cebu special.
-                    </p>
+                <hr/>
+                <div>
+                    <span>&copy; 2026 Odyssey. All Rights Reserved.</span>
+                    <span>Made for Curios. Inspired by the Journey.</span>
                 </div>
-                <div class="offer-grid">
-                    <!-- CARD 1 -->
-                    <div class="
+            </div>
+        </footer>
+    </body>
+</html>
