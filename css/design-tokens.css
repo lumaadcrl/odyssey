@@ -1,0 +1,56 @@
+:root {
+
+  /* Primitive palette */
+  --color-ocean: #0C3A5C;
+  --color-deep-ocean: #082940;
+  --color-mist: #DDEBF2;
+  --color-sand: #F2A65A;
+  --color-white: #FFFFFF;
+  --color-neutral: #D9D9D9;
+  --color-plum-tint: #807383;
+
+  /* Semantic usage aliases */
+  --color-page-background: var(--color-ocean);
+  --color-footer-background: var(--color-deep-ocean);
+  --color-text-primary: var(--color-deep-ocean);
+  --color-text-on-dark: var(--color-mist);
+  --color-text-on-light: var(--color-deep-ocean);
+  --color-action: var(--color-sand);
+  --color-surface-light: var(--color-white);
+  --color-overlay: var(--color-neutral);
+  --color-accent-subtle: var(--color-plum-tint);
+
+    /* Fonts */
+  --font-editorial: "Bona Nova", Georgia, serif;
+  --font-interface: "Arsenal SC", Arial, sans-serif;
+
+  /* Bona Nova */
+  --text-display-xl: 128px;
+  --text-display-lg: 64px;
+  --text-display-md: 54px;
+  --text-heading-xl: 44px;
+  --text-heading-lg: 42px;
+  --text-heading-md: 35px;
+  --text-heading-sm: 32px;
+  --text-heading-xs: 24px;
+  --text-wordmark: 34px;
+  --text-editorial-body: 18px;
+  --text-legal: 12px;
+  --text-label-editorial: 12px;
+
+  /* Arsenal SC */
+  --text-section-lg: 34px;
+  --text-lead-lg: 32px;
+  --text-lead-md: 24px;
+  --text-navigation: 24px;
+  --text-card-title: 22px;
+  --text-lead-sm: 22px;
+  --text-body: 18px;
+  --text-label-lg: 18px;
+  --text-caption: 16px;
+  --text-label-sm: 16px;
+  --text-detail: 12px;
+
+
+
+}
