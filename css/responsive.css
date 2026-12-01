@@ -1,0 +1,84 @@
+/* Desktop design = 1440px. Everything below adapts the same layout. */
+@media (max-width:1280px){
+  :root{--text-display-xl:104px;--text-display-lg:54px;--text-display-md:46px}
+  .nav-links{gap:32px;font-size:22px}
+  .hero-intro{grid-template-columns:150px 480px minmax(0,1fr)}
+  .hero-intro p{padding-left:40px}
+  .foot{grid-template-columns:1.6fr 1fr 1fr}
+  .journey{gap:48px}
+  .travel{height:auto}
+  .tbig{min-height:760px}.tcol{grid-auto-rows:240px;grid-template-rows:none}
+}
+@media (max-width:1024px){
+  :root{--text-display-xl:84px;--text-display-lg:46px;--text-display-md:40px;--text-heading-xl:38px;--text-heading-lg:34px;--text-heading-md:30px}
+  .nav-links{gap:22px;font-size:19px}.nav-links .btn{font-size:17px;padding:11px 16px}
+  .hero-title{margin-top:56px}
+  .hero-intro{grid-template-columns:1fr;gap:22px;margin-top:56px}.hero-intro p{padding-left:0;max-width:560px}
+  .hero-cards{grid-template-columns:1fr 1fr;margin-top:64px}
+  .hc,.hc.tall{height:300px}.hc.wide{grid-column:1/-1;height:300px}
+  .sec-pop{padding-top:110px}
+  .sec-head{grid-template-columns:1fr}.sec-head h2{max-width:none}
+  .feature{height:380px}
+  .travel{grid-template-columns:1fr;margin-top:100px}.tbig{min-height:620px}.tcol{grid-auto-rows:220px}
+  .journey{grid-template-columns:1fr;margin-top:100px}.jbig{min-height:760px}
+  .jside{display:grid;grid-template-columns:1fr 285px;gap:30px;align-items:start}
+  .jside .label{grid-column:1/-1;text-align:left}.jside p{margin-top:0}.jside img{margin-top:0}
+  .basilica{grid-template-columns:1fr;gap:56px;margin-top:100px}.basilica h2{margin-top:44px;max-width:none}.basilica .sub{margin-top:44px}
+  .dest-hero{grid-template-columns:1fr}
+  .dgrid{grid-template-columns:repeat(2,1fr)}
+  #map{height:520px}
+  .about-top,.story-grid{grid-template-columns:1fr}
+  .contact-top{grid-template-columns:1fr}.infos{margin-top:40px}
+  .faq-grid{grid-template-columns:1fr}
+  .legal{grid-template-columns:1fr;padding-left:0;gap:30px}
+  .toc{position:static;grid-template-columns:1fr 1fr;column-gap:30px}
+  .map-layout{grid-template-columns:1fr;gap:18px}.map-list{max-height:276px;padding-right:6px}
+  .d-layout{grid-template-columns:1fr;gap:34px;padding-top:44px}
+  .d-aside{position:static}
+  .foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1;margin-bottom:40px}
+}
+@media (max-width:768px){
+  :root{--text-display-xl:clamp(46px,14vw,72px);--text-display-lg:clamp(34px,9.5vw,44px);--text-display-md:clamp(30px,8.5vw,38px);--text-heading-xl:32px;--text-heading-lg:28px;--text-heading-md:26px;--text-wordmark:28px}
+  body.menu-open{overflow:hidden}
+  .container{width:calc(100% - 48px)}
+  .site-header{padding:20px 0}
+  .brand-icon{width:42px;height:42px}
+  .nav-toggle{display:block;position:relative;z-index:70}
+  .nav-links{position:fixed;inset:0 0 auto 0;width:100%;max-height:calc(100vh - 20px);overflow-y:auto;background:var(--color-deep-ocean);flex-direction:column;align-items:center;text-align:center;padding:96px 30px 34px;gap:22px;font-size:24px;transform:translateY(-105%);transition:transform .3s;z-index:60;box-shadow:none}
+  .nav-links.open{transform:none;box-shadow:0 24px 40px rgba(0,0,0,.45)}
+  .nav-links .btn{margin:0;font-size:18px}
+  .hero-cards{grid-template-columns:1fr}.hc,.hc.tall,.hc.wide{height:260px;grid-column:auto}
+  .hc.glass-card{height:auto;min-height:230px}
+  .feature{height:300px;margin-top:40px}
+  .feature-meta{flex-direction:column;align-items:flex-start}
+  .tbig{min-height:560px;padding:60px 26px 30px}.tbig .ph{font-size:38px}
+  .tsmall{padding:0 22px}
+  .jbig{min-height:620px;padding:30px 26px}.jbig h2{margin-top:60px}
+  .jside{grid-template-columns:1fr}.jside img{max-width:285px}
+  .basilica{padding-bottom:80px}.pair{grid-template-columns:1fr}.pair img{height:300px}
+  .dest-hero{margin-top:40px}
+  .dgrid{grid-template-columns:1fr;gap:40px}
+  .spot-card__actions{grid-template-columns:1fr}
+  .pagination{flex-wrap:wrap;gap:6px}
+  .page-btn{min-width:36px;height:36px;padding:0 9px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;padding:4px 2px 14px;gap:14px}.chip{white-space:nowrap;flex:none}
+  .searchbar{margin-top:36px}
+  .discover,.mapsec{margin-top:70px}
+  #map{height:420px;border-radius:28px}
+  .cta{padding:44px 22px}.cta-wrap{padding-bottom:80px}
+  .page-title{padding-left:0;margin-top:36px}
+  .story h2{padding-left:0}.story-grid h3{padding-left:0}
+  .mv{grid-template-columns:1fr;padding:34px 26px}.mv article,.mv article+article{padding:0;border:0}.mv article+article{margin-top:20px;padding-top:30px;border-top:1px solid var(--color-mist)}
+  .better{margin-top:70px}.fgrid{grid-template-columns:1fr;padding-right:0}
+  .form{padding:24px 18px}.form .two{grid-template-columns:1fr}
+  .banner{height:220px;border-radius:28px;margin-top:70px}.together{margin-bottom:90px}
+  .qa{min-height:0}.qa-toggle{gap:18px}.qa-toggle i{padding-left:0}.qa-answer{padding-left:38px}
+  .legal-head{margin-top:56px}.legal-head h1{margin:30px auto 34px}.toc{grid-template-columns:1fr}.legal{padding-bottom:80px}
+  .foot{grid-template-columns:1fr;gap:34px}.copy{margin-top:56px;padding:28px 0 40px;font-size:13px}
+  .map-layout #map{height:440px}
+  .map-list{max-height:258px}
+  .d-hero__actions{grid-template-columns:1fr}
+  .spot-card__actions{grid-template-columns:1fr}
+  .d-gallery{grid-template-columns:repeat(2,1fr);gap:10px}
+}
+@media (max-width:420px){.hero-title{margin-top:34px}.btn-ghost{padding:14px 30px}}

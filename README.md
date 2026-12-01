@@ -99,9 +99,9 @@ The destinations page acts as a browsable directory of places around
 Cebu.
 
 **Key features** - Destination search field with the prompt “Where would
-you like to go?” - Category-based browsing. - Destination collections
-and image-led cards. - A prompt to open or view more details for a
-destination. - A map discovery call to action.
+you like to go?” - Category-based browsing. - A 64-place catalog with
+six image-led cards per page. - A prompt to open or view more details
+for a destination. - A map discovery call to action.
 
 **Destination groupings visible in the design** - Beaches and marine
 attractions. - Waterfalls and adventure. - Parks and nature. - Other
@@ -109,6 +109,13 @@ destination collections represented by the destination catalogue.
 
 **Primary goal:** Help users narrow down places based on the kind of
 experience they want.
+
+The catalog includes destination descriptions, categories, travel
+guidance, and map coordinates. Hours, fees, access details, and map pins
+are indicative; verify them with the venue or local tourism office
+before making travel decisions. Destination cards and galleries use
+place-specific photos only. If a matching photo is unavailable, an
+explicit placeholder is shown instead of an image of another place.
 
 ### 5.3 Destination Detail Page
 
@@ -139,9 +146,10 @@ Find nearby places where location-based functionality is available. -
 Use destination information alongside the map to support independent
 trip planning.
 
-Location-based functionality may require permission to access the
-visitor’s device location. The design does not establish a specific
-mapping provider or routing implementation.
+The map uses Leaflet and OpenStreetMap tiles when online, with an island-outline
+map as an offline fallback. Location access is requested only after the
+visitor selects the nearby-places control. One destination has no
+confirmed coordinates and is omitted from the map.
 
 ### 5.5 About Page
 
@@ -385,7 +393,7 @@ architecture.
 - Sinulog Festival — cultural celebration.
 - Beaches and marine attractions.
 - Waterfalls and adventure destinations.
-- Kabadian Falls — presented as a hidden-gem discovery.
+- Kawasan Falls — presented as a hidden-gem discovery.
 - NUSTAR Resort Cebu — accommodation and hospitality example.
 
 These examples illustrate the range of destination stories. Verify
@@ -432,6 +440,7 @@ odyssey/
 │   ├── explore-map.html
 │   │
 │   ├── destination/
+│   │   ├── details.html
 │   │   └── basilica-minore-del-santo-nino.html
 │   │
 |   | 
@@ -450,10 +459,15 @@ odyssey/
 │   └── design-tokens.css
 │
 ├── js/
+│   ├── config.js
+│   ├── utils.js
 │   ├── main.js
 │   ├── navigation.js
+│   ├── destination-data.js
 │   ├── destinations.js
 │   ├── map.js
+│   ├── explore-map.js
+│   ├── details.js
 │   └── contact.js
 │
 ├── README.md
