@@ -42,6 +42,7 @@
   body.menu-open{overflow:hidden}
   .container{width:calc(100% - 48px)}
   .site-header{padding:20px 0}
+  .site-header .brand{position:relative;z-index:70}
   .brand-icon{width:42px;height:42px}
   .nav-toggle{display:block;position:relative;z-index:70}
   .nav-links{position:fixed;inset:0 0 auto 0;width:100%;max-height:calc(100vh - 20px);overflow-y:auto;background:var(--color-deep-ocean);flex-direction:column;align-items:center;text-align:center;padding:96px 30px 34px;gap:22px;font-size:24px;transform:translateY(-105%);transition:transform .3s;z-index:60;box-shadow:none}
