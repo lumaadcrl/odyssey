@@ -1,0 +1,17 @@
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .hero-split, .hero-intro, .mosaic, .legal, .footer-grid, .faq { grid-template-columns: 1fr; }
+  .media-row { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .legal-toc { position: static; }
+  .mosaic .big { grid-row: auto; }
+}
+@media (max-width: 640px) {
+  .nav { display: none; position: absolute; inset: 100% 0 auto 0; flex-direction: column; padding: 24px; background: var(--bg-canvas); }
+  .nav.open { display: flex; }
+  .nav-toggle { display: block; }
+  .grid-3, .split-2, .form .two { grid-template-columns: 1fr; }
+  .split-2 > * + * { border-left: 0; padding-left: 0; border-top: 1px solid var(--border-default); padding-top: 24px; }
+  .split-2 > :first-child { padding-right: 0; }
+  .feature-meta { flex-direction: column; align-items: flex-start; }
+}
