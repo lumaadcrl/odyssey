@@ -2,7 +2,7 @@
 (function () {
   const root = document.body.dataset.root || "";
   const page = document.body.dataset.page || "";
-  const logo = `<img class="brand-icon" src="${root}assets/icons/brand-icon-white.png" width="50" height="50" alt="" aria-hidden="true" decoding="async">`;
+  const logo = `<img class="brand-icon" src="${root}assets/images/brand-icon-white.png" width="50" height="50" alt="" aria-hidden="true" decoding="async">`;
   const link = (href, label, currentPage) =>
     `<a href="${root}${href}"${page === currentPage ? ' aria-current="page"' : ""}>${label}</a>`;
 
