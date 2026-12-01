@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/jpeg" href="../assets/icons/brand-logo.jpg">
+    <title>Explore Map | Odyssey</title>
+    <meta name="description"
+      content="Odyssey is your guide to discovering Cebu's remarkable destinations, hidden gems, and unforgettable experiences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="../css/design-tokens.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+  </head>
+
+  <body data-root="../" data-page="map">
+    <main id="main">
+      <div class="container map-page">
+        <h1>SEE WHERE YOUR NEXT JOURNEY TAKES YOU.</h1>
+        <p>Discover destinations across Cebu through an interactive map. Find attractions, explore nearby places, and
+          get a better sense of where each destination is located.</p>
+        <div class="map-bar"><button class="btn" id="near-me"><i class='bx bx-current-location'></i> FIND PLACES NEAR
+            ME</button><span class="map-status" id="map-status" role="status">Location is only requested when you tap
+            this button.</span></div>
+        <div class="map-layout">
+          <ul class="map-list" id="map-list" aria-label="Cebu destinations"></ul>
+          <div id="map" role="application" aria-label="Interactive map of Cebu destinations"></div>
+        </div>
+      </div>
+    </main>
+    <script src="../js/main.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/utils.js"></script>
+    <script src="../js/destination-data.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/map.js"></script>
+    <script src="../js/explore-map.js"></script>
+  </body>
+
+</html>
