@@ -1,0 +1,15 @@
+/* Page-specific sections */
+
+/* ---------- Hero ---------- */
+.hero { text-align: center; padding-block: clamp(32px, 6vw, 72px) 32px; }
+.hero-split { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; text-align: left; }
+.hero-intro { display: grid; grid-template-columns: 1fr 1.6fr 1.4fr; gap: 24px; align-items: start; margin-top: 40px; text-align: left; }
+
+
+/* ---------- Legal pages ---------- */
+.legal-hero { text-align: center; padding-block: 72px 40px; }
+.legal { display: grid; grid-template-columns: 280px 1fr; gap: 48px; }
+.legal-toc { position: sticky; top: 100px; align-self: start; display: grid; gap: 18px; font: 400 15px var(--font-ui); text-transform: uppercase; }
+.legal-toc a[aria-current="true"] { color: var(--action-primary); font-weight: 700; }
+.legal article h2 { margin: 40px 0 16px; font: 700 28px var(--font-ui); text-transform: uppercase; color: var(--text-highlight); }
+.legal article p, .legal article li { font: 400 15px/1.7 var(--font-ui); max-width: 78ch; }
