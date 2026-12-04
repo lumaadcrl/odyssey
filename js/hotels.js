@@ -212,7 +212,7 @@
 
   O.hotelBookings.bindCancel(reservationsList, function () {
     renderReservations();
-    reservationStatus.textContent = "Sample booking cancelled in this browser. The hotel was not contacted.";
+    reservationStatus.textContent = "Reservation cancelled in this browser. The hotel was not notified.";
   }, function (error) {
     reservationStatus.textContent = error.message;
   });

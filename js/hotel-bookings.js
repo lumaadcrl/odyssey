@@ -1,4 +1,4 @@
-/* ODYSSEY - local-only sample hotel bookings. */
+/* ODYSSEY - browser-local hotel reservations. */
 (function () {
   "use strict";
 
@@ -19,7 +19,7 @@
     try {
       saved = window.localStorage.getItem(STORAGE_KEY);
     } catch (error) {
-      throw new Error("Your browser does not allow access to local storage, so sample bookings are unavailable.");
+      throw new Error("Your browser does not allow access to local storage, so reservations are unavailable.");
     }
     if (!saved) return [];
 
@@ -27,19 +27,25 @@
     try {
       bookings = JSON.parse(saved);
     } catch (error) {
-      throw new Error("Saved sample bookings could not be read. Clear this site's saved data to reset them.");
+      throw new Error("Saved reservations could not be read. Clear this site's saved data to reset them.");
     }
     if (!Array.isArray(bookings)) {
-      throw new Error("Saved sample bookings are invalid. Clear this site's saved data to reset them.");
+      throw new Error("Saved reservations are invalid. Clear this site's saved data to reset them.");
     }
+    var migrated = false;
     bookings.forEach(function (booking) {
       if (!booking || typeof booking.id !== "string" || typeof booking.hotelId !== "string" ||
           typeof booking.hotelName !== "string" || !isDate(booking.checkin) || !isDate(booking.checkout) ||
           booking.checkout <= booking.checkin || !Number.isInteger(booking.guests) ||
           !Number.isFinite(booking.estimatedTotal) || !["active", "cancelled"].includes(booking.status)) {
-        throw new Error("A saved sample booking is invalid. Clear this site's saved data to reset it.");
+        throw new Error("A saved reservation is invalid. Clear this site's saved data to reset it.");
+      }
+      if (booking.id.indexOf("DEMO-") === 0) {
+        booking.id = "OD-" + booking.id.slice(5);
+        migrated = true;
       }
     });
+    if (migrated) write(bookings);
     return bookings;
   }
 
@@ -47,7 +53,7 @@
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(bookings));
     } catch (error) {
-      throw new Error("Could not save your sample booking. Check your browser's storage permissions and available space.");
+      throw new Error("Could not save your reservation. Check your browser's storage permissions and available space.");
     }
   }
 
@@ -76,22 +82,32 @@
   O.hotelBookings = {
     list: read,
 
-    create: function (hotel, checkin, checkout, guests) {
+    create: function (hotel, checkin, checkout, guests, guestDetails) {
       var nightCount = nightsBetween(checkin, checkout);
       var guestCount = Number(guests);
+      var name = guestDetails && guestDetails.name ? guestDetails.name.trim() : "";
+      var email = guestDetails && guestDetails.email ? guestDetails.email.trim() : "";
+      var phone = guestDetails && guestDetails.phone ? guestDetails.phone.trim() : "";
+      var phoneDigits = phone.replace(/\D/g, "");
       if (!hotel || !isDate(checkin) || !isDate(checkout) || nightCount < 1 ||
-          !Number.isInteger(guestCount) || guestCount < 1 || guestCount > 5) {
-        throw new Error("Choose valid stay dates and guest numbers before creating a sample booking.");
+          !Number.isInteger(guestCount) || guestCount < 1 || guestCount > 5 ||
+          !name || name.length > 100 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+          email.length > 254 || !/^[+0-9().\-\s]+$/.test(phone) ||
+          phone.length > 32 || phoneDigits.length < 7 || phoneDigits.length > 15) {
+        throw new Error("Enter valid stay dates, guest details, and contact information to continue.");
       }
       var lodging = hotel.price * nightCount;
       var booking = {
-        id: "DEMO-" + Date.now().toString(36).toUpperCase() + "-" + Math.random().toString(36).slice(2, 7).toUpperCase(),
+        id: "OD-" + Date.now().toString(36).toUpperCase() + "-" + Math.random().toString(36).slice(2, 7).toUpperCase(),
         hotelId: hotel.id,
         hotelName: hotel.name,
         hotelArea: hotel.area,
         checkin: checkin,
         checkout: checkout,
         guests: guestCount,
+        guestName: name,
+        guestEmail: email,
+        guestPhone: phone,
         estimatedTotal: lodging + Math.round(lodging * 0.1),
         createdAt: new Date().toISOString(),
         status: "active"
@@ -106,7 +122,7 @@
       var bookings = read();
       var booking = bookings.filter(function (item) { return item.id === id; })[0];
       if (!booking || booking.status !== "active") {
-        throw new Error("This active sample booking could not be found.");
+        throw new Error("This active reservation could not be found.");
       }
       booking.status = "cancelled";
       booking.cancelledAt = new Date().toISOString();
@@ -117,23 +133,26 @@
     render: function (container) {
       var bookings = read();
       if (!bookings.length) {
-        container.innerHTML = '<li class="hotel-reservation-empty">No sample bookings yet. Create one from a stay details page.</li>';
+        container.innerHTML = '<li class="hotel-reservation-empty">No reservations yet. Choose a stay to get started.</li>';
         return;
       }
       container.innerHTML = bookings.map(function (booking) {
         var active = booking.status === "active";
-        var status = active ? "SAMPLE — NOT CONFIRMED" : "CANCELLED SAMPLE";
+        var status = active ? "SAVED LOCALLY — NOT SUBMITTED" : "CANCELLED";
         var action = active
           ? '<button class="hotel-reservation-cancel" type="button" data-cancel-booking="' + O.esc(booking.id) +
-            '" aria-label="Cancel sample booking for ' + O.esc(booking.hotelName) + ", " +
+            '" aria-label="Cancel reservation for ' + O.esc(booking.hotelName) + ", " +
             O.esc(formatDate(booking.checkin)) + " to " + O.esc(formatDate(booking.checkout)) +
-            '">Cancel sample booking</button>'
+            '">Cancel reservation</button>'
           : '<span class="hotel-reservation-cancelled">Cancelled' + (booking.cancelledAt ? " " + O.esc(formatDate(booking.cancelledAt.slice(0, 10))) : "") + "</span>";
         return [
           '<li class="hotel-reservation-card' + (active ? "" : " is-cancelled") + '">',
           '  <div class="hotel-reservation-heading"><strong><a href="' + O.esc(detailURL(booking)) + '">' + O.esc(booking.hotelName) + '</a></strong><span class="hotel-reservation-badge">' + status + "</span></div>",
           '  <p>' + O.esc(formatDate(booking.checkin)) + " – " + O.esc(formatDate(booking.checkout)) + " · " + booking.guests + (booking.guests === 1 ? " guest" : " guests") + " · PHP " + booking.estimatedTotal.toLocaleString("en-PH") + " estimated total</p>",
-          '  <p class="hotel-reservation-reference">Demo reference: ' + O.esc(booking.id) + "</p>",
+          booking.guestName
+            ? '  <p>Lead guest: ' + O.esc(booking.guestName) + " · " + O.esc(booking.guestEmail) + " · " + O.esc(booking.guestPhone) + "</p>"
+            : '  <p class="hotel-reservation-reference">Guest contact details were not saved with this older reservation.</p>',
+          '  <p class="hotel-reservation-reference">Reservation reference: ' + O.esc(booking.id) + "</p>",
           '  <div class="hotel-reservation-actions">' + action + "</div>",
           "</li>"
         ].join("\n");
@@ -144,13 +163,28 @@
       container.addEventListener("click", function (event) {
         var button = event.target.closest("[data-cancel-booking]");
         if (!button || !container.contains(button)) return;
-        if (!window.confirm("Cancel this sample booking? This only updates this browser and does not contact the hotel.")) return;
-        try {
-          var booking = O.hotelBookings.cancel(button.dataset.cancelBooking);
-          if (onChange) onChange(booking);
-        } catch (error) {
-          if (onError) onError(error);
-        }
+        var bookingId = button.dataset.cancelBooking;
+        var dialog = O.openModal([
+          '<div class="hotel-cancel-dialog">',
+          '  <p class="hotel-cancel-eyebrow">RESERVATION MANAGEMENT</p>',
+          '  <h2>Cancel this reservation?</h2>',
+          '  <p>This will mark the reservation as cancelled in this browser. The hotel will not be notified, and no room or payment will be affected.</p>',
+          '  <div class="hotel-cancel-actions">',
+          '    <button class="hotel-cancel-keep" type="button" data-close>KEEP RESERVATION</button>',
+          '    <button class="hotel-cancel-confirm" type="button" data-confirm-cancel>CONFIRM CANCELLATION</button>',
+          "  </div>",
+          "</div>"
+        ].join("\n"), { className: "hotel-cancel-modal", label: "Cancel reservation" });
+        dialog.root.querySelector("[data-confirm-cancel]").addEventListener("click", function () {
+          try {
+            var booking = O.hotelBookings.cancel(bookingId);
+            dialog.close();
+            if (onChange) onChange(booking);
+          } catch (error) {
+            dialog.close();
+            if (onError) onError(error);
+          }
+        });
       });
     }
   };

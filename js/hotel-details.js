@@ -1,4 +1,4 @@
-/* ODYSSEY - verified property details and local sample booking flow. */
+/* ODYSSEY - verified property details and browser-local reservations. */
 (function () {
   "use strict";
 
@@ -84,11 +84,15 @@
     '  <div class="hotel-detail-layout">',
     '    <aside class="hotel-booking-panel" aria-labelledby="hotel-booking-title">',
     '      <h1 id="hotel-booking-title">A stay shaped around your journey</h1>',
-    '      <p class="hotel-booking-intro">Review your dates and guests. We’ll prepare a sample estimate for ' + O.esc(hotel.name) + ".</p>",
+    '      <p class="hotel-booking-intro">Choose your stay dates and enter the lead guest details for ' + O.esc(hotel.name) + ".</p>",
     '      <form class="hotel-booking-form" id="hotel-booking-form">',
-    '        <label for="detail-checkin">Check-in<input id="detail-checkin" type="date" required></label>',
-    '        <label for="detail-checkout">Check-out<input id="detail-checkout" type="date" required></label>',
-    '        <label for="detail-guests">Guests<select id="detail-guests"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5+ guests</option></select></label>',
+    '        <label for="detail-checkin">Check-in<input id="detail-checkin" name="checkin" type="date" required></label>',
+    '        <label for="detail-checkout">Check-out<input id="detail-checkout" name="checkout" type="date" required></label>',
+    '        <label for="detail-guests">Guests<select id="detail-guests" name="guests"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5+ guests</option></select></label>',
+    '        <label for="detail-guest-name">Lead guest<input id="detail-guest-name" name="guestName" type="text" autocomplete="name" maxlength="100" required></label>',
+    '        <label for="detail-guest-email">Email<input id="detail-guest-email" name="guestEmail" type="email" autocomplete="email" maxlength="254" required></label>',
+    '        <label for="detail-guest-phone">Phone<input id="detail-guest-phone" name="guestPhone" type="tel" autocomplete="tel" maxlength="32" required></label>',
+    '        <label class="hotel-booking-consent" for="detail-local-consent"><input id="detail-local-consent" name="localConsent" type="checkbox" required><span>I understand this reservation is saved on this browser and is not submitted to the hotel.</span></label>',
     "      </form>",
     '      <div class="hotel-booking-stay">',
     '        <img src="' + O.esc(photoPath) + '" width="678" height="452" alt="' + O.esc(hotel.photoAlt) + '">',
@@ -97,18 +101,18 @@
     '      <div class="hotel-price-breakdown" aria-live="polite">',
     '        <h2>Estimated price</h2>',
     '        <p><span>Lodging <span id="hotel-night-count"></span></span><strong id="hotel-lodging-total"></strong></p>',
-    '        <p><span>Sample service estimate (10%)</span><strong id="hotel-service-fee"></strong></p>',
+    '        <p><span>Estimated service fee (10%)</span><strong id="hotel-service-fee"></strong></p>',
     '        <p class="hotel-estimated-total"><span>Estimated total</span><strong id="hotel-total"></strong></p>',
     "      </div>",
     '      <p class="hotel-price-note">Illustrative estimate only. Actual rates, taxes, fees, and availability must be confirmed with the provider.</p>',
     '      <a class="hotel-continue" id="hotel-continue" href="#" target="_blank" rel="noopener noreferrer">CHECK AVAILABILITY <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>',
     '      <p class="hotel-external-note">Opens an external search. Bookings must be made with the provider.</p>',
-    '      <button class="hotel-sample-booking" id="hotel-sample-booking" type="button">CREATE SAMPLE BOOKING</button>',
-    '      <p class="hotel-external-note">Saves a sample booking in this browser only. It does not contact the hotel, confirm a room, or process payment.</p>',
+    '      <button class="hotel-book-now" id="hotel-book-now" type="submit" form="hotel-booking-form">BOOK HOTEL</button>',
+    '      <p class="hotel-external-note">This saves your reservation details in this browser only. The hotel is not notified, no room is confirmed, and no payment is collected.</p>',
     '      <p class="hotel-booking-status" id="hotel-booking-status" role="status"></p>',
     '      <section class="hotel-reservations hotel-reservations--detail" aria-labelledby="hotel-reservations-title">',
-    '        <h2 id="hotel-reservations-title">MY SAMPLE BOOKINGS</h2>',
-    '        <p>Review or cancel bookings saved in this browser. These are not hotel reservations.</p>',
+    '        <h2 id="hotel-reservations-title">MY RESERVATIONS</h2>',
+    '        <p>Review or cancel reservations saved in this browser. They have not been submitted to the hotel.</p>',
     '        <ul class="hotel-reservation-list" id="hotel-reservation-list" aria-live="polite"></ul>',
     "      </section>",
     "    </aside>",
@@ -130,7 +134,7 @@
     "      </section>",
     '      <section class="hotel-rules-panel" aria-labelledby="hotel-rules-title">',
     '        <h2 id="hotel-rules-title">Booking information</h2>',
-    '        <p>The property name, location, and credited photo identify the listed hotel. Prices and scores are sample values, not live hotel inventory. Creating or cancelling a sample booking only updates this browser; it does not reserve or cancel a room. Confirm current rates, availability, and terms directly with the provider.</p>',
+    '        <p>The property name, location, and credited photo identify the listed hotel. Prices and scores are illustrative, not live inventory. Creating or cancelling a reservation only updates this browser; it does not reserve or cancel a room. Confirm current rates, availability, and terms directly with the provider.</p>',
     '        <a id="hotel-provider-link" href="' + O.esc(O.hotelSearchURL(hotel, checkinValue, checkoutValue, guestValue)) + '" target="_blank" rel="noopener noreferrer">Review provider options <i class="bx bx-link-external" aria-hidden="true"></i></a>',
     "      </section>",
     "    </div>",
@@ -141,8 +145,10 @@
   var checkin = document.getElementById("detail-checkin");
   var checkout = document.getElementById("detail-checkout");
   var guestSelect = document.getElementById("detail-guests");
+  var guestName = document.getElementById("detail-guest-name");
+  var guestEmail = document.getElementById("detail-guest-email");
+  var guestPhone = document.getElementById("detail-guest-phone");
   var bookingForm = document.getElementById("hotel-booking-form");
-  var createBookingButton = document.getElementById("hotel-sample-booking");
   var reservationsList = document.getElementById("hotel-reservation-list");
   var status = document.getElementById("hotel-booking-status");
   var continueLink = document.getElementById("hotel-continue");
@@ -207,14 +213,14 @@
   O.hotelBookings.bindCancel(reservationsList, function () {
     renderReservations();
     status.setAttribute("role", "status");
-    status.textContent = "Sample booking cancelled in this browser. The hotel was not contacted.";
+    status.textContent = "Reservation cancelled in this browser. The hotel was not notified.";
   }, function (error) {
     status.setAttribute("role", "alert");
     status.textContent = error.message;
   });
 
-  createBookingButton.addEventListener("click", function () {
-    if (!bookingForm.reportValidity()) return;
+  bookingForm.addEventListener("submit", function (event) {
+    event.preventDefault();
     if (checkout.value <= checkin.value) {
       checkout.setCustomValidity("Check-out must be after check-in.");
       checkout.reportValidity();
@@ -222,10 +228,14 @@
       return;
     }
     try {
-      var booking = O.hotelBookings.create(hotel, checkin.value, checkout.value, guestSelect.value);
+      var booking = O.hotelBookings.create(hotel, checkin.value, checkout.value, guestSelect.value, {
+        name: guestName.value,
+        email: guestEmail.value,
+        phone: guestPhone.value
+      });
       renderReservations();
       status.setAttribute("role", "status");
-      status.textContent = "Sample booking saved in this browser. Demo reference " + booking.id + ". No hotel was contacted.";
+      status.textContent = "Reservation " + booking.id + " was saved on this browser. It was not sent to the hotel and is not confirmed.";
     } catch (error) {
       status.setAttribute("role", "alert");
       status.textContent = error.message;
