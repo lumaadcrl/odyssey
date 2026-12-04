@@ -18,9 +18,13 @@ attractions, and local experiences. It brings destination stories,
 categorized browsing, and map-based exploration into one editorial-style
 digital experience.
 
-The platform is intended to support independent travel research and trip
-planning. It provides destination information and discovery tools; it is
-**not** a travel agency or booking platform.
+The platform supports independent travel research and trip planning. Its
+hotel-discovery prototype presents real Cebu properties and credited property
+photos, with budget and preference filters, nearby ranking, and comparisons.
+Prices and scores are illustrative rather than live. Visitors can create and
+cancel sample bookings stored in their browser, but Odyssey does not make or
+cancel real hotel reservations and is **not** a travel agency or booking
+platform.
 
 - **Project name:** Odyssey
 - **Website type:** Tourism / destination discovery website
@@ -65,6 +69,8 @@ The primary navigation shown in the design includes:
 destination discovery. |
 | Destinations | Lets visitors browse and explore
 places across Cebu. |
+| Find a Stay | Filters and compares sample
+accommodation listings. |
 | About | Explains the website and its
 purpose. |
 | Contact Us | Provides a channel for questions,
@@ -135,7 +141,26 @@ The sample story describes the Basilica as an important center of
 Catholic devotion and a significant part of Cebu’s religious and
 cultural heritage.
 
-### 5.4 Explore Map
+### 5.4 Hotel Discovery
+
+The hotel-discovery prototype helps visitors explore real Cebu properties
+near a selected destination or their current location. Visitors can set
+travel dates and guests, filter by nightly budget and preferences, rank
+nearby listings, and compare up to three options. Property names, locations,
+and descriptions are based on official hotel pages, OpenStreetMap, and the
+linked image descriptions; photos are locally stored with creator and license
+credits shown in the interface and recorded in
+`assets/images/hotels/HOTEL_PHOTO_CREDITS.txt`. Prices and scores are sample
+values only, and availability is not checked. Visitors can create and cancel
+sample bookings saved in the current browser; these do not contact a property,
+confirm a room, or process payment. Odyssey does not make or cancel actual
+reservations. External provider searches are offered so visitors can verify
+current details and book independently. Location access is requested only
+after the visitor selects “Near me”. A dedicated stay-details view shows
+property details, editable dates and guests, and an estimated sample price
+breakdown before the visitor checks options with an external provider.
+
+### 5.5 Explore Map
 
 The map experience helps visitors understand where destinations are
 located across Cebu.
@@ -151,7 +176,7 @@ map as an offline fallback. Location access is requested only after the
 visitor selects the nearby-places control. One destination has no
 confirmed coordinates and is omitted from the map.
 
-### 5.5 About Page
+### 5.6 About Page
 
 The About page communicates the identity and purpose of Odyssey.
 
@@ -161,7 +186,7 @@ destinations, hidden gems, and memorable experiences.
 The page should explain the project’s focus on destination discovery,
 local heritage, nature, and travel inspiration.
 
-### 5.6 Contact Us Page
+### 5.7 Contact Us Page
 
 The contact page gives visitors a way to send questions, feedback, and
 suggestions.
@@ -172,7 +197,7 @@ address. - Subject or inquiry category. - Message. - Submit action.
 The accompanying copy emphasizes that visitor messages are valued and
 that the team may respond using the supplied email address.
 
-### 5.7 FAQ Section
+### 5.8 FAQ Section
 
 The FAQ content addresses common questions about using Odyssey.
 
@@ -180,10 +205,12 @@ Topics represented include: - Finding destinations near the visitor. -
 Using the interactive map and destination information. - Whether Odyssey
 provides tour or hotel bookings. - How to contact the Odyssey team.
 
-The website is presented as an informational tourism platform, not a
-booking service or travel agency.
+Odyssey helps visitors discover and compare real properties with sample prices
+and scores, but does not provide live inventory or actual bookings. Visitors
+can save or cancel local sample bookings in their browser; actual reservations
+must be made independently through external providers.
 
-### 5.8 Privacy Policy
+### 5.9 Privacy Policy
 
 The Privacy Policy explains what information may be collected and how it
 may be used.
@@ -195,9 +222,10 @@ Changes to the Privacy Policy.
 
 The policy describes possible collection of information submitted
 through forms, usage information, technical information, and general
-location information used to support map features.
+location information used to support map features. Sample booking details are
+stored locally in the visitor's browser and are not sent to Odyssey.
 
-### 5.9 Terms of Service
+### 5.10 Terms of Service
 
 The Terms of Service explain acceptable website use and the limits of
 the information provided.
@@ -365,6 +393,11 @@ questions. |
 | FR-09 | Policy access | Make Privacy Policy and
 Terms of Service
 available. |
+| FR-10 | Hotel discovery | Filter real stays using sample prices by
+destination, budget, dates,
+and preferences; rank nearby
+options and compare up to
+three listings. |
 
 ## 10. Non-Functional Considerations
 
@@ -403,11 +436,13 @@ publishing.
 
 ## 12. Scope and Limitations
 
-Odyssey is an informational discovery platform. Based on the supplied
-design and policy content, it does not directly provide:
+Odyssey is an informational discovery platform. The hotel finder is a
+prototype and does not provide live inventory or real reservations. Its sample
+bookings are saved only in the visitor's browser and do not contact hotels,
+confirm rooms, or process payments. Odyssey does not directly provide:
 
 - Tour reservations or bookings.
-- Hotel or accommodation bookings.
+- Real hotel or accommodation bookings.
 - Transportation services.
 - Travel-agency services.
 
@@ -437,6 +472,8 @@ odyssey/
 │   ├── destinations.html
 │   ├── about.html
 │   ├── contact.html
+│   ├── hotels.html
+│   ├── hotel-details.html
 │   ├── explore-map.html
 │   │
 │   ├── destination/
@@ -464,6 +501,9 @@ odyssey/
 │   ├── main.js
 │   ├── navigation.js
 │   ├── destination-data.js
+│   ├── hotel-data.js
+│   ├── hotels.js
+│   ├── hotel-details.js
 │   ├── destinations.js
 │   ├── map.js
 │   ├── explore-map.js

@@ -18,6 +18,7 @@
     <nav class="nav-links" id="nav-links" aria-label="Primary">
       ${link("pages/index.html", "Home", "home")}
       ${link("pages/destinations.html", "Destinations", "destinations")}
+      ${link("pages/hotels.html", "Stays", "hotels")}
       ${link("pages/about.html", "About", "about")}
       ${link("pages/contact.html", "Contact us", "contact")}
       <a class="btn" href="${root}pages/explore-map.html">EXPLORE&nbsp; MAP <span class="arr" aria-hidden="true"></span></a>
@@ -44,6 +45,7 @@
         <h4>Explore</h4>
         <ul>
           <li>${link("pages/destinations.html", "Destinations", "x")}</li>
+          <li>${link("pages/hotels.html", "Find a Stay", "x")}</li>
           <li>${link("pages/destinations.html#categories", "Categories", "x")}</li>
           <li>${link("pages/about.html", "Travel Guides", "x")}</li>
           <li>${link("pages/explore-map.html", "Interactive Map", "x")}</li>

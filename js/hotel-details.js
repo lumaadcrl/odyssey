@@ -1,0 +1,237 @@
+/* ODYSSEY - verified property details and local sample booking flow. */
+(function () {
+  "use strict";
+
+  var O = window.Odyssey;
+  var root = document.getElementById("hotel-detail-root");
+  if (!root) return;
+
+  var query = O.query();
+  var hotel = (window.HOTELS || []).filter(function (item) {
+    return item.id === query.get("id");
+  })[0];
+
+  if (!hotel) {
+    root.innerHTML = [
+      '<div class="container hotel-detail-missing">',
+      '  <h1 class="ed">STAY NOT FOUND</h1>',
+      "  <p>We could not find that stay. Browse the available listings instead.</p>",
+      '  <a class="btn" href="hotels.html">BACK TO STAYS <span class="arr" aria-hidden="true"></span></a>',
+      "</div>"
+    ].join("\n");
+    return;
+  }
+
+  document.title = hotel.name + " | Odyssey";
+  var meta = document.querySelector('meta[name="description"]');
+  if (meta) meta.setAttribute("content", "View property details and a sample stay estimate for " + hotel.name + " in " + hotel.area + ".");
+
+  function dateValue(value, fallback) {
+    if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return fallback;
+    var date = new Date(value + "T00:00:00");
+    return Number.isNaN(date.getTime()) ? fallback : value;
+  }
+
+  function localDateString(date) {
+    var offset = date.getTimezoneOffset();
+    return new Date(date.getTime() - offset * 60000).toISOString().slice(0, 10);
+  }
+
+  var today = new Date();
+  var firstDefault = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1);
+  var secondDefault = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 3);
+  var checkinValue = dateValue(query.get("checkin"), localDateString(firstDefault));
+  var checkoutValue = dateValue(query.get("checkout"), localDateString(secondDefault));
+  var guestValue = String(Math.max(1, Math.min(5, Number(query.get("guests")) || 2)));
+  var photoPath = O.root + hotel.photo;
+  var backURL = O.root + "pages/hotels.html";
+  if (query.get("destination")) {
+    backURL += "?destination=" + encodeURIComponent(query.get("destination"));
+  }
+
+  var featureLabels = {
+    beach: "Coastal setting",
+    nature: "Nature setting",
+    family: "Family-friendly style",
+    pool: "Pool access",
+    boutique: "Boutique style",
+    city: "City location",
+    budget: "Value-oriented"
+  };
+  var featureIcons = ["bx-wifi", "bx-map", "bx-home", "bx-leaf"];
+  var featureItems = hotel.amenities && hotel.amenities.length
+    ? hotel.amenities
+    : hotel.tags.map(function (tag) { return featureLabels[tag] || tag; });
+  var features = featureItems.map(function (label, index) {
+    return '<li><i class="bx ' + featureIcons[index % featureIcons.length] + '" aria-hidden="true"></i> ' + O.esc(label) + "</li>";
+  }).join("");
+  var photoCredit = 'Photo: <a href="' + O.esc(hotel.photoSource) +
+    '" target="_blank" rel="noopener noreferrer">' + O.esc(hotel.photoCredit) +
+    '</a> (' + O.esc(hotel.photoDate) + ') · <a href="' + O.esc(hotel.photoLicenseUrl) +
+    '" target="_blank" rel="noopener noreferrer">' + O.esc(hotel.photoLicense) + "</a>";
+  var propertyLink = hotel.propertySource
+    ? '<p class="hotel-property-source"><a href="' + O.esc(hotel.propertySource) +
+      '" target="_blank" rel="noopener noreferrer">' + O.esc(hotel.propertySourceLabel) +
+      ' <i class="bx bx-link-external" aria-hidden="true"></i></a></p>'
+    : "";
+
+  root.innerHTML = [
+    '<div class="container hotel-detail-page">',
+    '  <nav class="hotel-detail-crumbs" aria-label="Breadcrumb">',
+    '    <a href="' + O.esc(backURL) + '"><i class="bx bx-left-arrow-alt" aria-hidden="true"></i> Back to Stays</a>',
+    '    <span aria-hidden="true">/</span><span>Stay details &amp; estimate</span>',
+    "  </nav>",
+    '  <div class="hotel-detail-layout">',
+    '    <aside class="hotel-booking-panel" aria-labelledby="hotel-booking-title">',
+    '      <h1 id="hotel-booking-title">A stay shaped around your journey</h1>',
+    '      <p class="hotel-booking-intro">Review your dates and guests. We’ll prepare a sample estimate for ' + O.esc(hotel.name) + ".</p>",
+    '      <form class="hotel-booking-form" id="hotel-booking-form">',
+    '        <label for="detail-checkin">Check-in<input id="detail-checkin" type="date" required></label>',
+    '        <label for="detail-checkout">Check-out<input id="detail-checkout" type="date" required></label>',
+    '        <label for="detail-guests">Guests<select id="detail-guests"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5+ guests</option></select></label>',
+    "      </form>",
+    '      <div class="hotel-booking-stay">',
+    '        <img src="' + O.esc(photoPath) + '" width="678" height="452" alt="' + O.esc(hotel.photoAlt) + '">',
+    '        <div><strong>' + O.esc(hotel.name) + '</strong><span>' + O.esc(hotel.type) + "</span></div>",
+    "      </div>",
+    '      <div class="hotel-price-breakdown" aria-live="polite">',
+    '        <h2>Estimated price</h2>',
+    '        <p><span>Lodging <span id="hotel-night-count"></span></span><strong id="hotel-lodging-total"></strong></p>',
+    '        <p><span>Sample service estimate (10%)</span><strong id="hotel-service-fee"></strong></p>',
+    '        <p class="hotel-estimated-total"><span>Estimated total</span><strong id="hotel-total"></strong></p>',
+    "      </div>",
+    '      <p class="hotel-price-note">Illustrative estimate only. Actual rates, taxes, fees, and availability must be confirmed with the provider.</p>',
+    '      <a class="hotel-continue" id="hotel-continue" href="#" target="_blank" rel="noopener noreferrer">CHECK AVAILABILITY <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>',
+    '      <p class="hotel-external-note">Opens an external search. Bookings must be made with the provider.</p>',
+    '      <button class="hotel-sample-booking" id="hotel-sample-booking" type="button">CREATE SAMPLE BOOKING</button>',
+    '      <p class="hotel-external-note">Saves a sample booking in this browser only. It does not contact the hotel, confirm a room, or process payment.</p>',
+    '      <p class="hotel-booking-status" id="hotel-booking-status" role="status"></p>',
+    '      <section class="hotel-reservations hotel-reservations--detail" aria-labelledby="hotel-reservations-title">',
+    '        <h2 id="hotel-reservations-title">MY SAMPLE BOOKINGS</h2>',
+    '        <p>Review or cancel bookings saved in this browser. These are not hotel reservations.</p>',
+    '        <ul class="hotel-reservation-list" id="hotel-reservation-list" aria-live="polite"></ul>',
+    "      </section>",
+    "    </aside>",
+    '    <div class="hotel-detail-main">',
+    '      <figure class="hotel-detail-gallery">',
+    '        <img src="' + O.esc(photoPath) + '" width="678" height="452" alt="' + O.esc(hotel.photoAlt) + '">',
+    '        <figcaption>' + photoCredit + "</figcaption>",
+    "      </figure>",
+    '      <header class="hotel-detail-heading">',
+    '        <p class="hotel-detail-type">' + O.esc(hotel.type) + ' <span>· SAMPLE PRICE &amp; SCORE</span></p>',
+    '        <h2>' + O.esc(hotel.name) + "</h2>",
+    '        <p class="hotel-detail-location"><i class="bx bx-map-pin" aria-hidden="true"></i> ' + O.esc(hotel.area) + ' <span>·</span> <i class="bx bxs-star" aria-hidden="true"></i> ' + hotel.rating.toFixed(1) + " sample rating</p>",
+    '        <p class="hotel-detail-description">' + O.esc(hotel.description) + "</p>",
+    propertyLink,
+    "      </header>",
+    '      <section class="hotel-feature-panel" aria-labelledby="hotel-features-title">',
+    '        <h2 id="hotel-features-title">Property details</h2>',
+    '        <ul class="hotel-feature-list">' + features + "</ul>",
+    "      </section>",
+    '      <section class="hotel-rules-panel" aria-labelledby="hotel-rules-title">',
+    '        <h2 id="hotel-rules-title">Booking information</h2>',
+    '        <p>The property name, location, and credited photo identify the listed hotel. Prices and scores are sample values, not live hotel inventory. Creating or cancelling a sample booking only updates this browser; it does not reserve or cancel a room. Confirm current rates, availability, and terms directly with the provider.</p>',
+    '        <a id="hotel-provider-link" href="' + O.esc(O.hotelSearchURL(hotel, checkinValue, checkoutValue, guestValue)) + '" target="_blank" rel="noopener noreferrer">Review provider options <i class="bx bx-link-external" aria-hidden="true"></i></a>',
+    "      </section>",
+    "    </div>",
+    "  </div>",
+    "</div>"
+  ].join("\n");
+
+  var checkin = document.getElementById("detail-checkin");
+  var checkout = document.getElementById("detail-checkout");
+  var guestSelect = document.getElementById("detail-guests");
+  var bookingForm = document.getElementById("hotel-booking-form");
+  var createBookingButton = document.getElementById("hotel-sample-booking");
+  var reservationsList = document.getElementById("hotel-reservation-list");
+  var status = document.getElementById("hotel-booking-status");
+  var continueLink = document.getElementById("hotel-continue");
+  var providerLink = document.getElementById("hotel-provider-link");
+  checkin.min = localDateString(today);
+  checkin.value = checkinValue;
+  checkout.value = checkoutValue > checkinValue ? checkoutValue : localDateString(secondDefault);
+  guestSelect.value = guestValue;
+
+  function formatMoney(amount) {
+    return "PHP " + amount.toLocaleString("en-PH");
+  }
+
+  function updateEstimate() {
+    var first = new Date(checkin.value + "T00:00:00");
+    var last = new Date(checkout.value + "T00:00:00");
+    var count = Math.round((last - first) / 86400000);
+    if (!Number.isFinite(count) || count < 1) {
+      status.textContent = "Choose a check-out date after check-in to update the estimate.";
+      checkout.setCustomValidity("Check-out must be after check-in.");
+      continueLink.removeAttribute("href");
+      continueLink.setAttribute("aria-disabled", "true");
+      providerLink.removeAttribute("href");
+      providerLink.setAttribute("aria-disabled", "true");
+      return;
+    }
+    checkout.setCustomValidity("");
+    status.setAttribute("role", "status");
+    status.textContent = "";
+    var lodging = hotel.price * count;
+    var service = Math.round(lodging * 0.1);
+    document.getElementById("hotel-night-count").textContent = " · " + count + (count === 1 ? " night" : " nights");
+    document.getElementById("hotel-lodging-total").textContent = formatMoney(lodging);
+    document.getElementById("hotel-service-fee").textContent = formatMoney(service);
+    document.getElementById("hotel-total").textContent = formatMoney(lodging + service);
+    var searchURL = O.hotelSearchURL(hotel, checkin.value, checkout.value, guestSelect.value);
+    continueLink.href = searchURL;
+    continueLink.removeAttribute("aria-disabled");
+    providerLink.href = searchURL;
+    providerLink.removeAttribute("aria-disabled");
+  }
+
+  checkin.addEventListener("change", function () {
+    var minCheckout = new Date(checkin.value + "T00:00:00");
+    minCheckout.setDate(minCheckout.getDate() + 1);
+    checkout.min = localDateString(minCheckout);
+    if (checkout.value < checkout.min) checkout.value = checkout.min;
+    updateEstimate();
+  });
+  checkout.addEventListener("change", updateEstimate);
+  guestSelect.addEventListener("change", updateEstimate);
+  updateEstimate();
+
+  function renderReservations() {
+    try {
+      O.hotelBookings.render(reservationsList);
+    } catch (error) {
+      reservationsList.innerHTML = '<li class="hotel-reservation-empty">' + O.esc(error.message) + "</li>";
+    }
+  }
+
+  O.hotelBookings.bindCancel(reservationsList, function () {
+    renderReservations();
+    status.setAttribute("role", "status");
+    status.textContent = "Sample booking cancelled in this browser. The hotel was not contacted.";
+  }, function (error) {
+    status.setAttribute("role", "alert");
+    status.textContent = error.message;
+  });
+
+  createBookingButton.addEventListener("click", function () {
+    if (!bookingForm.reportValidity()) return;
+    if (checkout.value <= checkin.value) {
+      checkout.setCustomValidity("Check-out must be after check-in.");
+      checkout.reportValidity();
+      checkout.setCustomValidity("");
+      return;
+    }
+    try {
+      var booking = O.hotelBookings.create(hotel, checkin.value, checkout.value, guestSelect.value);
+      renderReservations();
+      status.setAttribute("role", "status");
+      status.textContent = "Sample booking saved in this browser. Demo reference " + booking.id + ". No hotel was contacted.";
+    } catch (error) {
+      status.setAttribute("role", "alert");
+      status.textContent = error.message;
+    }
+  });
+
+  renderReservations();
+  window.addEventListener("storage", renderReservations);
+})();

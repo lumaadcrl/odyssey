@@ -1,0 +1,40 @@
+Hotel photo credits
+
+The local files are downloaded Commons thumbnails. They are used under the
+licenses listed below; displayed crops are applied with CSS only.
+
+cebu-northwinds-hotel.jpg
+  Photo: Martin Michlmayr, 2026
+  Source: https://commons.wikimedia.org/wiki/File:Cebu_Northwinds_Hotel_2026-02-23_003.jpg
+  License: CC BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+radisson-blu-cebu.jpg
+  Photo: PaulGorduiz106, 2021
+  Source: https://commons.wikimedia.org/wiki/File:Raddison_Blu_Hotel_(06-05-2021).jpg
+  License: CC BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+waterfront-cebu-city.jpg
+  Photo: Patrickroque01, 2025
+  Source: https://commons.wikimedia.org/wiki/File:Cebu_IT_Park,_Waterfront_Hotel_drone_view_(Lahug,_Cebu_City;_01-21-2025).jpg
+  License: CC BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+shangri-la-mactan.jpg
+  Photo: Nsaa, 2013
+  Source: https://commons.wikimedia.org/wiki/File:2013-01-15_Sangri-La_Cebu_Infinity_pool.jpeg
+  License: CC BY-SA 3.0
+  https://creativecommons.org/licenses/by-sa/3.0/
+
+badian-island-resort.jpg
+  Photo: Bing Ramos, 2005
+  Source: https://commons.wikimedia.org/wiki/File:Badian_Island_2.jpg
+  License: CC BY 2.0
+  https://creativecommons.org/licenses/by/2.0/
+
+anika-island-resort.jpg
+  Photo: Rob McGregor, 2007
+  Source: https://commons.wikimedia.org/wiki/File:Anika_Resort_-_panoramio.jpg
+  License: CC BY 3.0
+  https://creativecommons.org/licenses/by/3.0/

@@ -57,6 +57,7 @@
     '    <div class="d-hero__actions">',
     '      <a class="btn" href="' + O.directionsURL(d) + '" target="_blank" rel="noopener noreferrer"><i class=\'bx bx-navigation\' aria-hidden=\'true\'></i> GET DIRECTIONS</a>',
     '      <a class="btn btn-ghost" href="#map-section">VIEW ON MAP</a>',
+    '      <a class="btn btn-ghost" href="' + O.hotelsURL(d) + '"><i class="bx bx-building-house" aria-hidden="true"></i> FIND STAYS NEARBY</a>',
     "    </div>",
     "  </div>",
     "</header>",

@@ -31,6 +31,18 @@
     return O.root + "pages/destination/details.html?id=" + encodeURIComponent(d.id);
   };
 
+  O.hotelsURL = function (d) {
+    return O.root + "pages/hotels.html?destination=" + encodeURIComponent(d.id);
+  };
+
+  O.hotelSearchURL = function (hotel, checkin, checkout, guests) {
+    var params = new URLSearchParams({ q: hotel.name + " " + hotel.area + " Cebu" });
+    if (checkin) params.set("checkin", checkin);
+    if (checkout) params.set("checkout", checkout);
+    params.set("adults", guests || "2");
+    return "https://www.google.com/travel/search?" + params.toString();
+  };
+
   O.directionsURL = function (d) {
     if (d.lat == null) {
       return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(d.title + " Cebu Philippines");
@@ -192,6 +204,7 @@
       '      <a class="btn btn-ghost" href="' + O.directionsURL(d) + '" target="_blank" rel="noopener noreferrer">',
       "        <i class='bx bx-navigation' aria-hidden='true'></i> GET DIRECTIONS",
       "      </a>",
+      '      <a class="btn btn-ghost spot-card__stay-link" href="' + O.hotelsURL(d) + '"><i class="bx bx-building-house" aria-hidden="true"></i> FIND STAYS NEARBY</a>',
       "    </div>",
       "  </div>",
       "</article>"

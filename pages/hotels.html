@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/jpeg" href="../assets/images/brand-logo.jpg">
+    <title>Find a Stay | Odyssey</title>
+    <meta name="description"
+      content="Explore real hotel properties across Cebu, compare options, and tailor recommendations to your budget and travel preferences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="../css/design-tokens.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+  </head>
+
+  <body data-root="../" data-page="hotels">
+    <main id="main">
+      <div class="container hotels-page">
+        <header class="hotels-hero">
+          <p class="hotels-eyebrow">STAY A LITTLE CLOSER TO THE JOURNEY</p>
+          <h1>FIND YOUR CEBU STAY.</h1>
+          <p>Explore real stays near the places you want to visit. Set your budget, choose what matters, and compare your
+            options.</p>
+        </header>
+
+        <aside class="hotels-notice" role="note">
+          <i class="bx bx-info-circle" aria-hidden="true"></i>
+          <p><strong>Real properties, sample prices and scores.</strong> Sample bookings are saved only in this browser;
+            they do not contact a hotel, confirm a room, or process payment. Property photos are credited to their creators.
+            Prices and availability are not live. Odyssey does not make real reservations; use the external search link to
+            verify details and book with a provider. Location data ©
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>.</p>
+        </aside>
+
+        <section class="hotel-reservations hotel-reservations--list" aria-labelledby="hotel-reservations-title">
+          <div class="hotel-reservations-heading">
+            <div>
+              <h2 id="hotel-reservations-title">MY SAMPLE BOOKINGS</h2>
+              <p>Review or cancel bookings saved in this browser. These are not hotel reservations.</p>
+            </div>
+          </div>
+          <ul class="hotel-reservation-list" id="hotel-reservation-list" aria-live="polite"></ul>
+          <p class="hotel-reservation-status" id="hotel-reservation-status" role="status"></p>
+        </section>
+
+        <form class="hotel-filters" id="hotel-filters">
+          <div class="hotel-filter-grid">
+            <label class="hotel-field hotel-field--destination" for="hotel-destination">Destination
+              <select id="hotel-destination" name="destination"></select>
+            </label>
+            <label class="hotel-field" for="check-in">Check-in
+              <input id="check-in" name="checkin" type="date" required>
+            </label>
+            <label class="hotel-field" for="check-out">Check-out
+              <input id="check-out" name="checkout" type="date" required>
+            </label>
+            <label class="hotel-field" for="hotel-guests">Guests
+              <select id="hotel-guests" name="guests">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5+ guests</option>
+              </select>
+            </label>
+          </div>
+          <div class="hotel-budget">
+            <label for="hotel-budget">Maximum nightly budget</label>
+            <input id="hotel-budget" name="budget" type="range" min="1000" max="15000" step="500" value="15000">
+            <output id="budget-value" for="hotel-budget">PHP 15,000</output>
+          </div>
+          <fieldset class="hotel-preferences">
+            <legend>What matters to you?</legend>
+            <label><input type="checkbox" name="preference" value="beach"> Beach</label>
+            <label><input type="checkbox" name="preference" value="nature"> Nature</label>
+            <label><input type="checkbox" name="preference" value="family"> Family-friendly</label>
+            <label><input type="checkbox" name="preference" value="pool"> Pool</label>
+            <label><input type="checkbox" name="preference" value="city"> City</label>
+          </fieldset>
+          <div class="hotel-filter-actions">
+            <button class="btn" type="submit">UPDATE STAYS</button>
+            <button class="btn btn-ghost" id="hotel-near-me" type="button"><i class="bx bx-current-location"
+                aria-hidden="true"></i> NEAR ME</button>
+            <p class="hotel-location-status" id="hotel-location-status" role="status">Choose a destination or use your location to rank nearby stays.</p>
+          </div>
+        </form>
+
+        <section class="hotel-results" aria-labelledby="hotel-results-title">
+          <div class="hotel-results-heading">
+            <div>
+              <h2 class="ed" id="hotel-results-title">STAYS FOR YOUR JOURNEY</h2>
+              <p id="hotel-summary" role="status" aria-live="polite"></p>
+            </div>
+            <label class="hotel-sort" for="hotel-sort">Sort by
+              <select id="hotel-sort">
+                <option value="recommended">Recommended</option>
+                <option value="price">Lowest price</option>
+                <option value="distance">Nearest</option>
+              </select>
+            </label>
+          </div>
+          <ul class="hotel-grid" id="hotel-grid"></ul>
+        </section>
+
+        <section class="hotel-compare" id="hotel-compare" aria-labelledby="hotel-compare-title" hidden>
+          <div class="hotel-compare-heading">
+            <div>
+              <h2 class="ed" id="hotel-compare-title">COMPARE YOUR SHORTLIST</h2>
+              <p>Compare sample nightly prices, estimated trip totals, and distance.</p>
+            </div>
+            <button type="button" class="hotel-clear" id="hotel-clear">Clear shortlist</button>
+          </div>
+          <div class="hotel-compare-table-wrap" id="hotel-compare-table"></div>
+        </section>
+      </div>
+    </main>
+    <script src="../js/main.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/utils.js"></script>
+    <script src="../js/destination-data.js"></script>
+    <script src="../js/hotel-data.js"></script>
+    <script src="../js/hotel-bookings.js"></script>
+    <script src="../js/hotels.js"></script>
+  </body>
+
+</html>
