@@ -103,7 +103,7 @@
   .hotel-budget input{grid-column:1/-1;grid-row:2}
   .hotel-preferences{gap:8px}
   .hotel-preferences label{font-size:var(--text-caption)}
-  .hotel-results-heading,.hotel-compare-heading{align-items:flex-start;flex-direction:column}
+  .hotel-results-heading{align-items:flex-start;flex-direction:column}
   .hotel-sort{width:100%}
   .hotel-grid{grid-template-columns:1fr}
   .hotel-card{grid-template-columns:1fr}
@@ -111,12 +111,10 @@
   .hotel-card__info{padding:18px}
   .hotel-card__actions{grid-column:auto;grid-template-columns:1fr 1fr;padding:16px;border-top:1px solid var(--neutral-80)}
   .hotel-price{grid-column:1/-1}
-  .hotel-compare-toggle{grid-column:1/-1}
   .hotel-detail-layout{grid-template-columns:1fr}
   .hotel-booking-panel{position:static;grid-row:2}
   .hotel-detail-gallery img{height:clamp(220px,60vw,360px)}
   .hotel-feature-list{grid-template-columns:1fr}
-  .hotel-compare{padding:20px 14px}
   .hotel-filter-actions .btn{flex:1}
   .hotel-location-status{flex-basis:100%}
 }

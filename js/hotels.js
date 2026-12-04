@@ -1,4 +1,4 @@
-/* ODYSSEY – hotel discovery prototype: budget/preference filtering, local ranking and comparison. */
+/* ODYSSEY - hotel discovery prototype: budget/preference filtering and local ranking. */
 (function () {
   "use strict";
 
@@ -18,11 +18,8 @@
   var resultsTitle = document.getElementById("hotel-results-title");
   var summary = document.getElementById("hotel-summary");
   var locationStatus = document.getElementById("hotel-location-status");
-  var compareSection = document.getElementById("hotel-compare");
-  var compareTable = document.getElementById("hotel-compare-table");
   var reservationsList = document.getElementById("hotel-reservation-list");
   var reservationStatus = document.getElementById("hotel-reservation-status");
-  var selected = [];
   var userLocation = null;
   var currentSort = "recommended";
 
@@ -125,13 +122,12 @@
 
   function cardHTML(item) {
     var hotel = item.hotel;
-    var selectedClass = selected.indexOf(hotel.id) !== -1 ? " is-selected" : "";
     var distanceText = item.distance == null ? "" : '<span><i class="bx bx-map-pin" aria-hidden="true"></i> ' + item.distance.toFixed(1) + " km from " + (userLocation ? "you" : "destination") + "</span>";
     var tags = hotel.tags.filter(function (tag) { return tag !== "budget"; }).slice(0, 4).map(function (tag) {
       return '<span class="hotel-tag">' + O.esc(tag) + "</span>";
     }).join("");
     return [
-      '<li class="hotel-card' + selectedClass + '">',
+      '<li class="hotel-card">',
       '  <div class="hotel-card__photo"><img src="' + O.esc(O.root + hotel.photo) + '" width="678" height="452" alt="' + O.esc(hotel.photoAlt) + '" loading="lazy" decoding="async"><span>PROPERTY PHOTO</span>' + photoCreditHTML(hotel) + "</div>",
       '  <div class="hotel-card__info">',
       '    <div class="hotel-card__top"><span class="hotel-type">' + O.esc(hotel.type) + '</span><span class="hotel-rating"><i class="bx bxs-star" aria-hidden="true"></i> ' + hotel.rating.toFixed(1) + ' <small>sample rating</small></span></div>',
@@ -144,42 +140,10 @@
       '  <div class="hotel-card__actions">',
       '    <p class="hotel-price"><span>Sample rate from</span><strong>PHP ' + hotel.price.toLocaleString("en-PH") + '</strong> <span>/ night</span><small>PHP ' + (hotel.price * nights()).toLocaleString("en-PH") + " estimated lodging for " + nights() + (nights() === 1 ? " night" : " nights") + "</small></p>",
       '    <a class="hotel-detail-link" href="' + O.esc(hotelDetailsURL(hotel)) + '">VIEW DETAILS <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>',
-      '    <a class="hotel-book-link" href="' + O.esc(O.hotelSearchURL(hotel, checkin.value, checkout.value, guests.value)) + '" target="_blank" rel="noopener noreferrer">CHECK AVAILABILITY <i class="bx bx-link-external" aria-hidden="true"></i></a>',
-      '    <button class="hotel-compare-toggle" type="button" data-compare="' + O.esc(hotel.id) + '" aria-pressed="' + (selected.indexOf(hotel.id) !== -1) + '">' + (selected.indexOf(hotel.id) !== -1 ? "ADDED TO COMPARE" : "ADD TO COMPARE") + "</button>",
+      '    <a class="hotel-book-link" href="' + O.esc(hotelDetailsURL(hotel)) + '">BOOK HOTEL <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>',
       "  </div>",
       "</li>"
     ].join("\n");
-  }
-
-  function renderComparison() {
-    var selectedHotels = selected.map(function (id) {
-      var hotel = hotels.filter(function (item) { return item.id === id; })[0];
-      return hotel ? { hotel: hotel, distance: distance(hotel) } : null;
-    }).filter(Boolean);
-    compareSection.hidden = !selectedHotels.length;
-    if (!selectedHotels.length) {
-      compareTable.innerHTML = "";
-      return;
-    }
-
-    var columns = selectedHotels.map(function (item) {
-      return '<th scope="col"><span>' + O.esc(item.hotel.name) + '</span><button type="button" class="hotel-remove" data-remove="' + O.esc(item.hotel.id) + '" aria-label="Remove ' + O.esc(item.hotel.name) + ' from comparison">Remove</button></th>';
-    }).join("");
-    var rows = [
-      ["Area", function (item) { return O.esc(item.hotel.area); }],
-      ["Type", function (item) { return O.esc(item.hotel.type); }],
-      ["Sample price / night", function (item) { return "PHP " + item.hotel.price.toLocaleString("en-PH"); }],
-      ["Estimated total (" + nights() + (nights() === 1 ? " night)" : " nights)"), function (item) { return "PHP " + (item.hotel.price * nights()).toLocaleString("en-PH"); }],
-      ["Rating (sample)", function (item) { return item.hotel.rating.toFixed(1) + " / 5"; }],
-      ["Distance", function (item) { return item.distance == null ? "Choose a destination for distance" : item.distance.toFixed(1) + " km"; }],
-      ["Features", function (item) { return O.esc(item.hotel.tags.filter(function (tag) { return tag !== "budget"; }).join(", ")); }]
-    ];
-    compareTable.innerHTML = '<table><thead><tr><th scope="col">Details</th>' + columns + "</tr></thead><tbody>" +
-      rows.map(function (row) {
-        return "<tr><th scope=\"row\">" + row[0] + "</th>" + selectedHotels.map(function (item) {
-          return "<td>" + row[1](item) + "</td>";
-        }).join("") + "</tr>";
-      }).join("") + "</tbody></table>";
   }
 
   function render() {
@@ -199,7 +163,6 @@
     grid.innerHTML = items.length
       ? items.map(cardHTML).join("")
       : '<li class="hotel-empty">No stays match these filters. Try increasing your budget or changing your preferences.</li>';
-    renderComparison();
   }
 
   function renderReservations() {
@@ -262,31 +225,6 @@
       button.disabled = false;
     });
   });
-  grid.addEventListener("click", function (event) {
-    var button = event.target.closest("[data-compare]");
-    if (!button) return;
-    var id = button.dataset.compare;
-    if (selected.indexOf(id) !== -1) {
-      selected = selected.filter(function (item) { return item !== id; });
-    } else if (selected.length >= 3) {
-      locationStatus.textContent = "You can compare up to three stays at a time. Remove one to add another.";
-      return;
-    } else {
-      selected.push(id);
-    }
-    render();
-  });
-  compareTable.addEventListener("click", function (event) {
-    var button = event.target.closest("[data-remove]");
-    if (!button) return;
-    selected = selected.filter(function (id) { return id !== button.dataset.remove; });
-    render();
-  });
-  document.getElementById("hotel-clear").addEventListener("click", function () {
-    selected = [];
-    render();
-  });
-
   if (requestedDestination && destinationSelect.value) {
     locationStatus.textContent = "Stays are ranked by distance from the destination you selected.";
   }

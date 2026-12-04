@@ -20,7 +20,7 @@ digital experience.
 
 The platform supports independent travel research and trip planning. Its
 hotel-discovery prototype presents real Cebu properties and credited property
-photos, with budget and preference filters, nearby ranking, and comparisons.
+photos, with budget and preference filters and nearby ranking.
 Prices and scores are illustrative rather than live. Visitors can save and
 cancel reservations with lead guest details stored in their browser, but these
 records are not sent to a hotel and do not confirm a room. Odyssey is **not** a
@@ -69,8 +69,8 @@ The primary navigation shown in the design includes:
 destination discovery. |
 | Destinations | Lets visitors browse and explore
 places across Cebu. |
-| Find a Stay | Filters and compares sample
-accommodation listings. |
+| Stays | Filters and ranks real accommodation
+listings. |
 | About | Explains the website and its
 purpose. |
 | Contact Us | Provides a channel for questions,
@@ -145,8 +145,8 @@ cultural heritage.
 
 The hotel-discovery prototype helps visitors explore real Cebu properties
 near a selected destination or their current location. Visitors can set
-travel dates and guests, filter by nightly budget and preferences, rank
-nearby listings, and compare up to three options. Property names, locations,
+travel dates and guests, filter by nightly budget and preferences, and rank
+nearby listings. Property names, locations,
 and descriptions are based on official hotel pages, OpenStreetMap, and the
 linked image descriptions; photos are locally stored with creator and license
 credits shown in the interface and recorded in
@@ -205,8 +205,8 @@ Topics represented include: - Finding destinations near the visitor. -
 Using the interactive map and destination information. - Whether Odyssey
 provides tour or hotel bookings. - How to contact the Odyssey team.
 
-Odyssey helps visitors discover and compare real properties with illustrative
-prices and scores, but does not provide live inventory or actual bookings.
+Odyssey helps visitors discover real properties with illustrative prices and
+scores, but does not provide live inventory or actual bookings.
 Visitors can save or cancel local reservation records in their browser; actual
 reservations must be made independently through external providers.
 
@@ -394,11 +394,9 @@ questions. |
 | FR-09 | Policy access | Make Privacy Policy and
 Terms of Service
 available. |
-| FR-10 | Hotel discovery | Filter real stays using sample prices by
-destination, budget, dates,
-and preferences; rank nearby
-options and compare up to
-three listings. |
+| FR-10 | Hotel discovery | Filter real stays using illustrative prices,
+destination, budget, dates, and
+preferences; rank by destination proximity. |
 
 ## 10. Non-Functional Considerations
 
