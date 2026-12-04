@@ -79,8 +79,8 @@ feedback, and suggestions. |
 discovery experience. |
 
 Supporting content and information pages represented in the design
-include destination detail pages, FAQs, a Privacy Policy, and Terms of
-Service.
+include destination detail pages, a My Reservations page, FAQs, a Privacy
+Policy, and Terms of Service.
 
 ## 5. Main Pages and Features
 
@@ -154,11 +154,12 @@ credits shown in the interface and recorded in
 illustrative, and availability is not checked. Visitors can save and cancel
 reservations with lead guest contact details in the current browser; the
 details are not sent to the property, no room is confirmed, and no payment is
-processed. External provider searches are offered so visitors can verify
-current details and make an actual booking independently. Location access is
-requested only after the visitor selects “Near me”. A dedicated stay-details
-view shows property details, editable dates and guests, an estimated price
-breakdown, and a reservation form.
+processed. Visitors review or cancel saved records on the dedicated My
+Reservations page, linked from Stays and the site footer. External provider
+searches are offered so visitors can verify current details and make an actual
+booking independently. Location access is requested only after the visitor
+selects “Near me”. A dedicated stay-details view shows property details,
+editable dates and guests, an estimated price breakdown, and a reservation form.
 
 ### 5.5 Explore Map
 

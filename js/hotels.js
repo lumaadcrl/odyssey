@@ -18,8 +18,6 @@
   var resultsTitle = document.getElementById("hotel-results-title");
   var summary = document.getElementById("hotel-summary");
   var locationStatus = document.getElementById("hotel-location-status");
-  var reservationsList = document.getElementById("hotel-reservation-list");
-  var reservationStatus = document.getElementById("hotel-reservation-status");
   var userLocation = null;
   var currentSort = "recommended";
 
@@ -165,22 +163,6 @@
       : '<li class="hotel-empty">No stays match these filters. Try increasing your budget or changing your preferences.</li>';
   }
 
-  function renderReservations() {
-    try {
-      O.hotelBookings.render(reservationsList);
-    } catch (error) {
-      reservationsList.innerHTML = '<li class="hotel-reservation-empty">' + O.esc(error.message) + "</li>";
-    }
-  }
-
-  O.hotelBookings.bindCancel(reservationsList, function () {
-    renderReservations();
-    reservationStatus.textContent = "Reservation cancelled in this browser. The hotel was not notified.";
-  }, function (error) {
-    reservationStatus.textContent = error.message;
-  });
-  window.addEventListener("storage", renderReservations);
-
   budgetInput.addEventListener("input", render);
   form.addEventListener("change", function (event) {
     if (event.target === checkin) {
@@ -228,6 +210,5 @@
   if (requestedDestination && destinationSelect.value) {
     locationStatus.textContent = "Stays are ranked by distance from the destination you selected.";
   }
-  renderReservations();
   render();
 })();

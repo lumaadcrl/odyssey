@@ -110,11 +110,7 @@
     '      <button class="hotel-book-now" id="hotel-book-now" type="submit" form="hotel-booking-form">BOOK HOTEL</button>',
     '      <p class="hotel-external-note">This saves your reservation details in this browser only. The hotel is not notified, no room is confirmed, and no payment is collected.</p>',
     '      <p class="hotel-booking-status" id="hotel-booking-status" role="status"></p>',
-    '      <section class="hotel-reservations hotel-reservations--detail" aria-labelledby="hotel-reservations-title">',
-    '        <h2 id="hotel-reservations-title">MY RESERVATIONS</h2>',
-    '        <p>Review or cancel reservations saved in this browser. They have not been submitted to the hotel.</p>',
-    '        <ul class="hotel-reservation-list" id="hotel-reservation-list" aria-live="polite"></ul>',
-    "      </section>",
+    '      <a class="hotel-reservations-link hotel-reservations-link--detail" href="' + O.esc(O.root + "pages/reservations.html") + '"><i class="bx bx-calendar-check" aria-hidden="true"></i> VIEW MY RESERVATIONS</a>',
     "    </aside>",
     '    <div class="hotel-detail-main">',
     '      <figure class="hotel-detail-gallery">',
@@ -149,7 +145,6 @@
   var guestEmail = document.getElementById("detail-guest-email");
   var guestPhone = document.getElementById("detail-guest-phone");
   var bookingForm = document.getElementById("hotel-booking-form");
-  var reservationsList = document.getElementById("hotel-reservation-list");
   var status = document.getElementById("hotel-booking-status");
   var continueLink = document.getElementById("hotel-continue");
   var providerLink = document.getElementById("hotel-provider-link");
@@ -202,23 +197,6 @@
   guestSelect.addEventListener("change", updateEstimate);
   updateEstimate();
 
-  function renderReservations() {
-    try {
-      O.hotelBookings.render(reservationsList);
-    } catch (error) {
-      reservationsList.innerHTML = '<li class="hotel-reservation-empty">' + O.esc(error.message) + "</li>";
-    }
-  }
-
-  O.hotelBookings.bindCancel(reservationsList, function () {
-    renderReservations();
-    status.setAttribute("role", "status");
-    status.textContent = "Reservation cancelled in this browser. The hotel was not notified.";
-  }, function (error) {
-    status.setAttribute("role", "alert");
-    status.textContent = error.message;
-  });
-
   bookingForm.addEventListener("submit", function (event) {
     event.preventDefault();
     if (checkout.value <= checkin.value) {
@@ -233,7 +211,6 @@
         email: guestEmail.value,
         phone: guestPhone.value
       });
-      renderReservations();
       status.setAttribute("role", "status");
       status.textContent = "Reservation " + booking.id + " was saved on this browser. It was not sent to the hotel and is not confirmed.";
     } catch (error) {
@@ -242,6 +219,4 @@
     }
   });
 
-  renderReservations();
-  window.addEventListener("storage", renderReservations);
 })();

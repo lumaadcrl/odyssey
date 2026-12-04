@@ -376,12 +376,15 @@ body[data-page="home"]{text-transform:uppercase}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* ---------- HOTEL DISCOVERY PROTOTYPE ---------- */
-.hotels-page{padding-top:48px;padding-bottom:110px;background-image:radial-gradient(ellipse at 12% 38%,rgba(242,166,90,.14),transparent 38%),radial-gradient(ellipse at 88% 58%,rgba(221,235,242,.1),transparent 34%);background-repeat:no-repeat}
+.hotels-page,.reservations-page{padding-top:48px;padding-bottom:110px;background-image:radial-gradient(ellipse at 12% 38%,rgba(242,166,90,.14),transparent 38%),radial-gradient(ellipse at 88% 58%,rgba(221,235,242,.1),transparent 34%);background-repeat:no-repeat}
 .hotels-hero{max-width:820px;margin:24px auto 34px;text-align:center}
 .hotels-eyebrow{font-weight:700;font-size:var(--text-detail);letter-spacing:.12em;color:var(--color-sand)}
-.hotels-hero h1{margin-top:12px;font-family:var(--font-editorial);font-size:var(--text-display-lg);line-height:1.12;color:var(--color-white)}
-.hotels-hero>p:last-child{max-width:650px;margin:20px auto 0;font-size:var(--text-body)}
-.hotels-notice{display:flex;align-items:flex-start;gap:14px;margin:0 auto 28px;padding:18px 22px;border:1px solid rgba(242,166,90,.55);border-radius:18px;background:rgba(8,41,64,.55);color:var(--color-mist)}
+.hotels-hero h1,.reservations-hero h1{margin-top:12px;font-family:var(--font-editorial);font-size:var(--text-display-lg);line-height:1.12;color:var(--color-white)}
+.hotels-hero>p:not(.hotels-eyebrow),.reservations-hero>p:not(.hotels-eyebrow){max-width:650px;margin:20px auto 0;font-size:var(--text-body)}
+.hotel-reservations-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;margin-top:22px;padding:9px 16px;border:1px solid rgba(221,235,242,.6);border-radius:999px;background:rgba(221,235,242,.1);color:var(--color-white);font-size:var(--text-detail);font-weight:700;letter-spacing:.04em}
+.hotel-reservations-link:hover{border-color:var(--color-sand);background:rgba(242,166,90,.14);color:var(--color-sand)}
+.hotel-reservations-link--detail{display:flex;margin-top:12px}
+.hotels-notice{display:flex;align-items:flex-start;gap:14px;margin:42px auto 0;padding:18px 22px;border:1px solid rgba(242,166,90,.55);border-radius:18px;background:rgba(8,41,64,.55);color:var(--color-mist)}
 .hotels-notice i{flex:none;padding-top:2px;color:var(--color-sand);font-size:22px}
 .hotels-notice p{font-size:var(--text-caption);line-height:1.5}
 .hotels-notice strong{color:var(--color-white)}
@@ -478,11 +481,19 @@ body[data-page="home"]{text-transform:uppercase}
 .hotel-book-now:hover{background:var(--color-ocean);color:var(--color-white)}
 .hotel-book-now:focus-visible,.hotel-reservation-cancel:focus-visible,.hotel-cancel-keep:focus-visible,.hotel-cancel-confirm:focus-visible{outline:2px solid var(--color-ocean);outline-offset:3px}
 .hotel-reservations{margin-top:20px;padding:16px;border:1px solid var(--neutral-80);border-radius:16px;background:var(--color-mist);color:var(--color-deep-ocean)}
-.hotel-reservations--list{margin:0 0 30px;padding:20px 22px;background:var(--color-white)}
+.reservations-page{min-height:65vh}
+.reservations-hero{max-width:820px;margin:24px auto 34px;text-align:center}
+.reservations-back-link{display:inline-flex;align-items:center;gap:6px;margin-top:22px;color:var(--color-sand);font-size:var(--text-detail);font-weight:700;letter-spacing:.04em}
+.reservations-back-link:hover{text-decoration:underline;text-underline-offset:4px}
+.hotel-reservations--page{margin-top:30px;padding:24px;border:1px solid rgba(221,235,242,.32);border-radius:22px;background:rgba(8,41,64,.58);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:var(--color-mist)}
+.hotel-reservations--page .hotel-reservations-heading h2{color:var(--color-white)}
+.hotel-reservations--page .hotel-reservations-heading p{color:var(--color-mist)}
+.hotel-reservations--page .hotel-reservation-status{color:var(--color-sand)}
 .hotel-reservations h2{font-size:var(--text-caption);font-weight:700;color:var(--color-deep-ocean)}
 .hotel-reservations>p,.hotel-reservations-heading p{margin-top:6px;font-size:var(--text-detail);line-height:1.45;color:var(--color-ocean)}
 .hotel-reservation-list{display:grid;gap:10px;margin-top:12px;padding:0;list-style:none}
 .hotel-reservation-card,.hotel-reservation-empty{padding:12px;border:1px solid var(--neutral-80);border-radius:12px;background:var(--color-white)}
+.hotel-reservations--page .hotel-reservation-card{color:var(--color-deep-ocean)}
 .hotel-reservation-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
 .hotel-reservation-heading strong{font-size:var(--text-detail)}
 .hotel-reservation-heading a{color:var(--color-deep-ocean);text-decoration:underline;text-underline-offset:2px}
@@ -495,6 +506,7 @@ body[data-page="home"]{text-transform:uppercase}
 .hotel-reservation-cancelled{font-size:var(--text-detail);font-weight:700;color:var(--color-plum-tint)}
 .hotel-reservation-card.is-cancelled{opacity:.78}
 .hotel-reservation-empty{font-size:var(--text-detail);line-height:1.45;color:var(--color-ocean)}
+.hotel-reservation-error{padding:12px;border:1px solid #a84242;border-radius:12px;background:#fff0f0;color:#7a1f1f;font-size:var(--text-detail);line-height:1.45}
 .hotel-reservation-status{min-height:16px;margin-top:6px;font-size:var(--text-detail);color:var(--color-plum-tint)}
 .hotel-cancel-modal .modal-box{max-width:520px;padding:24px}
 .hotel-cancel-dialog{padding:34px 10px 10px;color:var(--color-mist)}

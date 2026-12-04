@@ -95,8 +95,10 @@
 }
 @media (max-width:768px){
   .hotels-page{padding-top:20px;padding-bottom:80px}
+  .reservations-page{padding-top:20px;padding-bottom:80px}
   .hotels-hero{margin-top:26px}
-  .hotels-hero>p:last-child{font-size:var(--text-caption)}
+  .reservations-hero{margin-top:26px}
+  .hotels-hero>p:not(.hotels-eyebrow),.reservations-hero>p:not(.hotels-eyebrow){font-size:var(--text-caption)}
   .hotel-filters{padding:20px 16px}
   .hotel-filter-grid{grid-template-columns:1fr 1fr;gap:12px}
   .hotel-budget{grid-template-columns:1fr auto;gap:10px}
@@ -117,4 +119,5 @@
   .hotel-feature-list{grid-template-columns:1fr}
   .hotel-filter-actions .btn{flex:1}
   .hotel-location-status{flex-basis:100%}
+  .hotel-reservations--page{padding:18px 14px}
 }

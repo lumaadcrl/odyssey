@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/jpeg" href="../assets/images/brand-logo.jpg">
+    <title>My Reservations | Odyssey</title>
+    <meta name="description" content="Review or cancel reservations saved in this browser.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="../css/design-tokens.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+  </head>
+
+  <body data-root="../" data-page="reservations">
+    <main id="main">
+      <div class="container reservations-page">
+        <header class="reservations-hero">
+          <p class="hotels-eyebrow">YOUR TRAVEL PLANS</p>
+          <h1>MY RESERVATIONS.</h1>
+          <p>Review or cancel reservations saved in this browser. They have not been sent to the hotel and do not confirm a room.</p>
+          <a class="reservations-back-link" href="hotels.html"><i class="bx bx-left-arrow-alt" aria-hidden="true"></i> BACK TO STAYS</a>
+        </header>
+
+        <section class="hotel-reservations hotel-reservations--page" aria-labelledby="reservations-list-title">
+          <div class="hotel-reservations-heading">
+            <div>
+              <h2 id="reservations-list-title">SAVED RESERVATIONS</h2>
+              <p>Use the cancellation control to update a reservation stored on this device.</p>
+            </div>
+          </div>
+          <ul class="hotel-reservation-list" id="hotel-reservation-list" aria-live="polite"></ul>
+          <p class="hotel-reservation-status" id="hotel-reservation-status" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+    </main>
+    <script src="../js/main.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/utils.js"></script>
+    <script src="../js/hotel-bookings.js"></script>
+    <script src="../js/reservations.js"></script>
+  </body>
+
+</html>

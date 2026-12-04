@@ -46,6 +46,7 @@
         <ul>
           <li>${link("pages/destinations.html", "Destinations", "x")}</li>
           <li>${link("pages/hotels.html", "Stays", "x")}</li>
+          <li>${link("pages/reservations.html", "My Reservations", "x")}</li>
           <li>${link("pages/destinations.html#categories", "Categories", "x")}</li>
           <li>${link("pages/about.html", "Travel Guides", "x")}</li>
           <li>${link("pages/explore-map.html", "Interactive Map", "x")}</li>
