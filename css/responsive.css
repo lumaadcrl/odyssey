@@ -120,4 +120,8 @@
   .hotel-filter-actions .btn{flex:1}
   .hotel-location-status{flex-basis:100%}
   .hotel-reservations--page{padding:18px 14px}
+  .hotel-reservation-card,.hotel-reservation-empty{padding:18px}
+  .hotel-reservation-summary{grid-template-columns:1fr 1fr;gap:14px 10px;padding:14px}
+  .hotel-reservation-actions{align-items:stretch}
+  .hotel-reservation-view,.hotel-reservation-cancel{justify-content:center;flex:1}
 }

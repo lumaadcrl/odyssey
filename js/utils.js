@@ -43,11 +43,8 @@
     return "https://www.google.com/travel/search?" + params.toString();
   };
 
-  O.directionsURL = function (d) {
-    if (d.lat == null) {
-      return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(d.title + " Cebu Philippines");
-    }
-    return "https://www.google.com/maps/dir/?api=1&destination=" + d.lat + "," + d.lng;
+  O.mapURL = function (d) {
+    return O.detailsURL(d) + "#map-section";
   };
 
   O.hasCoords = function (d) {
@@ -201,8 +198,8 @@
       "    </dl>",
       '    <div class="spot-card__actions">',
       '      <a class="btn" href="' + O.detailsURL(d) + '">VIEW DETAILS <span class="arr" aria-hidden="true"></span></a>',
-      '      <a class="btn btn-ghost" href="' + O.directionsURL(d) + '" target="_blank" rel="noopener noreferrer">',
-      "        <i class='bx bx-navigation' aria-hidden='true'></i> GET DIRECTIONS",
+      '      <a class="btn btn-ghost" href="' + O.mapURL(d) + '">',
+      "        <i class='bx bx-map' aria-hidden='true'></i> VIEW ON MAP",
       "      </a>",
       '      <a class="btn btn-ghost spot-card__stay-link" href="' + O.hotelsURL(d) + '"><i class="bx bx-building-house" aria-hidden="true"></i> FIND STAYS NEARBY</a>',
       "    </div>",

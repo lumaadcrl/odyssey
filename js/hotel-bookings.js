@@ -133,12 +133,19 @@
     render: function (container) {
       var bookings = read();
       if (!bookings.length) {
-        container.innerHTML = '<li class="hotel-reservation-empty">No reservations yet. Choose a stay to get started.</li>';
+        container.innerHTML = [
+          '<li class="hotel-reservation-empty">',
+          '  <i class="bx bx-calendar-x" aria-hidden="true"></i>',
+          "  <h3>No saved stays yet</h3>",
+          "  <p>When you save a stay, its dates and details will appear here.</p>",
+          '  <a class="hotel-reservation-view" href="' + O.esc(O.root + "pages/hotels.html") + '">EXPLORE STAYS <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>',
+          "</li>"
+        ].join("\n");
         return;
       }
       container.innerHTML = bookings.map(function (booking) {
         var active = booking.status === "active";
-        var status = active ? "SAVED LOCALLY — NOT SUBMITTED" : "CANCELLED";
+        var status = active ? "SAVED · NOT CONFIRMED" : "CANCELLED";
         var action = active
           ? '<button class="hotel-reservation-cancel" type="button" data-cancel-booking="' + O.esc(booking.id) +
             '" aria-label="Cancel reservation for ' + O.esc(booking.hotelName) + ", " +
@@ -147,13 +154,23 @@
           : '<span class="hotel-reservation-cancelled">Cancelled' + (booking.cancelledAt ? " " + O.esc(formatDate(booking.cancelledAt.slice(0, 10))) : "") + "</span>";
         return [
           '<li class="hotel-reservation-card' + (active ? "" : " is-cancelled") + '">',
-          '  <div class="hotel-reservation-heading"><strong><a href="' + O.esc(detailURL(booking)) + '">' + O.esc(booking.hotelName) + '</a></strong><span class="hotel-reservation-badge">' + status + "</span></div>",
-          '  <p>' + O.esc(formatDate(booking.checkin)) + " – " + O.esc(formatDate(booking.checkout)) + " · " + booking.guests + (booking.guests === 1 ? " guest" : " guests") + " · PHP " + booking.estimatedTotal.toLocaleString("en-PH") + " estimated total</p>",
+          '  <div class="hotel-reservation-heading">',
+          '    <div><p class="hotel-reservation-kicker">' + O.esc(booking.hotelArea || "CEBU") + '</p><h3><a href="' + O.esc(detailURL(booking)) + '">' + O.esc(booking.hotelName) + "</a></h3></div>",
+          '    <span class="hotel-reservation-badge' + (active ? " is-active" : "") + '">' + status + "</span>",
+          "  </div>",
+          '  <div class="hotel-reservation-summary">',
+          '    <div><span>CHECK-IN</span><strong>' + O.esc(formatDate(booking.checkin)) + "</strong></div>",
+          '    <div><span>CHECK-OUT</span><strong>' + O.esc(formatDate(booking.checkout)) + "</strong></div>",
+          '    <div><span>GUESTS</span><strong>' + booking.guests + (booking.guests === 1 ? " guest" : " guests") + "</strong></div>",
+          '    <div><span>ESTIMATED TOTAL</span><strong>PHP ' + booking.estimatedTotal.toLocaleString("en-PH") + "</strong></div>",
+          "  </div>",
+          '  <div class="hotel-reservation-details">',
           booking.guestName
-            ? '  <p>Lead guest: ' + O.esc(booking.guestName) + " · " + O.esc(booking.guestEmail) + " · " + O.esc(booking.guestPhone) + "</p>"
-            : '  <p class="hotel-reservation-reference">Guest contact details were not saved with this older reservation.</p>',
-          '  <p class="hotel-reservation-reference">Reservation reference: ' + O.esc(booking.id) + "</p>",
-          '  <div class="hotel-reservation-actions">' + action + "</div>",
+            ? '    <p><i class="bx bx-user" aria-hidden="true"></i> ' + O.esc(booking.guestName) + ' <span>·</span> ' + O.esc(booking.guestEmail) + ' <span>·</span> ' + O.esc(booking.guestPhone) + "</p>"
+            : '    <p>Guest contact details were not saved with this older reservation.</p>',
+          '    <p class="hotel-reservation-reference">REFERENCE ' + O.esc(booking.id) + "</p>",
+          "  </div>",
+          '  <div class="hotel-reservation-actions"><a class="hotel-reservation-view" href="' + O.esc(detailURL(booking)) + '">VIEW STAY <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>' + action + "</div>",
           "</li>"
         ].join("\n");
       }).join("\n");

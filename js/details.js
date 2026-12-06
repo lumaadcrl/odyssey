@@ -55,8 +55,7 @@
     "    <h1>" + O.esc(d.name) + "</h1>",
     "    <p class=\"d-hero__loc\"><i class='bx bx-map-pin' aria-hidden='true'></i> " + O.esc(d.address) + "</p>",
     '    <div class="d-hero__actions">',
-    '      <a class="btn" href="' + O.directionsURL(d) + '" target="_blank" rel="noopener noreferrer"><i class=\'bx bx-navigation\' aria-hidden=\'true\'></i> GET DIRECTIONS</a>',
-    '      <a class="btn btn-ghost" href="#map-section">VIEW ON MAP</a>',
+    '      <a class="btn" href="#map-section"><i class=\'bx bx-map\' aria-hidden=\'true\'></i> VIEW ON MAP</a>',
     '      <a class="btn btn-ghost" href="' + O.hotelsURL(d) + '"><i class="bx bx-building-house" aria-hidden="true"></i> FIND STAYS NEARBY</a>',
     "    </div>",
     "  </div>",
@@ -100,7 +99,7 @@
     section("facilities", "FACILITIES AND AMENITIES", list(d.facilities)),
 
     section("how", "HOW TO GET THERE", "<p>" + O.esc(d.how) + "</p>" +
-      '<p><a class="text-link" href="' + O.directionsURL(d) + '" target="_blank" rel="noopener noreferrer">Open live directions in Google Maps <i class=\'bx bx-right-arrow-alt\' aria-hidden=\'true\'></i></a></p>'),
+      '<p><a class="text-link" href="#map-section">See this destination on our interactive map <i class=\'bx bx-right-arrow-alt\' aria-hidden=\'true\'></i></a></p>'),
 
     section("tips", "TRAVEL TIPS AND REMINDERS", list(d.tips)),
 
@@ -108,7 +107,7 @@
       [
         '<ul class="d-list d-list--plain">',
         "  <li><strong>Local tourism office:</strong> Contact the Cebu Provincial Tourism Office or the city or municipal tourism office for current rates, schedules and permits.</li>",
-        "  <li><strong>Venue contact:</strong> Check the venue's official page or its Google Maps listing for the latest phone number.</li>",
+        "  <li><strong>Venue contact:</strong> Check the venue's official page for the latest phone number.</li>",
         "  <li><strong>Odyssey team:</strong> <a href=\"mailto:odyssey.ph@gmail.com\">odyssey.ph@gmail.com</a> &mdash; report outdated details or suggest corrections via the <a href=\"../contact.html\">contact form</a>.</li>",
         "</ul>"
       ].join("\n")),

@@ -74,6 +74,11 @@
       '" target="_blank" rel="noopener noreferrer">' + O.esc(hotel.propertySourceLabel) +
       ' <i class="bx bx-link-external" aria-hidden="true"></i></a></p>'
     : "";
+  var mapContent = Number.isFinite(hotel.lat) && Number.isFinite(hotel.lng)
+    ? '<iframe src="https://maps.google.com/maps?q=' + encodeURIComponent(hotel.lat + "," + hotel.lng) +
+      '&amp;z=15&amp;output=embed" title="Google Map showing ' + O.esc(hotel.name) +
+      '" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'
+    : '<p class="hotel-map-unavailable">A map location is not available for this property yet.</p>';
 
   root.innerHTML = [
     '<div class="container hotel-detail-page">',
@@ -124,6 +129,10 @@
     '        <p class="hotel-detail-description">' + O.esc(hotel.description) + "</p>",
     propertyLink,
     "      </header>",
+    '      <section class="hotel-map-panel" aria-labelledby="hotel-map-title">',
+    '        <div class="hotel-map-heading"><div><h2 id="hotel-map-title">Hotel location</h2><p>Explore ' + O.esc(hotel.name) + " on the map.</p></div><span>GOOGLE MAPS</span></div>",
+    '        <div class="hotel-map-frame">' + mapContent + "</div>",
+    "      </section>",
     '      <section class="hotel-feature-panel" aria-labelledby="hotel-features-title">',
     '        <h2 id="hotel-features-title">Property details</h2>',
     '        <ul class="hotel-feature-list">' + features + "</ul>",
