@@ -5,14 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/jpeg" href="../assets/images/brand-logo.jpg">
-    <title>Find a Stay | Odyssey</title>
+    <title>Stays, Tours &amp; Activities | Odyssey</title>
     <meta name="description"
-      content="Explore real hotel properties across Cebu and tailor recommendations to your budget and travel preferences.">
+      content="Search, filter, and book Cebu accommodations, guided tours, and outdoor activities directly on Odyssey.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
     <link rel="stylesheet" href="../css/design-tokens.css">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/platform.css">
     <link rel="stylesheet" href="../css/responsive.css">
   </head>
 
@@ -20,86 +21,143 @@
     <main id="main">
       <div class="container hotels-page">
         <header class="hotels-hero">
-          <p class="hotels-eyebrow">STAY A LITTLE CLOSER TO THE JOURNEY</p>
-          <h1>FIND YOUR CEBU STAY.</h1>
-          <p>Explore real stays near the places you want to visit. Set your budget, choose what matters, and find the
-            right option for your trip.</p>
-          <a class="hotel-reservations-link" href="reservations.html"><i class="bx bx-calendar-check"
-              aria-hidden="true"></i> MY RESERVATIONS</a>
+          <p class="hotels-eyebrow">BOOK DIRECTLY ON ODYSSEY</p>
+          <h1>CEBU STAYS, TOURS &amp; EXPERIENCES.</h1>
+          <p>Compare verified stays, guided island tours, and outdoor adventures across Cebu. Check live availability,
+            calculate total pricing, and reserve securely in one seamless checkout.</p>
+          <div class="profile-hero-links">
+            <a class="hotel-reservations-link" href="reservations.html"><i class="bx bx-calendar-check" aria-hidden="true"></i> MY RESERVATIONS</a>
+          </div>
         </header>
 
-        <form class="hotel-filters" id="hotel-filters">
-          <div class="hotel-filter-grid">
-            <label class="hotel-field hotel-field--destination" for="hotel-destination">Destination
-              <select id="hotel-destination" name="destination"></select>
-            </label>
-            <label class="hotel-field" for="check-in">Check-in
-              <input id="check-in" name="checkin" type="date" required>
-            </label>
-            <label class="hotel-field" for="check-out">Check-out
-              <input id="check-out" name="checkout" type="date" required>
-            </label>
-            <label class="hotel-field" for="hotel-guests">Guests
-              <select id="hotel-guests" name="guests">
-                <option value="1">1 guest</option>
-                <option value="2" selected>2 guests</option>
-                <option value="3">3 guests</option>
-                <option value="4">4 guests</option>
-                <option value="5">5+ guests</option>
-              </select>
-            </label>
+        <!-- Booking.com-inspired top search strip -->
+        <form class="bk-searchbar" id="hotel-filters" role="search">
+          <div class="bk-searchbar__field bk-searchbar__field--wide">
+            <label for="search-keyword"><i class="bx bx-search" aria-hidden="true"></i> Where or what are you looking for?</label>
+            <input id="search-keyword" name="q" type="search" placeholder="Resort, Kawasan, Moalboal, heritage..." autocomplete="off">
           </div>
-          <div class="hotel-budget">
-            <label for="hotel-budget">Maximum nightly budget</label>
-            <input id="hotel-budget" name="budget" type="range" min="1000" max="15000" step="500" value="15000">
-            <output id="budget-value" for="hotel-budget">PHP 15,000</output>
+          <div class="bk-searchbar__field">
+            <label for="hotel-destination"><i class="bx bx-map-pin" aria-hidden="true"></i> Near Destination</label>
+            <select id="hotel-destination" name="destination"></select>
           </div>
-          <fieldset class="hotel-preferences">
-            <legend>What matters to you?</legend>
-            <label><input type="checkbox" name="preference" value="beach"> Beach</label>
-            <label><input type="checkbox" name="preference" value="nature"> Nature</label>
-            <label><input type="checkbox" name="preference" value="family"> Family-friendly</label>
-            <label><input type="checkbox" name="preference" value="pool"> Pool</label>
-            <label><input type="checkbox" name="preference" value="city"> City</label>
-          </fieldset>
-          <div class="hotel-filter-actions">
-            <button class="btn" type="submit">UPDATE STAYS</button>
-            <button class="btn btn-ghost" id="hotel-near-me" type="button"><i class="bx bx-current-location"
-                aria-hidden="true"></i> NEAR ME</button>
-            <p class="hotel-location-status" id="hotel-location-status" role="status">Choose a destination or use your location to rank nearby stays.</p>
+          <div class="bk-searchbar__field">
+            <label for="service-kind"><i class="bx bx-category" aria-hidden="true"></i> Category</label>
+            <select id="service-kind" name="kind">
+              <option value="all">All Stays &amp; Experiences</option>
+              <option value="accommodation">Accommodations</option>
+              <option value="tour">Guided Tours</option>
+              <option value="activity">Activities &amp; Adventures</option>
+            </select>
+          </div>
+          <div class="bk-searchbar__field">
+            <label for="check-in"><i class="bx bx-calendar" aria-hidden="true"></i> Check-in / Date</label>
+            <input id="check-in" name="checkin" type="date" required>
+          </div>
+          <div class="bk-searchbar__field">
+            <label for="check-out"><i class="bx bx-calendar-event" aria-hidden="true"></i> Check-out</label>
+            <input id="check-out" name="checkout" type="date" required>
+          </div>
+          <div class="bk-searchbar__field">
+            <label for="hotel-guests"><i class="bx bx-group" aria-hidden="true"></i> Guests</label>
+            <select id="hotel-guests" name="guests">
+              <option value="1">1 guest</option>
+              <option value="2" selected>2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+              <option value="5">5 guests</option>
+              <option value="6">6+ guests</option>
+            </select>
+          </div>
+          <div class="bk-searchbar__actions">
+            <button class="btn bk-search-btn" type="submit">SEARCH</button>
           </div>
         </form>
 
-        <section class="hotel-results" aria-labelledby="hotel-results-title">
-          <div class="hotel-results-heading">
-            <div>
-              <h2 class="ed" id="hotel-results-title">STAYS FOR YOUR JOURNEY</h2>
-              <p id="hotel-summary" role="status" aria-live="polite"></p>
+        <div class="bk-toolbar">
+          <button class="btn btn-ghost bk-near-btn" id="hotel-near-me" type="button">
+            <i class="bx bx-current-location" aria-hidden="true"></i> RANK NEAR ME
+          </button>
+          <p class="hotel-location-status" id="hotel-location-status" role="status">
+            Select a destination or use your location to rank nearby stays and tours.
+          </p>
+          <button class="bk-filter-toggle" id="bk-filter-toggle" type="button" aria-expanded="false" aria-controls="bk-sidebar">
+            <i class="bx bx-slider-alt" aria-hidden="true"></i> Filters
+          </button>
+        </div>
+
+        <!-- Booking.com two-column layout: Faceted Sidebar + Listing Cards -->
+        <div class="bk-layout">
+          <aside class="bk-sidebar" id="bk-sidebar" aria-label="Filter results">
+            <div class="bk-sidebar__head">
+              <h2>Filter by</h2>
+              <button type="button" class="bk-reset-btn" id="bk-reset-filters">Reset all</button>
             </div>
-            <label class="hotel-sort" for="hotel-sort">Sort by
-              <select id="hotel-sort">
-                <option value="recommended">Recommended</option>
-                <option value="price">Lowest price</option>
-                <option value="distance">Nearest</option>
+
+            <div class="bk-filter-group">
+              <h3>Your budget (per night / person)</h3>
+              <div class="bk-budget-row">
+                <span>Up to</span>
+                <output id="budget-value" for="hotel-budget">PHP 15,000</output>
+              </div>
+              <input id="hotel-budget" name="budget" type="range" min="1000" max="15000" step="500" value="15000">
+            </div>
+
+            <div class="bk-filter-group">
+              <h3>Interests &amp; setting</h3>
+              <div class="bk-checklist">
+                <label><input type="checkbox" name="preference" value="beach"> Beach &amp; Coastal</label>
+                <label><input type="checkbox" name="preference" value="nature"> Nature &amp; Highlands</label>
+                <label><input type="checkbox" name="preference" value="adventure"> Adventure &amp; Waterfalls</label>
+                <label><input type="checkbox" name="preference" value="heritage"> Heritage &amp; Culture</label>
+                <label><input type="checkbox" name="preference" value="family"> Family-friendly</label>
+                <label><input type="checkbox" name="preference" value="pool"> Pool</label>
+                <label><input type="checkbox" name="preference" value="city"> City Center</label>
+              </div>
+            </div>
+
+            <div class="bk-filter-group">
+              <h3>Booking &amp; payment policies</h3>
+              <div class="bk-checklist">
+                <label><input type="checkbox" id="filter-free-cancel"> Free cancellation (Flexible)</label>
+                <label><input type="checkbox" id="filter-auto-confirm"> Instant confirmation</label>
+                <label><input type="checkbox" id="filter-cash"> Cash on arrival accepted</label>
+              </div>
+            </div>
+
+            <div class="bk-filter-group">
+              <h3>Guest review score</h3>
+              <select id="filter-rating" class="bk-select">
+                <option value="0">Any score</option>
+                <option value="4.0">4.0+ Very Good</option>
+                <option value="4.5">4.5+ Wonderful</option>
+                <option value="4.7">4.7+ Exceptional</option>
               </select>
-            </label>
-          </div>
-          <ul class="hotel-grid" id="hotel-grid"></ul>
-        </section>
+            </div>
+          </aside>
 
-        <aside class="hotels-notice" role="note">
-          <i class="bx bx-info-circle" aria-hidden="true"></i>
-          <p><strong>Real properties, illustrative prices and scores.</strong> Reservations and lead guest contact details
-            are saved only in this browser; nothing is sent to a hotel, no room is confirmed, and no payment is processed.
-            Property photos are credited to their creators.
-            Prices and availability are not live. Odyssey does not make real reservations; use the external search link to
-            verify details and book with a provider. Location data ©
-            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>.</p>
-        </aside>
-
+          <section class="bk-results" aria-labelledby="hotel-results-title">
+            <div class="hotel-results-heading">
+              <div>
+                <h2 class="ed" id="hotel-results-title">CEBU STAYS &amp; EXPERIENCES</h2>
+                <p id="hotel-summary" role="status" aria-live="polite"></p>
+              </div>
+              <label class="hotel-sort" for="hotel-sort">Sort by
+                <select id="hotel-sort">
+                  <option value="recommended">Recommended</option>
+                  <option value="price_asc">Lowest price first</option>
+                  <option value="price_desc">Highest price first</option>
+                  <option value="rating">Top reviewed</option>
+                  <option value="distance">Nearest first</option>
+                </select>
+              </label>
+            </div>
+            <ul class="hotel-grid" id="hotel-grid"></ul>
+          </section>
+        </div>
       </div>
     </main>
     <script src="../js/main.js"></script>
+    <script src="../js/api.js"></script>
     <script src="../js/navigation.js"></script>
     <script src="../js/config.js"></script>
     <script src="../js/utils.js"></script>

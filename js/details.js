@@ -11,18 +11,19 @@
   if (!root) return;
 
   var id = O.query().get("id");
-  var d = window.DESTINATIONS.filter(function (x) { return x.id === id; })[0];
+  var staticD = window.DESTINATIONS.filter(function (x) { return x.id === id; })[0];
 
-  if (!d) {
-    root.innerHTML = [
-      '<div class="container d-missing">',
-      '  <h1 class="ed">DESTINATION NOT FOUND</h1>',
-      "  <p>We could not find that destination. Browse the full list instead.</p>",
-      '  <a class="btn" href="../destinations.html">EXPLORE DESTINATIONS <span class="arr" aria-hidden="true"></span></a>',
-      "</div>"
-    ].join("\n");
-    return;
-  }
+  function renderDetails(d) {
+    if (!d) {
+      root.innerHTML = [
+        '<div class="container d-missing">',
+        '  <h1 class="ed">DESTINATION NOT FOUND</h1>',
+        "  <p>We could not find that destination. Browse the full list instead.</p>",
+        '  <a class="btn" href="../destinations.html">EXPLORE DESTINATIONS <span class="arr" aria-hidden="true"></span></a>',
+        "</div>"
+      ].join("\n");
+      return;
+    }
 
   document.title = d.title + " | Odyssey";
   var meta = document.querySelector('meta[name="description"]');
@@ -157,5 +158,18 @@
   if (mapEl && window.OdysseyMap) {
     /* Marker + name label only: no pop-up card inside the map. */
     window.OdysseyMap.create(mapEl, [d], { center: { lat: d.lat, lng: d.lng }, zoom: 13, label: true });
+  }
+  }
+
+  if (window.location.protocol.startsWith("http") && window.fetch && id) {
+    fetch("/api/destinations/" + encodeURIComponent(id))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (data && data.destination) renderDetails(data.destination);
+        else renderDetails(staticD);
+      })
+      .catch(function () { renderDetails(staticD); });
+  } else {
+    renderDetails(staticD);
   }
 })();

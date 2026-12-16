@@ -146,7 +146,19 @@
   /* ---------- Live map ---------- */
 
   var mapEl = document.getElementById("map");
-  if (mapEl && window.OdysseyMap) {
-    window.OdysseyMap.create(mapEl, window.DESTINATIONS, { onSelect: O.showSpot }).then(function (api) { api.fitAll(); });
+  var mapApiPromise = mapEl && window.OdysseyMap
+    ? window.OdysseyMap.create(mapEl, window.DESTINATIONS, { onSelect: O.showSpot }).then(function (api) { api.fitAll(); return api; })
+    : null;
+
+  if (window.location.protocol.startsWith("http") && window.fetch) {
+    fetch("/api/destinations")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (data && Array.isArray(data.destinations)) {
+          window.DESTINATIONS = data.destinations;
+          render();
+        }
+      })
+      .catch(function () {});
   }
 })();
