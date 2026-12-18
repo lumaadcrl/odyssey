@@ -5,67 +5,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/jpeg" href="../assets/images/brand-logo.jpg">
-    <title>My Reservations &amp; Booking History | Odyssey</title>
-    <meta name="description" content="Manage upcoming Cebu reservations, view payment receipts, request cancellations, and review booking history.">
+    <title>My Reservations | Odyssey</title>
+    <meta name="description" content="Review or cancel reservations saved in this browser.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
     <link rel="stylesheet" href="../css/design-tokens.css">
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/platform.css">
     <link rel="stylesheet" href="../css/responsive.css">
   </head>
 
   <body data-root="../" data-page="reservations">
     <main id="main">
       <div class="container reservations-page">
-        <header class="res-dash-head">
-          <div>
-            <p class="hotels-eyebrow">TRAVELER RESERVATION CENTER</p>
-            <h1>MY RESERVATIONS &amp; BOOKING HISTORY.</h1>
-            <p id="res-welcome">Loading your reservations...</p>
-          </div>
-          <div class="res-head-actions">
-            <a class="btn" href="hotels.html"><i class="bx bx-plus-circle" aria-hidden="true"></i> CREATE NEW RESERVATION</a>
-            <a class="btn btn-ghost" href="profile.html"><i class="bx bx-id-card" aria-hidden="true"></i> MY PROFILE</a>
-          </div>
+        <header class="reservations-hero">
+          <p class="hotels-eyebrow">YOUR TRAVEL PLANS</p>
+          <h1>MY RESERVATIONS.</h1>
+          <p>Review or cancel reservations saved in this browser. They have not been sent to the hotel and do not confirm a room.</p>
+          <a class="reservations-back-link" href="hotels.html"><i class="bx bx-left-arrow-alt" aria-hidden="true"></i> BACK TO STAYS</a>
         </header>
 
-        <section class="res-kpi-strip" id="res-kpis" aria-label="Booking summary"></section>
-
-        <section class="res-notifications" id="res-notifications" hidden aria-labelledby="notif-title">
-          <div class="res-notif-head">
-            <h2 id="notif-title"><i class="bx bx-bell" aria-hidden="true"></i> Recent Updates &amp; Confirmations</h2>
-            <button type="button" class="bk-reset-btn" id="mark-all-read">Mark all as read</button>
-          </div>
-          <ul class="res-notif-list" id="res-notif-list"></ul>
-        </section>
-
         <section class="hotel-reservations hotel-reservations--page" aria-labelledby="reservations-list-title">
-          <div class="res-controls">
-            <div class="res-tabs" role="tablist" aria-label="Booking history categories">
-              <button type="button" role="tab" class="res-tab is-active" data-cat="all" aria-selected="true">All Bookings</button>
-              <button type="button" role="tab" class="res-tab" data-cat="upcoming" aria-selected="false">Upcoming</button>
-              <button type="button" role="tab" class="res-tab" data-cat="completed" aria-selected="false">Completed</button>
-              <button type="button" role="tab" class="res-tab" data-cat="cancelled" aria-selected="false">Cancelled</button>
-            </div>
-            <div class="res-search-wrap">
-              <i class="bx bx-search" aria-hidden="true"></i>
-              <label class="sr-only" for="res-search">Search bookings</label>
-              <input id="res-search" type="search" placeholder="Search by ref #, stay, or tour...">
+          <div class="hotel-reservations-heading">
+            <div>
+              <h2 id="reservations-list-title">SAVED RESERVATIONS</h2>
+              <p>Use the cancellation control to update a reservation stored on this device.</p>
             </div>
           </div>
-
-          <h2 id="reservations-list-title" class="sr-only">Your Bookings</h2>
           <ul class="hotel-reservation-list" id="hotel-reservation-list" aria-live="polite"></ul>
           <p class="hotel-reservation-status" id="hotel-reservation-status" role="status" aria-live="polite"></p>
         </section>
       </div>
     </main>
     <script src="../js/main.js"></script>
-    <script src="../js/api.js"></script>
     <script src="../js/navigation.js"></script>
+    <script src="../js/config.js"></script>
     <script src="../js/utils.js"></script>
+    <script src="../js/hotel-bookings.js"></script>
     <script src="../js/reservations.js"></script>
   </body>
 

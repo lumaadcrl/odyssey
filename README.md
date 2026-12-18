@@ -557,37 +557,6 @@ visible page content, brand foundations, and intended behavior.
 - Any implementation details not explicitly present in the design are
 labeled as suggestions or requirements to validate.
 
-## 16. Full-Stack Booking Platform (Node.js + SQLite)
-
-Odyssey now includes a zero-dependency Node.js backend (`server.js`, requires Node `>=22.5.0` for `node:sqlite`) powering customer authentication, live availability checks, integrated stays/tours/activities booking, multi-method checkout, confirmation receipts, cancellation & refund management, and an Admin Dashboard.
-
-### Running Locally
-
-```bash
-npm start
-```
-
-Open `http://127.0.0.1:3000/pages/index.html`.
-
-### Automated Verification
-
-```bash
-npm test
-```
-
-### Demo Accounts
-
-- **Traveler (Customer):** `traveler@odyssey.ph` / `Traveler123!`
-- **Platform Admin:** `admin@odyssey.ph` / `Admin123!`
-
-### Added Pages & Modules
-
-- `pages/auth.html` & `pages/profile.html` — Registration, login, session management, and traveler profile settings.
-- `pages/hotels.html` & `pages/hotel-details.html` — Booking.com-inspired search bar, faceted filters, availability checks, and booking creation for accommodations, guided tours, and activities.
-- `pages/checkout.html` & `pages/confirmation.html` — Multi-method payment checkout (GCash, Maya, tokenized Card, Bank Transfer, Cash on Arrival), confirmation numbers, and printable receipts.
-- `pages/reservations.html` — Authenticated customer reservation dashboard, notifications, cancellation requests, and categorized booking history (`All Bookings`, `Upcoming`, `Completed`, `Cancelled`).
-- `pages/admin.html` — Administrator console with analytics, Destinations & Listings CRUD, reservation approvals, payment verification, cancellation/refund decisions, customer account management, and CSV/printable reports.
-
 ---
 
 **ODYSSEY — Discover More. Explore Beyond.**
