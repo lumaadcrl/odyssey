@@ -1,0 +1,19 @@
+/* Tailwind v4 utility layer. The preflight reset is intentionally omitted
+   to preserve the existing Odyssey page styling and design-token contract. */
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+
+@theme inline {
+  --color-odyssey-ocean: var(--color-ocean);
+  --color-odyssey-deep-ocean: var(--color-deep-ocean);
+  --color-odyssey-mist: var(--color-mist);
+  --color-odyssey-sand: var(--color-sand);
+  --color-odyssey-white: var(--color-white);
+  --color-odyssey-neutral: var(--color-neutral);
+  --color-odyssey-plum: var(--color-plum-tint);
+  --font-odyssey-editorial: var(--font-editorial);
+  --font-odyssey-interface: var(--font-interface);
+}
+
+@source "../../pages";
+@source "../../auth";

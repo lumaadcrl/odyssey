@@ -1,0 +1,2532 @@
+[
+  {
+    "id": "moalboal",
+    "name": "MOALBOAL",
+    "title": "Moalboal",
+    "cats": [
+      "b",
+      "m"
+    ],
+    "label": "Beaches & Marine Attractions",
+    "region": "south",
+    "lat": 9.949,
+    "lng": 123.396,
+    "address": "Moalboal, Cebu",
+    "hours": "Open daily; dive and snorkel shops usually run about 6 AM - 6 PM",
+    "fee": "Free town and beach access; activity fees vary",
+    "short": "A coastal paradise known for its vibrant marine life, crystal-clear waters, and unforgettable ocean adventures.",
+    "story": "Moalboal on Cebu's southwest coast is famous for the sardine run off Panagsama Beach and for reefs that drop steeply close to shore, making it one of the easiest places in the Philippines to snorkel and dive.",
+    "activities": [
+      "Snorkel with the sardine run",
+      "Scuba or freedive the reef wall",
+      "Island-hop to Pescador Island"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": [
+      "dest-moalboal"
+    ],
+    "wp": "Moalboal",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "fort-san-pedro",
+    "name": "FORT SAN PEDRO",
+    "title": "Fort San Pedro",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.2928,
+    "lng": 123.906,
+    "address": "A. Pigafetta St, Cebu City",
+    "hours": "Daily, about 8 AM - 7 PM",
+    "fee": "Approx. PHP 30 for adults; lower rates for students and children",
+    "short": "A historic Spanish-era fortress built in 1565, with triangular stone walls, ancient cannons, and rich colonial history.",
+    "story": "Fort San Pedro is the oldest and smallest triangular bastion fort in the country, built under Spanish rule to defend the first settlement. Over the centuries it served as a garrison, a prison and a park, and it now houses exhibits on Cebu's colonial past.",
+    "activities": [
+      "Walk the ramparts and bastions",
+      "Visit the small museum rooms",
+      "Stroll Plaza Independencia next door"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": [
+      "dest-fort",
+      "fort-san-pedro-wide"
+    ],
+    "wp": "Fort San Pedro",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "kawasan-falls",
+    "name": "KAWASAN FALLS",
+    "title": "Kawasan Falls",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "south",
+    "lat": 9.8165,
+    "lng": 123.375,
+    "address": "Matutinao, Badian, Cebu",
+    "hours": "Daily, about 6 AM - 5 PM",
+    "fee": "Approx. PHP 45 entrance; raft, guide and canyoneering fees extra",
+    "short": "Turquoise multi-tiered falls in Badian, a favorite for canyoneering and cool-water swims.",
+    "story": "Kawasan Falls cascades through three tiers of vivid blue-green water in Matutinao, Badian. It is the finish line for the popular canyoneering route and one of the most photographed natural sites in Cebu.",
+    "activities": [
+      "Swim in the turquoise pools",
+      "Ride a bamboo raft under the falls",
+      "Join a Badian canyoneering tour"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": [
+      "dest-kawasan"
+    ],
+    "wp": "Kawasan Falls",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "magellans-cross",
+    "name": "MAGELLAN'S CROSS",
+    "title": "Magellan's Cross",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.2937,
+    "lng": 123.9019,
+    "address": "Magallanes St, Cebu City",
+    "hours": "Open daily; chapel generally open from morning to early evening",
+    "fee": "Free",
+    "short": "A Christian cross planted in 1521 and housed in a small chapel beside the Basilica, where history left its mark.",
+    "story": "Magellan's Cross commemorates the arrival of Christianity in the Philippines in 1521. The original cross is said to be encased inside a hollow tindalo-wood cross, sheltered in an octagonal kiosk whose ceiling is painted with scenes of the event.",
+    "activities": [
+      "See the painted ceiling mural",
+      "Light a candle at the chapel",
+      "Walk to the nearby Basilica and Fort San Pedro"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": [
+      "dest-magellan",
+      "basilica-dome"
+    ],
+    "wp": "Magellan's Cross",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "osmena-peak",
+    "name": "OSMEÑA PEAK",
+    "title": "Osmeña Peak",
+    "cats": [
+      "w",
+      "p"
+    ],
+    "label": "Waterfalls & Adventure",
+    "region": "south",
+    "lat": 9.8153,
+    "lng": 123.4265,
+    "address": "Mantalongon, Dalaguete, Cebu",
+    "hours": "Open daily; sunrise and early morning are best",
+    "fee": "Small entrance or environmental fee; guide optional",
+    "short": "Cebu's highest point, with jagged green ridges and sweeping views, best reached for a sunrise hike.",
+    "story": "Osmeña Peak rises about 1,000 meters above sea level near Dalaguete. A short, steady trail leads to a ridge of rugged green limestone peaks and a panorama that stretches to the sea on clear days.",
+    "activities": [
+      "Hike to the summit viewpoint",
+      "Catch the sunrise above the clouds",
+      "Visit Mantalongon's vegetable market"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": [
+      "dest-osmena",
+      "about-sunset"
+    ],
+    "wp": "Osmeña Peak",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "sirao-garden",
+    "name": "SIRAO GARDEN",
+    "title": "Sirao Garden",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "uplands",
+    "lat": 10.386,
+    "lng": 123.866,
+    "address": "Sirao, Cebu City",
+    "hours": "Daily, about 7 AM - 6 PM",
+    "fee": "Approx. PHP 50-70 entrance",
+    "short": "A hillside flower garden with colorful blooms and photo-ready spots high above the city.",
+    "story": "Sirao Pictorial Garden, sometimes nicknamed Little Amsterdam, sits in the cool uplands of Cebu City. Rows of celosia flowers, sculptures and viewing platforms make it a favorite for photographs.",
+    "activities": [
+      "Photograph the flower fields",
+      "Take in the mountain views",
+      "Visit nearby Temple of Leah"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "In the Busay uplands north of Cebu City. Take a taxi, ride-hailing car or habal-habal from the city. Roads are steep and winding, so allow extra travel time.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": [
+      "dest-sirao"
+    ],
+    "wp": "Sirao Garden",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "basilica",
+    "name": "BASILICA MINORE DEL SANTO NIÑO",
+    "title": "Basilica Minore del Santo Niño",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.2946,
+    "lng": 123.9021,
+    "address": "Pilgrim's Center, Osmeña Blvd area, Cebu City",
+    "hours": "Daily, roughly 6 AM - 8 PM; Mass schedules vary",
+    "fee": "Free",
+    "short": "The oldest Roman Catholic church in the country and home to the revered image of the Santo Niño.",
+    "story": "The Basilica has served as an important center of Catholic devotion since the early years of Spanish colonial rule, becoming one of the most significant religious landmarks in the Philippines. It houses the Santo Niño image, a representation of the Child Jesus that draws countless pilgrims each year.",
+    "activities": [
+      "Attend Mass or offer prayers",
+      "Admire the colonial-era architecture",
+      "Visit the museum and pilgrim center"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": [
+      "basilica-exterior",
+      "basilica-interior"
+    ],
+    "wp": "Basilica del Santo Nino",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "cebu-metropolitan-cathedral",
+    "name": "CEBU METROPOLITAN CATHEDRAL",
+    "title": "Cebu Metropolitan Cathedral",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.2931,
+    "lng": 123.9008,
+    "address": "Mabini St, Cebu City",
+    "hours": "Daily; Mass schedules vary",
+    "fee": "Free",
+    "short": "The seat of the Archdiocese of Cebu, with a history that goes back to the Spanish era.",
+    "story": "The Metropolitan Cathedral stands near the Basilica in the old city center. Its bell tower, altars and ornate interior reflect centuries of rebuilding after wars and earthquakes.",
+    "activities": [
+      "Visit the bell tower and altar",
+      "Light a candle in the quiet chapels",
+      "Join a Sunday Mass"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": null,
+    "wp": "Cebu Metropolitan Cathedral",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "casa-gorordo-museum",
+    "name": "CASA GORORDO MUSEUM",
+    "title": "Casa Gorordo Museum",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.294,
+    "lng": 123.9043,
+    "address": "35 Lutaos St, Parian, Cebu City",
+    "hours": "Tuesday to Sunday, about 10 AM - 5 PM",
+    "fee": "Approx. PHP 100",
+    "short": "A restored 19th-century house that shows how a prominent Cebuano family once lived.",
+    "story": "Casa Gorordo is a well-preserved ancestral house in the Parian district, once home to Bishop Juan Gorordo. Its rooms display furniture, textiles and household objects from the Spanish and early American periods.",
+    "activities": [
+      "Tour the rooms and courtyard",
+      "Browse the gallery exhibits",
+      "Pause for coffee at the on-site cafe"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": null,
+    "wp": "Casa Gorordo Museum",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "yap-sandiego-ancestral-house",
+    "name": "YAP-SANDIEGO ANCESTRAL HOUSE",
+    "title": "Yap-Sandiego Ancestral House",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.2951,
+    "lng": 123.9005,
+    "address": "155 Mabini St, Parian, Cebu City",
+    "hours": "Daily, about 9 AM - 5 PM",
+    "fee": "Approx. PHP 50",
+    "short": "One of the oldest Chinese-Filipino houses in the country, filled with antiques and heirlooms.",
+    "story": "Dating back to the late 1600s, the Yap-Sandiego house is built of coral stone and hardwood. It holds an altar, antiques and family treasures that tell the story of Cebu's Chinese merchant families.",
+    "activities": [
+      "Explore the antique-filled rooms",
+      "See the old family altar",
+      "Photograph the heritage facade"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": [
+      "about-yap"
+    ],
+    "wp": "Yap-Sandiego Ancestral House",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "taoist-temple",
+    "name": "TAOIST TEMPLE",
+    "title": "Taoist Temple",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.3369,
+    "lng": 123.8828,
+    "address": "Beverly Hills Subdivision, Lahug, Cebu City",
+    "hours": "Daily, about 6 AM - 6 PM",
+    "fee": "Free",
+    "short": "A colorful hilltop temple of the Chinese-Filipino community with views over the city.",
+    "story": "The Taoist Temple was built by Cebu's Chinese community and is open to visitors. Its dragon-lined stairways, pagoda-style roofs and prayer areas make a striking contrast to the city below.",
+    "activities": [
+      "Climb the dragon stairways",
+      "Light incense at the shrine",
+      "Enjoy the city view"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": [
+      "about-temple",
+      "contact-banner"
+    ],
+    "wp": "Taoist Temple (Cebu)",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "heritage-of-cebu-monument",
+    "name": "HERITAGE OF CEBU MONUMENT",
+    "title": "Heritage of Cebu Monument",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.2925,
+    "lng": 123.9016,
+    "address": "Plaza Parian, Cebu City",
+    "hours": "Open daily; outdoor monument",
+    "fee": "Free",
+    "short": "A large sculpture that retells key moments in Cebu's history through bronze and concrete.",
+    "story": "Built by Cebuano sculptor Eduardo Castrillo, the monument depicts events from the arrival of Magellan to the Spanish period and beyond. It anchors the old Parian district of Cebu City.",
+    "activities": [
+      "Photograph the detailed sculpture",
+      "Walk around Parian's heritage streets",
+      "Combine with Casa Gorordo and the Basilica"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": null,
+    "wp": "Heritage of Cebu Monument",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "colon-street",
+    "name": "COLON STREET",
+    "title": "Colon Street",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.2958,
+    "lng": 123.9,
+    "address": "Colon St, Cebu City",
+    "hours": "Open all day; shops and food stalls follow business hours",
+    "fee": "Free",
+    "short": "Said to be the oldest street in the Philippines, now a lively mix of shops and street food.",
+    "story": "Colon Street was laid out in the Spanish colonial period and remains a bustling downtown strip. Old theaters and shops sit beside modern stores and busy jeepney stops.",
+    "activities": [
+      "Taste local snacks and street food",
+      "Browse shops and markets",
+      "Spot old buildings along the way"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": null,
+    "wp": "Colon Street",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "carcar-heritage-zone",
+    "name": "CARCAR HERITAGE ZONE",
+    "title": "Carcar Heritage Zone",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "south",
+    "lat": 10.1067,
+    "lng": 123.6406,
+    "address": "Poblacion, Carcar City, Cebu",
+    "hours": "Open daily; museums and churches follow their own hours",
+    "fee": "Free to walk around; museum fees vary",
+    "short": "A walkable southern city with well-kept ancestral houses and a historic church.",
+    "story": "Carcar City is known for its preserved Spanish-era houses, rotunda and church, and for local food such as chicharon and ampao. Walking tours highlight its heritage streets.",
+    "activities": [
+      "Join a heritage walking tour",
+      "Try Carcar's chicharon and ampao",
+      "Visit the rotunda and church"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": null,
+    "wp": "Carcar Heritage Zone",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "simala-shrine",
+    "name": "SIMALA SHRINE",
+    "title": "Simala Shrine",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "south",
+    "lat": 10.0212,
+    "lng": 123.5129,
+    "address": "Lindogon, Sibonga, Cebu",
+    "hours": "Daily; open for pilgrims from morning to evening",
+    "fee": "Free; donations welcome",
+    "short": "A castle-like Marian shrine in Sibonga that draws pilgrims from across the country.",
+    "story": "Simala Shrine, also known as the Monastery of the Holy Eucharist, is a hilltop complex with turret-style architecture. Visitors come to pray, light candles and view testimonies displayed by devotees.",
+    "activities": [
+      "Join pilgrim prayers",
+      "Photograph the castle-style architecture",
+      "Visit the nearby religious souvenir shops"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": null,
+    "wp": "Simala Shrine",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "museo-sugbo",
+    "name": "MUSEO SUGBO",
+    "title": "Museo Sugbo",
+    "cats": [
+      "h"
+    ],
+    "label": "HERITAGE & CULTURE",
+    "region": "city",
+    "lat": 10.2944,
+    "lng": 123.9063,
+    "address": "MJ Cuenco Ave, Cebu City",
+    "hours": "Tuesday to Sunday, about 9 AM - 6 PM",
+    "fee": "Approx. PHP 50-100",
+    "short": "The Cebu Provincial Museum, set in a former provincial jail with exhibits on local history.",
+    "story": "Museo Sugbo occupies the old Carcel de Cebu, a historic building near Fort San Pedro. Its galleries cover archaeology, colonial history and the story of the Cebuano people.",
+    "activities": [
+      "Walk through exhibit galleries",
+      "See archaeological finds",
+      "Visit the old jail cells"
+    ],
+    "facilities": [
+      "Restrooms",
+      "Souvenir and snack stalls nearby",
+      "Guides or information boards (varies)",
+      "Parking or drop-off areas nearby"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Dress modestly when visiting churches and shrines.",
+      "Go early to avoid crowds and midday heat.",
+      "Respect services in progress and ask before photographing people.",
+      "Keep valuables secure in busy areas."
+    ],
+    "im": null,
+    "wp": "Museo Sugbo",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "bantayan-island",
+    "name": "BANTAYAN ISLAND",
+    "title": "Bantayan Island",
+    "cats": [
+      "b"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "north",
+    "lat": 11.1735,
+    "lng": 123.726,
+    "address": "Bantayan Island, Cebu",
+    "hours": "Open daily; ferries run during the day",
+    "fee": "Free public beach access; resort and boat fees vary",
+    "short": "A laid-back island off Cebu's northwest coast with long white-sand beaches.",
+    "story": "Bantayan Island is a quiet island group with talcum-fine beaches and a relaxed fishing-town feel. It is popular for weekend escapes and local food, and for its Holy Week traditions.",
+    "activities": [
+      "Swim and sunbathe at Santa Fe",
+      "Rent a motorbike and tour the island",
+      "Try fresh seafood at the beach grills"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Bantayan Island",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "malapascua-island",
+    "name": "MALAPASCUA ISLAND",
+    "title": "Malapascua Island",
+    "cats": [
+      "b",
+      "m"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "north",
+    "lat": 11.3333,
+    "lng": 124.113,
+    "address": "Daanbantayan, Cebu",
+    "hours": "Open daily; dive operators run in the morning",
+    "fee": "Free beach access; boat and dive fees vary",
+    "short": "A small island known for powdery beaches and world-famous dives with thresher sharks.",
+    "story": "Malapascua lies off the northern tip of Cebu. Its beaches are calm and its waters draw divers who set out at dawn to watch thresher sharks near Monad Shoal.",
+    "activities": [
+      "Relax on Bounty Beach",
+      "Dive at Monad Shoal",
+      "Explore the island's fishing villages"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Malapascua Island",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "camotes-islands",
+    "name": "CAMOTES ISLANDS",
+    "title": "Camotes Islands",
+    "cats": [
+      "b"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "camotes",
+    "lat": 10.65,
+    "lng": 124.35,
+    "address": "Camotes Islands, Cebu",
+    "hours": "Open daily; ferries run during the day",
+    "fee": "Free beach access; entrance fees apply at some sites",
+    "short": "A quiet group of islands east of Cebu with beaches, caves and a freshwater lake.",
+    "story": "The Camotes Islands offer white-sand beaches, limestone caves and Lake Danao. They are easy to reach by ferry and are ideal for slow-paced weekend trips.",
+    "activities": [
+      "Swim at Santiago Bay Beach",
+      "Visit Timubo and other caves",
+      "Rent a motorbike to tour the islands"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "Take a fast ferry from Cebu City piers (or from Danao and other northern ports) to the Camotes, then rent a motorbike or tricycle to get around the island.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Camotes Islands",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "sumilon-island",
+    "name": "SUMILON ISLAND",
+    "title": "Sumilon Island",
+    "cats": [
+      "b",
+      "m"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "south",
+    "lat": 9.4363,
+    "lng": 123.383,
+    "address": "Oslob, Cebu",
+    "hours": "Open daily; best on calm mornings",
+    "fee": "Boat and entrance fees vary by operator",
+    "short": "A tiny island off Oslob famous for its shifting white sandbar and marine sanctuary.",
+    "story": "Sumilon Island is a small island with a sandbar that appears and disappears with the tide. Its marine sanctuary protects the reef nearby.",
+    "activities": [
+      "Walk the sandbar at low tide",
+      "Snorkel the marine sanctuary",
+      "Combine with an Oslob day trip"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Sumilon Island",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "nalusuan-island-marine-sanctuary",
+    "name": "NALUSUAN ISLAND MARINE SANCTUARY",
+    "title": "Nalusuan Island Marine Sanctuary",
+    "cats": [
+      "b",
+      "m"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "mactan",
+    "lat": 10.222,
+    "lng": 124.048,
+    "address": "Cordova, Cebu",
+    "hours": "Daily, about 8 AM - 5 PM",
+    "fee": "Entrance and boat fees vary",
+    "short": "A small island sanctuary near Mactan with clear water and giant clams.",
+    "story": "Nalusuan Island lies off Cordova and is part of a protected marine area. Visitors snorkel over healthy coral and spot giant clams close to shore.",
+    "activities": [
+      "Snorkel over coral gardens",
+      "See giant clams",
+      "Relax at the island cottages"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "On Mactan Island (Lapu-Lapu City). Take a taxi or ride-hailing car from Mactan-Cebu International Airport, or cross the bridges from Cebu City. Boats to nearby islets leave from Mactan's coastal docks.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Nalusuan Island Marine Sanctuary",
+    "k": "nalusuan,island",
+    "note": ""
+  },
+  {
+    "id": "lambug-beach",
+    "name": "LAMBUG BEACH",
+    "title": "Lambug Beach",
+    "cats": [
+      "b"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "south",
+    "lat": 9.8668,
+    "lng": 123.3873,
+    "address": "Lambug, Badian, Cebu",
+    "hours": "Open daily",
+    "fee": "Free public access; cottage fees vary",
+    "short": "A quiet white-sand beach in Badian with clear shallows, popular for sunset swims.",
+    "story": "Lambug Beach is a local favorite along Cebu's southwest coast. It is less crowded than some nearby beaches and has calm water that suits families.",
+    "activities": [
+      "Swim in the shallow water",
+      "Watch the sunset",
+      "Combine with Kawasan Falls"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Lambug Beach",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "tingko-beach",
+    "name": "TINGKO BEACH",
+    "title": "Tingko Beach",
+    "cats": [
+      "b"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "south",
+    "lat": 9.7092,
+    "lng": 123.498,
+    "address": "Alcoy, Cebu",
+    "hours": "Open daily",
+    "fee": "Entrance and cottage fees vary",
+    "short": "A long white-sand beach in Alcoy with shaded cottages and calm water.",
+    "story": "Tingko Beach is a family-friendly stop on Cebu's southeast coast, known for its wide shoreline and relaxed atmosphere.",
+    "activities": [
+      "Swim and picnic by the shore",
+      "Rent a cottage for the day",
+      "Stroll along the coast"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Tingko Beach",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "panagsama-beach",
+    "name": "PANAGSAMA BEACH",
+    "title": "Panagsama Beach",
+    "cats": [
+      "b"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "south",
+    "lat": 9.9358,
+    "lng": 123.3735,
+    "address": "Panagsama, Moalboal, Cebu",
+    "hours": "Open daily; shops and cafes open through the day",
+    "fee": "Free",
+    "short": "Moalboal's lively beach strip, lined with dive shops, cafes and sunset views.",
+    "story": "Panagsama Beach is the center of Moalboal's dive scene. The shore is rocky in places but offers easy access to the reef and the sardine run.",
+    "activities": [
+      "Snorkel from the shore",
+      "Dine at beachfront cafes",
+      "Watch the sunset"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Panagsama Beach",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "bounty-beach",
+    "name": "BOUNTY BEACH",
+    "title": "Bounty Beach",
+    "cats": [
+      "b"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "north",
+    "lat": 11.179,
+    "lng": 123.702,
+    "address": "Santa Fe, Bantayan Island, Cebu",
+    "hours": "Open daily",
+    "fee": "Free public access; resort fees vary",
+    "short": "A wide, powdery beach on Bantayan Island with calm turquoise water.",
+    "story": "Bounty Beach in Santa Fe is one of Bantayan's best-known beaches, with soft sand and resorts along the shore.",
+    "activities": [
+      "Swim in the calm bay",
+      "Join a sunset boat ride",
+      "Try grilled seafood"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Bantayan Island",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "white-beach-moalboal",
+    "name": "WHITE BEACH MOALBOAL",
+    "title": "White Beach Moalboal",
+    "cats": [
+      "b"
+    ],
+    "label": "BEACHES & ISLAND",
+    "region": "south",
+    "lat": 9.9578,
+    "lng": 123.3704,
+    "address": "Basdiot, Moalboal, Cebu",
+    "hours": "Open daily",
+    "fee": "Free public access; cottage fees vary",
+    "short": "A pale-sand beach in Basdiot, a calmer alternative to busy Panagsama.",
+    "story": "White Beach in Moalboal offers a wider stretch of sand and quieter water than Panagsama, with resorts and small eateries nearby.",
+    "activities": [
+      "Swim and relax on the sand",
+      "Rent a kayak",
+      "Join sunset beach walks"
+    ],
+    "facilities": [
+      "Cottages and beach huts",
+      "Restrooms and rinse-off showers",
+      "Food stalls and restaurants",
+      "Boat, kayak and water-sports rentals"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Bring sunscreen, a hat and drinking water.",
+      "Agree on boat and cottage prices before you go.",
+      "Check sea and weather conditions, and follow lifeguard advice.",
+      "Take your trash with you and avoid touching corals."
+    ],
+    "im": null,
+    "wp": "Moalboal",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "tops-lookout",
+    "name": "TOPS LOOKOUT",
+    "title": "Tops Lookout",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "uplands",
+    "lat": 10.3469,
+    "lng": 123.8772,
+    "address": "Busay, Cebu City",
+    "hours": "Daily, open into the evening",
+    "fee": "Approx. PHP 100",
+    "short": "A hilltop viewing deck with sweeping views of Cebu City and Mactan Island.",
+    "story": "Tops Lookout in Busay offers a wide view of the city skyline, sea and lights at night. Cooler air, cafes and viewing decks make it a popular evening stop.",
+    "activities": [
+      "Watch the city lights at night",
+      "Enjoy sunset views",
+      "Eat at nearby cafes"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "In the Busay uplands north of Cebu City. Take a taxi, ride-hailing car or habal-habal from the city. Roads are steep and winding, so allow extra travel time.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Tops Lookout",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "temple-of-leah",
+    "name": "TEMPLE OF LEAH",
+    "title": "Temple of Leah",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "uplands",
+    "lat": 10.3418,
+    "lng": 123.8782,
+    "address": "Busay, Cebu City",
+    "hours": "Daily, about 8 AM - 10 PM",
+    "fee": "Approx. PHP 50",
+    "short": "A Roman-style temple built in tribute to a loved one, set on a hillside in Busay.",
+    "story": "The Temple of Leah is a large Roman-inspired structure with towering columns, sculptures and a view of the city and sea. It is popular for photography and evening visits.",
+    "activities": [
+      "Photograph the columns and statues",
+      "Enjoy the evening city view",
+      "Visit nearby Sirao Garden"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "In the Busay uplands north of Cebu City. Take a taxi, ride-hailing car or habal-habal from the city. Roads are steep and winding, so allow extra travel time.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Temple of Leah",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "cebu-safari-and-adventure-park",
+    "name": "CEBU SAFARI AND ADVENTURE PARK",
+    "title": "Cebu Safari and Adventure Park",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "north",
+    "lat": 10.5812,
+    "lng": 124.0182,
+    "address": "Carmen, Cebu",
+    "hours": "Typically daytime; check the park for current hours",
+    "fee": "Varies by ticket and package; check the park",
+    "short": "A wildlife and adventure park in northern Cebu with safari-style experiences.",
+    "story": "Cebu Safari and Adventure Park is in Carmen, north of Cebu City. It features animal exhibits and outdoor activities for families.",
+    "activities": [
+      "See animals and shows",
+      "Try outdoor adventure activities",
+      "Make a day trip from Cebu City"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Cebu Safari and Adventure Park",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "plaza-independencia",
+    "name": "PLAZA INDEPENDENCIA",
+    "title": "Plaza Independencia",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "city",
+    "lat": 10.2937,
+    "lng": 123.9054,
+    "address": "Cebu City Pier area",
+    "hours": "Open daily",
+    "fee": "Free",
+    "short": "A shaded public park beside Fort San Pedro, ideal for a relaxed walk in the city.",
+    "story": "Plaza Independencia is a public park next to Fort San Pedro. It has trees, benches and monuments, and it is often used for events.",
+    "activities": [
+      "Stroll the shaded park",
+      "Relax after visiting the fort",
+      "Enjoy local snacks nearby"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Plaza Independencia",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "mountain-view-nature-park",
+    "name": "MOUNTAIN VIEW NATURE PARK",
+    "title": "Mountain View Nature Park",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "uplands",
+    "lat": 10.3697,
+    "lng": 123.8697,
+    "address": "Busay, Cebu City",
+    "hours": "Daily, daytime and evening",
+    "fee": "Small entrance fee",
+    "short": "A relaxed hillside park with viewing areas and picnic spots above Cebu City.",
+    "story": "Mountain View Nature Park offers cool air, trails and views over the city. It is a quiet escape from busy streets.",
+    "activities": [
+      "Walk the garden paths",
+      "Picnic with a view",
+      "Take sunset photos"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "In the Busay uplands north of Cebu City. Take a taxi, ride-hailing car or habal-habal from the city. Roads are steep and winding, so allow extra travel time.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Mountain View Nature Park",
+    "k": "cebu,mountain,park",
+    "note": ""
+  },
+  {
+    "id": "mantalongon",
+    "name": "MANTALONGON",
+    "title": "Mantalongon",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "south",
+    "lat": 9.85,
+    "lng": 123.51,
+    "address": "Mantalongon, Dalaguete, Cebu",
+    "hours": "Open daily; markets are busiest in the morning",
+    "fee": "Free to visit; activity fees vary",
+    "short": "The highland town known as Cebu's vegetable bowl, with cool air and green terraces.",
+    "story": "Mantalongon sits in the mountains above Dalaguete and supplies much of Cebu's vegetables. Its views and farmland make a refreshing escape from the coast.",
+    "activities": [
+      "Visit the morning vegetable market",
+      "Enjoy cool mountain air",
+      "Combine with Osmeña Peak"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Mantalongon",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "bojo-river",
+    "name": "BOJO RIVER",
+    "title": "Bojo River",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "west",
+    "lat": 10.235,
+    "lng": 123.564,
+    "address": "Aloguinsan, Cebu",
+    "hours": "Daily; tours usually depart in the morning and afternoon",
+    "fee": "Approx. PHP 500-700 per tour",
+    "short": "A calm mangrove river in Aloguinsan with community-run paddle and cruise tours.",
+    "story": "Bojo River is known for its mangroves, limestone formations and community tourism. Guides lead tours by boat or paddleboard and share stories about local life.",
+    "activities": [
+      "Join a paddle or boat tour",
+      "Spot mangrove birdlife",
+      "Taste local food on the riverbank"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "Take a bus from the Cebu South Bus Terminal toward Toledo, Barili or Aloguinsan, then continue by habal-habal or tricycle to the site.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Bojo River",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "lake-danao-park",
+    "name": "LAKE DANAO PARK",
+    "title": "Lake Danao Park",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "camotes",
+    "lat": 10.653,
+    "lng": 124.335,
+    "address": "Pilar, Camotes Islands, Cebu",
+    "hours": "Daily, daytime hours",
+    "fee": "Small entrance fee",
+    "short": "A freshwater lake in the Camotes with paddle boats and lakeside cottages.",
+    "story": "Lake Danao is a quiet crater lake surrounded by green hills. Visitors rent paddle boats or kayaks and relax by the water.",
+    "activities": [
+      "Rent a paddle boat",
+      "Picnic by the lake",
+      "Visit nearby caves"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "Take a fast ferry from Cebu City piers (or from Danao and other northern ports) to the Camotes, then rent a motorbike or tricycle to get around the island.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Lake Danao Park",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "danasan-eco-adventure-park",
+    "name": "DANASAN ECO ADVENTURE PARK",
+    "title": "Danasan Eco Adventure Park",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "north",
+    "lat": 10.56,
+    "lng": 124.08,
+    "address": "Danao City, Cebu",
+    "hours": "Typically daytime; confirm before visiting",
+    "fee": "Entrance and activity fees vary",
+    "short": "A highland adventure park near Danao with zip lines and nature views.",
+    "story": "Danasan Eco Adventure Park offers outdoor activities in the hills near Danao City, making it a family-friendly day trip.",
+    "activities": [
+      "Try zip lines and rope courses",
+      "Hike scenic trails",
+      "Cool off in the highland air"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Danasan Eco Adventure Park",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "mount-manunggal",
+    "name": "MOUNT MANUNGGAL",
+    "title": "Mount Manunggal",
+    "cats": [
+      "p"
+    ],
+    "label": "PARKS & NATURE",
+    "region": "west",
+    "lat": 10.3743,
+    "lng": 123.7314,
+    "address": "Balamban, Cebu",
+    "hours": "Open daily; best in dry weather",
+    "fee": "Free to small fee",
+    "short": "A mountain site in Balamban that honors a historic plane crash and offers upland views.",
+    "story": "Mount Manunggal is known for the Manunggal Memorial, which remembers the 1957 plane crash that killed a Philippine president. The area offers upland views and cooler air.",
+    "activities": [
+      "Visit the memorial site",
+      "Enjoy highland views",
+      "Learn about local history"
+    ],
+    "facilities": [
+      "Walking paths and viewing decks",
+      "Cafe or food stalls",
+      "Restrooms",
+      "Parking areas"
+    ],
+    "how": "Take a bus from the Cebu South Bus Terminal toward Toledo, Barili or Aloguinsan, then continue by habal-habal or tricycle to the site.",
+    "tips": [
+      "Wear comfortable shoes and bring water.",
+      "Check the weather before heading to uplands.",
+      "Stay on marked paths and respect plants and wildlife.",
+      "Arrive early for clearer views and fewer crowds."
+    ],
+    "im": null,
+    "wp": "Mount Manunggal",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "kabadian-falls",
+    "name": "KABADIAN FALLS",
+    "title": "Kabadian Falls",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "west",
+    "lat": null,
+    "lng": null,
+    "address": "Cebu Province (confirm the trailhead with local tourism offices or guides)",
+    "hours": "Daylight hours; guided visits recommended",
+    "fee": "Small environmental or guide fees may apply",
+    "short": "A hidden gem waiting to be discovered: a tall waterfall pouring into a glowing turquoise pool.",
+    "story": "Kabadian Falls is a lesser-known waterfall in the Cebu countryside that is prized for its hidden setting. Exact access varies, so arrange a local guide and confirm the route before going.",
+    "activities": [
+      "Swim in the turquoise pool",
+      "Photograph the falls",
+      "Hire a local guide for the trail"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "Take a bus from the Cebu South Bus Terminal toward Toledo, Barili or Aloguinsan, then continue by habal-habal or tricycle to the site.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Kabadian Falls",
+    "k": null,
+    "note": "Exact location is not confirmed here. Please check with the local tourism office before traveling."
+  },
+  {
+    "id": "mantayupan-falls",
+    "name": "MANTAYUPAN FALLS",
+    "title": "Mantayupan Falls",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "west",
+    "lat": 10.1128,
+    "lng": 123.5328,
+    "address": "Barili, Cebu",
+    "hours": "Daily, about 7 AM - 5 PM",
+    "fee": "Small entrance fee",
+    "short": "A tall, thundering waterfall in Barili with a cool pool and easy access.",
+    "story": "Mantayupan Falls is one of the tallest waterfalls in Cebu and is reached by a short walk from the parking area. It is popular for picnics and swimming.",
+    "activities": [
+      "Swim in the pool",
+      "Walk to the viewing area",
+      "Have a picnic nearby"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "Take a bus from the Cebu South Bus Terminal toward Toledo, Barili or Aloguinsan, then continue by habal-habal or tricycle to the site.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Mantayupan Falls",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "binalayan-falls",
+    "name": "BINALAYAN FALLS",
+    "title": "Binalayan Falls",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "south",
+    "lat": 9.96,
+    "lng": 123.426,
+    "address": "Moalboal, Cebu",
+    "hours": "Daylight hours",
+    "fee": "Small entrance fee",
+    "short": "A hidden waterfall near Moalboal with a cool jungle setting.",
+    "story": "Binalayan Falls sits in the hills near Moalboal. A short trek leads to a pool surrounded by trees.",
+    "activities": [
+      "Trek to the falls",
+      "Swim in the cool pool",
+      "Combine with a Moalboal dive day"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Binalayan Falls",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "inambakan-falls",
+    "name": "INAMBAKAN FALLS",
+    "title": "Inambakan Falls",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "south",
+    "lat": 9.602,
+    "lng": 123.408,
+    "address": "Ginatilan, Cebu",
+    "hours": "Daylight hours",
+    "fee": "Small entrance fee",
+    "short": "A multi-tiered waterfall in Ginatilan with shaded pools.",
+    "story": "Inambakan Falls is a layered waterfall in the southwest. The walk is easy and the pools make good swimming spots.",
+    "activities": [
+      "Swim in the pools",
+      "Photograph the tiers",
+      "Enjoy a quiet picnic"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Inambakan Falls",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "mag-aso-falls",
+    "name": "MAG-ASO FALLS",
+    "title": "Mag-aso Falls",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "south",
+    "lat": 9.829,
+    "lng": 123.378,
+    "address": "Badian, Cebu",
+    "hours": "Daylight hours",
+    "fee": "Small entrance fee",
+    "short": "A small, scenic waterfall in Badian with calm pools.",
+    "story": "Mag-aso Falls is a quieter alternative to Kawasan. It is a short walk from the road and suits families.",
+    "activities": [
+      "Wade in the cool water",
+      "Picnic by the falls",
+      "Visit other Badian spots"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Mag-aso Falls",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "aguinid-falls",
+    "name": "AGUINID FALLS",
+    "title": "Aguinid Falls",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "south",
+    "lat": 9.534,
+    "lng": 123.324,
+    "address": "Samboan, Cebu",
+    "hours": "Daylight hours",
+    "fee": "Small entrance fee",
+    "short": "A multi-level waterfall in Samboan surrounded by greenery.",
+    "story": "Aguinid Falls is an easy stop in Samboan on the southern coast. Several tiers invite swimming and photography.",
+    "activities": [
+      "Swim in the lower pools",
+      "Climb to higher tiers",
+      "Combine with a southern road trip"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Aguinid Falls",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "tumalog-falls",
+    "name": "TUMALOG FALLS",
+    "title": "Tumalog Falls",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "south",
+    "lat": 9.435,
+    "lng": 123.4,
+    "address": "Oslob, Cebu",
+    "hours": "Daylight hours",
+    "fee": "Small entrance fee",
+    "short": "A curtain-like waterfall in Oslob that pours over a moss-covered cliff.",
+    "story": "Tumalog Falls is known for its wide, veil-like cascade. It is a short ride from Oslob town and pairs well with whale shark visits.",
+    "activities": [
+      "Admire the cascade",
+      "Cool off in the pool",
+      "Take a short ride from Oslob"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Tumalog Falls",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "badian-canyoneering",
+    "name": "BADIAN CANYONEERING",
+    "title": "Badian Canyoneering",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "south",
+    "lat": 9.814,
+    "lng": 123.373,
+    "address": "Badian, Cebu",
+    "hours": "Tours typically start in the morning",
+    "fee": "Approx. PHP 1,500-2,500 per person (varies by operator)",
+    "short": "A guided river-canyon adventure through jumps, slides and swims in Badian.",
+    "story": "Canyoneering in Badian takes you through narrow canyon passages with jumps and swims, ending at Kawasan Falls. Always join a licensed guide.",
+    "activities": [
+      "Jump and slide through canyon pools",
+      "Swim through narrow gorges",
+      "Finish at Kawasan Falls"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Badian Canyoneering",
+    "k": "canyoneering,badian",
+    "note": ""
+  },
+  {
+    "id": "edge-coaster-crown-regency",
+    "name": "EDGE COASTER (CROWN REGENCY)",
+    "title": "Edge Coaster (Crown Regency)",
+    "cats": [
+      "w"
+    ],
+    "label": "WATERFALLS & ADVENTURE",
+    "region": "city",
+    "lat": 10.3115,
+    "lng": 123.8915,
+    "address": "Crown Regency Hotel and Towers, Fuente Osmeña, Cebu City",
+    "hours": "Typically daily; check with the venue",
+    "fee": "Varies by activity; check with the venue",
+    "short": "A rooftop adventure ride that circles the edge of a city tower.",
+    "story": "The Edge Coaster is part of Crown Regency's sky adventures in downtown Cebu City. It offers a thrilling view from above the city.",
+    "activities": [
+      "Ride the rooftop coaster",
+      "Try other sky experiences",
+      "See the city from the top"
+    ],
+    "facilities": [
+      "Registered local guides",
+      "Life vest rental",
+      "Changing rooms and lockers",
+      "Food stalls near the entrance"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Wear secure, non-slip footwear and a life vest where offered.",
+      "Avoid the falls after heavy rain because water levels can rise quickly.",
+      "Book registered local guides for canyon or trail activities.",
+      "Keep phones and valuables in a dry bag."
+    ],
+    "im": null,
+    "wp": "Edge Coaster (Crown Regency)",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "moalboal-sardine-run",
+    "name": "MOALBOAL SARDINE RUN",
+    "title": "Moalboal Sardine Run",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "south",
+    "lat": 9.9354,
+    "lng": 123.3737,
+    "address": "Panagsama Beach, Moalboal, Cebu",
+    "hours": "Best in daylight; tours run morning to afternoon",
+    "fee": "Free from shore; guided tour fees vary",
+    "short": "A giant moving ball of sardines just off the shore, visible while snorkeling or diving.",
+    "story": "The sardine run in Moalboal is one of the Philippines' most accessible marine spectacles. Millions of sardines shimmer in dense schools close to the beach.",
+    "activities": [
+      "Snorkel near the sardine school",
+      "Freedive or scuba dive",
+      "Photograph schools of fish"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": [
+      "moalboal-sardines"
+    ],
+    "wp": "Moalboal Sardine Run",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "oslob-whale-shark-watching",
+    "name": "OSLOB WHALE SHARK WATCHING",
+    "title": "Oslob Whale Shark Watching",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "south",
+    "lat": 9.4643,
+    "lng": 123.3846,
+    "address": "Tan-awan, Oslob, Cebu",
+    "hours": "Early morning to around noon",
+    "fee": "Approx. PHP 1,000 for foreign visitors; lower for locals",
+    "short": "A boat-based encounter with whale sharks in Oslob's shallow waters.",
+    "story": "Whale shark watching in Oslob draws visitors from around the world. Wildlife experts debate the feeding practices used, so choose operators who follow current guidelines.",
+    "activities": [
+      "Join a guided boat ride",
+      "Snorkel from a boat (rules apply)",
+      "Visit Tumalog Falls afterward"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": [
+      "hero-whale"
+    ],
+    "wp": "Oslob",
+    "k": null,
+    "note": "Wildlife-viewing practices here are debated. Follow operator rules and keep a respectful distance from the animals."
+  },
+  {
+    "id": "monad-shoal",
+    "name": "MONAD SHOAL",
+    "title": "Monad Shoal",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "north",
+    "lat": 11.351,
+    "lng": 124.15,
+    "address": "Malapascua, Daanbantayan, Cebu",
+    "hours": "Dives usually depart at dawn",
+    "fee": "Dive fees vary by operator",
+    "short": "A famous dive site where thresher sharks rise at dawn.",
+    "story": "Monad Shoal is a plateau off Malapascua known for thresher shark sightings at sunrise. Dive operators run early trips and brief divers on safe practices.",
+    "activities": [
+      "Join a dawn dive",
+      "Dive other Malapascua sites",
+      "Relax on Bounty Beach"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": null,
+    "wp": "Monad Shoal",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "pescador-island",
+    "name": "PESCADOR ISLAND",
+    "title": "Pescador Island",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "south",
+    "lat": 9.9186,
+    "lng": 123.349,
+    "address": "Off Moalboal, Cebu",
+    "hours": "Boat trips usually run in the morning",
+    "fee": "Boat and guide fees vary",
+    "short": "A tiny island with a dramatic reef wall and a famous underwater cavern.",
+    "story": "Pescador Island sits a short boat ride from Moalboal. Its coral walls and clear water attract divers and snorkelers.",
+    "activities": [
+      "Snorkel the reef wall",
+      "Dive the cavern (with a guide)",
+      "Join an island-hopping tour"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "From the Cebu South Bus Terminal, take a Ceres bus toward the town (roughly 2-4 hours depending on the destination), then a tricycle or habal-habal for the last stretch. Rented cars and vans are popular for day trips.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": null,
+    "wp": "Pescador Island",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "gato-island",
+    "name": "GATO ISLAND",
+    "title": "Gato Island",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "north",
+    "lat": 11.285,
+    "lng": 124.09,
+    "address": "Daanbantayan, Cebu",
+    "hours": "Dive trips usually run in the morning",
+    "fee": "Dive fees vary",
+    "short": "A protected island with a dive tunnel and sea snakes.",
+    "story": "Gato Island is a marine sanctuary near Malapascua. Its tunnels, caves and reefs are popular dive spots.",
+    "activities": [
+      "Dive the tunnel",
+      "Spot sea snakes and reef fish",
+      "Combine with Malapascua"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": null,
+    "wp": "Gato Island",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "hilutungan-island-marine-sanctuary",
+    "name": "HILUTUNGAN ISLAND MARINE SANCTUARY",
+    "title": "Hilutungan Island Marine Sanctuary",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "mactan",
+    "lat": 10.2147,
+    "lng": 124.0261,
+    "address": "Off Olango Island, Cebu",
+    "hours": "Daily; boats leave from Mactan in the morning",
+    "fee": "Boat and entrance fees vary",
+    "short": "A protected sanctuary near Mactan with clear water and healthy coral.",
+    "story": "Hilutungan Island is part of the Olango Island group and a popular stop on island-hopping tours from Mactan.",
+    "activities": [
+      "Snorkel the sanctuary",
+      "Swim and picnic",
+      "Join an island-hopping tour"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "On Mactan Island (Lapu-Lapu City). Take a taxi or ride-hailing car from Mactan-Cebu International Airport, or cross the bridges from Cebu City. Boats to nearby islets leave from Mactan's coastal docks.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": null,
+    "wp": "Hilutungan Island Marine Sanctuary",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "cebu-ocean-park",
+    "name": "CEBU OCEAN PARK",
+    "title": "Cebu Ocean Park",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "city",
+    "lat": 10.264,
+    "lng": 123.884,
+    "address": "South Road Properties, Cebu City",
+    "hours": "Typically daily; check the park for hours",
+    "fee": "Varies by ticket; check the park",
+    "short": "A large marine park in Cebu City with aquariums and exhibits.",
+    "story": "Cebu Ocean Park is a modern aquarium in the South Road Properties. It is a family-friendly option when the weather is not suited for sea trips.",
+    "activities": [
+      "See aquarium exhibits",
+      "Watch feeding shows",
+      "Make a rainy-day plan"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": null,
+    "wp": "Cebu Ocean Park",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "carnaza-island",
+    "name": "CARNAZA ISLAND",
+    "title": "Carnaza Island",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "north",
+    "lat": 11.29,
+    "lng": 123.99,
+    "address": "Daanbantayan, Cebu",
+    "hours": "Open daily; boat trips run in the morning",
+    "fee": "Boat and entrance fees vary",
+    "short": "A remote island off Daanbantayan with quiet beaches and clear water.",
+    "story": "Carnaza Island offers white sand, calm water and fewer crowds. It is reached by boat from the northern coast.",
+    "activities": [
+      "Swim and snorkel",
+      "Relax on the beach",
+      "Take a boat day trip"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": null,
+    "wp": "Carnaza Island",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "olango-island-wildlife-sanctuary",
+    "name": "OLANGO ISLAND WILDLIFE SANCTUARY",
+    "title": "Olango Island Wildlife Sanctuary",
+    "cats": [
+      "m"
+    ],
+    "label": "MARINE ATTRACTIONS",
+    "region": "mactan",
+    "lat": 10.26,
+    "lng": 124.06,
+    "address": "Olango Island, Lapu-Lapu City, Cebu",
+    "hours": "Daytime; check with the sanctuary",
+    "fee": "Small entrance fee",
+    "short": "A coastal sanctuary near Mactan that protects migratory birds and marine life.",
+    "story": "Olango Island's wildlife sanctuary is known for birdwatching and mangroves. It offers a quiet escape from the city.",
+    "activities": [
+      "Watch migratory birds",
+      "Walk the coastal paths",
+      "Visit local communities"
+    ],
+    "facilities": [
+      "Licensed boat operators",
+      "Snorkel and dive gear rental",
+      "Briefing area and restrooms",
+      "Nearby resorts and eateries"
+    ],
+    "how": "On Mactan Island (Lapu-Lapu City). Take a taxi or ride-hailing car from Mactan-Cebu International Airport, or cross the bridges from Cebu City. Boats to nearby islets leave from Mactan's coastal docks.",
+    "tips": [
+      "Choose licensed operators who follow marine-life guidelines.",
+      "Never touch, chase or feed marine animals.",
+      "Use reef-safe sunscreen and do not stand on corals.",
+      "Check sea conditions and book early-morning slots."
+    ],
+    "im": null,
+    "wp": "Olango Island Wildlife Sanctuary",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "sinulog-festival",
+    "name": "SINULOG FESTIVAL",
+    "title": "Sinulog Festival",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "city",
+    "lat": 10.2946,
+    "lng": 123.9021,
+    "address": "Cebu City (Basilica area and city streets)",
+    "hours": "Mainly in January; events run through the day and evening",
+    "fee": "Free to watch along the streets; reserved seats may be paid",
+    "short": "The iconic celebration that brings Cebu to life each January with dance, music and devotion.",
+    "story": "Sinulog honors the Santo Niño and is one of the most famous festivals in the Philippines. It features processions, street dancing and a Grand Parade that fills the city with color.",
+    "activities": [
+      "Watch the Grand Parade",
+      "Join street parties",
+      "Attend the Santo Niño Mass"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": [
+      "sinulog"
+    ],
+    "wp": "Sinulog Festival",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "sinulog-grand-parade",
+    "name": "SINULOG GRAND PARADE",
+    "title": "Sinulog Grand Parade",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "city",
+    "lat": 10.305,
+    "lng": 123.891,
+    "address": "Cebu City Sports Center area, Cebu City",
+    "hours": "Third Sunday of January, usually from morning",
+    "fee": "Free along the route; reserved seats may be paid",
+    "short": "The main street-dance showcase of Sinulog, with contingents in elaborate costumes.",
+    "story": "The Grand Parade is the festival's highlight. Dance troupes perform to drums and chants, honoring the Santo Niño.",
+    "activities": [
+      "Watch the contingents",
+      "Join the crowd",
+      "Enjoy street food"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Sinulog Grand Parade",
+    "k": "sinulog,parade",
+    "note": ""
+  },
+  {
+    "id": "sinulog-sa-kabataan",
+    "name": "SINULOG SA KABATAAN",
+    "title": "Sinulog sa Kabataan",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "city",
+    "lat": 10.304,
+    "lng": 123.89,
+    "address": "Cebu City",
+    "hours": "Usually held in January, before the Grand Parade",
+    "fee": "Free to watch; fees may apply for reserved areas",
+    "short": "A youth showcase held before the Grand Parade, with student dance troupes.",
+    "story": "Sinulog sa Kabataan celebrates young performers. It features school contingents in colorful costumes.",
+    "activities": [
+      "Watch student contingents",
+      "Enjoy the youthful energy",
+      "Take photos"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Sinulog sa Kabataan",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "fiesta-senor",
+    "name": "FIESTA SEÑOR",
+    "title": "Fiesta Señor",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "city",
+    "lat": 10.295,
+    "lng": 123.9025,
+    "address": "Basilica Minore del Santo Niño, Cebu City",
+    "hours": "Mid to late January; check the Basilica schedule",
+    "fee": "Free",
+    "short": "The religious feast in honor of the Santo Niño, with Masses and processions.",
+    "story": "Fiesta Señor is the feast day of the Santo Niño. Pilgrims gather at the Basilica for Masses, prayers and processions.",
+    "activities": [
+      "Attend a Mass",
+      "Join the procession",
+      "Visit the Basilica"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Santo Nino de Cebu",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "walk-with-jesus",
+    "name": "WALK WITH JESUS",
+    "title": "Walk with Jesus",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "city",
+    "lat": 10.311,
+    "lng": 123.8921,
+    "address": "Cebu City streets (route ends near the Basilica)",
+    "hours": "Friday before Sinulog; early morning",
+    "fee": "Free",
+    "short": "A pre-Sinulog devotional procession through Cebu City's streets.",
+    "story": "Walk with Jesus is a devotional procession in January. Participants walk through the city in prayer.",
+    "activities": [
+      "Join the procession",
+      "Carry candles or images",
+      "Visit the Basilica after"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Walk with Jesus",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "kadaugan-sa-mactan",
+    "name": "KADAUGAN SA MACTAN",
+    "title": "Kadaugan sa Mactan",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "mactan",
+    "lat": 10.312,
+    "lng": 124.021,
+    "address": "Lapu-Lapu Shrine, Punta Engaño, Lapu-Lapu City",
+    "hours": "Around April 27; events run through the day",
+    "fee": "Free",
+    "short": "A commemoration of the Battle of Mactan, with reenactments and cultural shows.",
+    "story": "Kadaugan sa Mactan remembers Lapulapu's victory over Magellan's forces. The festival features a reenactment, parades and cultural performances.",
+    "activities": [
+      "Watch the battle reenactment",
+      "Enjoy cultural shows",
+      "Visit the shrine"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "On Mactan Island (Lapu-Lapu City). Take a taxi or ride-hailing car from Mactan-Cebu International Airport, or cross the bridges from Cebu City. Boats to nearby islets leave from Mactan's coastal docks.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Battle of Mactan",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "pasigarbo-sa-sugbo",
+    "name": "PASIGARBO SA SUGBO",
+    "title": "Pasigarbo sa Sugbo",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "city",
+    "lat": 10.3185,
+    "lng": 123.8911,
+    "address": "Cebu Provincial Capitol area, Cebu City",
+    "hours": "Dates vary by year",
+    "fee": "Free to watch; reserved seats may be paid",
+    "short": "A provincial cultural festival that showcases Cebu's towns and traditions.",
+    "story": "Pasigarbo sa Sugbo brings together dance troupes and exhibits from across Cebu. It celebrates local pride and heritage.",
+    "activities": [
+      "Watch dance performances",
+      "See local exhibits",
+      "Sample local food"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Pasigarbo sa Sugbo",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "bantayan-holy-week-procession",
+    "name": "BANTAYAN HOLY WEEK PROCESSION",
+    "title": "Bantayan Holy Week Procession",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "north",
+    "lat": 11.17,
+    "lng": 123.725,
+    "address": "Bantayan town, Bantayan Island, Cebu",
+    "hours": "Holy Week (dates change each year)",
+    "fee": "Free",
+    "short": "A solemn Holy Week procession with antique religious images on Bantayan Island.",
+    "story": "Bantayan's Holy Week celebrations are known for their processions and reverent atmosphere. Visitors come to witness the island's traditions.",
+    "activities": [
+      "Watch the processions",
+      "Attend church services",
+      "Visit the town plaza"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "From the Cebu North Bus Terminal, take a bus toward Hagnaya, Maya or Daanbantayan (about 3-4 hours), then a ferry or outrigger boat where needed.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Bantayan Island",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "simbang-gabi-at-the-basilica",
+    "name": "SIMBANG GABI AT THE BASILICA",
+    "title": "Simbang Gabi at the Basilica",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "city",
+    "lat": 10.2944,
+    "lng": 123.9027,
+    "address": "Basilica Minore del Santo Niño, Cebu City",
+    "hours": "December 16-24; early morning Masses",
+    "fee": "Free",
+    "short": "The nine-day series of dawn Masses leading to Christmas, held at the Basilica.",
+    "story": "Simbang Gabi is a cherished Filipino tradition. At the Basilica, worshippers gather before dawn for Masses and enjoy local treats after.",
+    "activities": [
+      "Attend a dawn Mass",
+      "Try local holiday snacks",
+      "Enjoy the Christmas lights"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Simbang Gabi at the Basilica",
+    "k": null,
+    "note": ""
+  },
+  {
+    "id": "sinulog-fluvial-procession",
+    "name": "SINULOG FLUVIAL PROCESSION",
+    "title": "Sinulog Fluvial Procession",
+    "cats": [
+      "f"
+    ],
+    "label": "FESTIVALS & EVENTS",
+    "region": "city",
+    "lat": 10.2955,
+    "lng": 123.9065,
+    "address": "Cebu City waterfront",
+    "hours": "Usually held in January before the Grand Parade",
+    "fee": "Free",
+    "short": "A river procession carrying the Santo Niño image by boat before the Grand Parade.",
+    "story": "The Fluvial Procession, also called Pit Senor, brings the Santo Niño image by boat as devotees follow along the shore.",
+    "activities": [
+      "Watch the boats",
+      "Join the devotees",
+      "Combine with the Basilica"
+    ],
+    "facilities": [
+      "Event programs and viewing areas",
+      "Street food and vendors",
+      "Public restrooms (limited)",
+      "First-aid and security posts"
+    ],
+    "how": "Within Cebu City. From Mactan-Cebu International Airport, take a taxi or ride-hailing car (about 45-60 minutes depending on traffic). Jeepneys and city buses also serve the downtown area.",
+    "tips": [
+      "Check official schedules; dates can shift each year.",
+      "Book accommodation and transport well in advance.",
+      "Expect crowds and road closures, so travel light and stay hydrated.",
+      "Keep valuables close and agree on a meet-up point with your group."
+    ],
+    "im": null,
+    "wp": "Sinulog Fluvial Procession",
+    "k": "fluvial,procession,cebu",
+    "note": ""
+  }
+]
