@@ -559,4 +559,10 @@ labeled as suggestions or requirements to validate.
 
 ---
 
+## Social sign-in setup
+
+The auth pages use Firebase Authentication for Google and Facebook popup sign-in. Copy `.env.example` to `.env` and fill in the Firebase web app values. In the Firebase Console, enable Google and Facebook under Authentication providers, configure Facebook's app ID/secret there, and add the local/deployed site domains to Authentication's authorized domains. Restart Vite after editing `.env`.
+
+---
+
 **ODYSSEY — Discover More. Explore Beyond.**

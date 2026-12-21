@@ -6,8 +6,8 @@ import { fileURLToPath } from "node:url";
 const projectRoot = fileURLToPath(new URL(".", import.meta.url));
 const pages = [
   "index.html",
-  "auth/sign-in.html",
-  "auth/sign-up.html",
+  "pages/auth/sign-in.html",
+  "pages/auth/sign-up.html",
   "pages/index.html",
   "pages/about.html",
   "pages/contact.html",

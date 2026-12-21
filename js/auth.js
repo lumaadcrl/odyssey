@@ -1,4 +1,24 @@
 
+import { initializeApp, getApps } from "firebase/app";
+import {
+    FacebookAuthProvider,
+    GoogleAuthProvider,
+    getAuth,
+    signInWithPopup
+} from "firebase/auth";
+
+const firebaseConfig = {
+    apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+    authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+    projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+    appId: import.meta.env.VITE_FIREBASE_APP_ID
+};
+
+const hasFirebaseConfig = Object.values(firebaseConfig).every(Boolean);
+const auth = hasFirebaseConfig
+    ? getAuth(getApps().length ? getApps()[0] : initializeApp(firebaseConfig))
+    : null;
+
 document.addEventListener("DOMContentLoaded", () => {
 
     // ==========================================
@@ -76,15 +96,42 @@ document.addEventListener("DOMContentLoaded", () => {
     // PLACEHOLDER ACTIONS
     // ==========================================
 
-    document.querySelectorAll("[data-demo-link]").forEach((button) => {
+    const authFeedback = document.getElementById("signin-feedback")
+        || document.getElementById("signup-feedback");
+
+    document.querySelectorAll("[data-auth-provider]").forEach((button) => {
 
         button.addEventListener("click", (event) => {
 
             event.preventDefault();
 
-            alert(
-                `${button.dataset.demoLink} is not connected yet.`
-            );
+            if (!auth) {
+                authFeedback.textContent = "Social sign-in is not configured yet. Add the Firebase web app settings to your .env file.";
+                return;
+            }
+
+            const provider = button.dataset.authProvider === "google"
+                ? new GoogleAuthProvider()
+                : new FacebookAuthProvider();
+
+            button.disabled = true;
+            authFeedback.textContent = "Connecting to your account...";
+
+            signInWithPopup(auth, provider)
+                .then(({ user }) => {
+                    authFeedback.textContent = `Signed in as ${user.displayName || user.email || "your account"}.`;
+                })
+                .catch((error) => {
+                    if (error.code === "auth/popup-closed-by-user" || error.code === "auth/cancelled-popup-request") {
+                        authFeedback.textContent = "Sign-in was cancelled.";
+                    } else {
+                        authFeedback.textContent = "Unable to sign in. Check the provider setup and try again.";
+                        console.error("Social sign-in failed:", error);
+                    }
+                })
+                .finally(() => {
+                    button.disabled = false;
+                });
 
         });
 

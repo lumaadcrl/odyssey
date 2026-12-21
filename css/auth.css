@@ -3,32 +3,6 @@
    ODYSSEY AUTHENTICATION STYLES
 ========================================== */
 
-/* FONTS */
-@import url('https://fonts.googleapis.com/css2?family=Arsenal+SC:wght@400;700&family=Bona+Nova:wght@400;700&display=swap');
-
-
-/* ==========================================
-   DESIGN TOKENS
-========================================== */
-
-:root {
-    --color-ocean: #0C3A5C;
-    --color-deep-ocean: #082940;
-    --color-mist: #DDEBF2;
-    --color-sand: #F2A65A;
-    --color-white: #FFFFFF;
-    --color-neutral: #D9D9D9;
-    --color-plum-tint: #807383;
-
-    --font-editorial: 'Bona Nova', Georgia, serif;
-    --font-interface: 'Arsenal SC', Arial, sans-serif;
-
-    --color-text: var(--color-deep-ocean);
-    --color-primary: var(--color-ocean);
-    --color-accent: var(--color-sand);
-}
-
-
 /* ==========================================
    RESET AND GLOBAL STYLES
 ========================================== */
@@ -42,7 +16,7 @@
 body {
     min-height: 100vh;
     font-family: var(--font-interface);
-    color: var(--color-text);
+    color: var(--color-deep-ocean);
     background-color: var(--color-mist);
 }
 
@@ -289,7 +263,7 @@ button {
 
 .auth-subtitle {
     margin-top: 10px;
-    color: #777777;
+    color: var(--color-plum-tint);
     font-size: 15px;
 }
 
@@ -371,7 +345,7 @@ button {
 }
 
 .form-input::placeholder {
-    color: #999999;
+    color: var(--color-plum-tint);
 }
 
 .form-input:focus {
@@ -482,7 +456,7 @@ button {
 }
 
 .forgot-link {
-    color: #888888;
+    color: var(--color-plum-tint);
     transition: color 0.2s ease;
 }
 
@@ -547,7 +521,7 @@ button {
 
     margin: 27px 0;
 
-    color: #777777;
+    color: var(--color-plum-tint);
     font-size: 14px;
     white-space: nowrap;
 }
@@ -629,7 +603,7 @@ button {
 
 .auth-footer {
     margin-top: 35px;
-    color: #777777;
+    color: var(--color-plum-tint);
     text-align: center;
     font-size: 13px;
 }
