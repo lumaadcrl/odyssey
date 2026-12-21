@@ -570,3 +570,31 @@ body[data-page="home"]{text-transform:uppercase}
 .hotel-detail-missing{min-height:60vh;padding-top:100px;color:var(--color-white)}
 .hotel-detail-missing h1{font-family:var(--font-editorial);font-size:var(--text-heading-lg)}
 .hotel-detail-missing p{margin:16px 0 24px}
+.hotel-booking-review-modal .modal-box{max-width:620px;padding:24px}
+.hotel-review-dialog{padding:34px 8px 8px;color:var(--color-deep-ocean)}
+.hotel-review-eyebrow{font-size:var(--text-detail);font-weight:700;letter-spacing:.08em;color:var(--color-ocean)}
+.hotel-review-dialog h2{margin-top:8px;font-family:var(--font-editorial);font-size:var(--text-heading-xs);line-height:1.2}
+.hotel-review-property{display:grid;gap:4px;margin-top:16px;padding:14px;border-radius:12px;background:var(--color-mist)}
+.hotel-review-property strong{font-size:var(--text-caption)}
+.hotel-review-property span{font-size:var(--text-detail);color:var(--color-ocean)}
+.hotel-review-summary{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.hotel-review-summary>div{min-width:0}
+.hotel-review-summary dt{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--color-plum-tint)}
+.hotel-review-summary dd{margin-top:4px;font-size:var(--text-detail);font-weight:700;overflow-wrap:anywhere}
+.hotel-review-total{display:grid;gap:4px;margin-top:18px;padding:14px;border:1px solid var(--neutral-80);border-radius:12px}
+.hotel-review-total>span{font-size:var(--text-detail);color:var(--color-ocean)}
+.hotel-review-total strong{font-size:var(--text-lead-sm)}
+.hotel-review-total small{font-size:var(--text-detail);color:var(--color-plum-tint)}
+.hotel-review-disclosure{margin-top:14px;font-size:var(--text-detail);line-height:1.5;color:var(--color-ocean)}
+.hotel-review-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px;margin-top:20px}
+.hotel-review-edit,.hotel-review-confirm{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:9px 14px;border:1px solid var(--color-ocean);border-radius:999px;font:inherit;font-size:var(--text-detail);font-weight:700;text-align:center;cursor:pointer}
+.hotel-review-edit{background:transparent;color:var(--color-ocean)}
+.hotel-review-edit:hover{background:var(--color-mist)}
+.hotel-review-confirm{border-color:var(--color-ocean);background:var(--color-ocean);color:var(--color-white)}
+.hotel-review-confirm:hover{background:var(--color-deep-ocean)}
+.hotel-review-confirm:disabled{opacity:.6;cursor:wait}
+.hotel-confirmation-dialog{text-align:center}
+.hotel-confirmation-icon{display:inline-block;margin-bottom:8px;color:#246246;font-size:38px}
+.hotel-confirmation-reference{margin-top:12px;font-size:var(--text-caption)}
+.hotel-confirmation-dialog .hotel-review-actions{justify-content:center}
+.hotel-review-edit:focus-visible,.hotel-review-confirm:focus-visible{outline:3px solid var(--color-sand);outline-offset:3px}

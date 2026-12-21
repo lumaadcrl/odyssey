@@ -166,6 +166,14 @@
     return "PHP " + amount.toLocaleString("en-PH");
   }
 
+  function formatDate(value) {
+    return new Date(value + "T00:00:00").toLocaleDateString("en-PH", {
+      year: "numeric",
+      month: "short",
+      day: "numeric"
+    });
+  }
+
   function updateEstimate() {
     var first = new Date(checkin.value + "T00:00:00");
     var last = new Date(checkout.value + "T00:00:00");
@@ -214,18 +222,68 @@
       checkout.setCustomValidity("");
       return;
     }
-    try {
-      var booking = O.hotelBookings.create(hotel, checkin.value, checkout.value, guestSelect.value, {
-        name: guestName.value,
-        email: guestEmail.value,
-        phone: guestPhone.value
-      });
-      status.setAttribute("role", "status");
-      status.textContent = "Reservation " + booking.id + " was saved on this browser. It was not sent to the hotel and is not confirmed.";
-    } catch (error) {
-      status.setAttribute("role", "alert");
-      status.textContent = error.message;
-    }
+
+    var nightCount = Math.round((new Date(checkout.value + "T00:00:00") - new Date(checkin.value + "T00:00:00")) / 86400000);
+    var lodging = hotel.price * nightCount;
+    var service = Math.round(lodging * 0.1);
+    var guest = {
+      name: guestName.value.trim(),
+      email: guestEmail.value.trim(),
+      phone: guestPhone.value.trim()
+    };
+    var review = O.openModal([
+      '<section class="hotel-review-dialog" aria-labelledby="hotel-review-title">',
+      '  <p class="hotel-review-eyebrow">REVIEW YOUR STAY</p>',
+      '  <h2 id="hotel-review-title">Check your reservation details</h2>',
+      '  <div class="hotel-review-property"><strong>' + O.esc(hotel.name) + '</strong><span>' + O.esc(hotel.area) + '</span></div>',
+      '  <dl class="hotel-review-summary">',
+      '    <div><dt>Check-in</dt><dd>' + O.esc(formatDate(checkin.value)) + '</dd></div>',
+      '    <div><dt>Check-out</dt><dd>' + O.esc(formatDate(checkout.value)) + '</dd></div>',
+      '    <div><dt>Length of stay</dt><dd>' + nightCount + (nightCount === 1 ? ' night' : ' nights') + '</dd></div>',
+      '    <div><dt>Guests</dt><dd>' + Number(guestSelect.value) + (Number(guestSelect.value) === 1 ? ' guest' : ' guests') + '</dd></div>',
+      '    <div><dt>Lead guest</dt><dd>' + O.esc(guest.name) + '</dd></div>',
+      '    <div><dt>Contact</dt><dd>' + O.esc(guest.email) + '<br>' + O.esc(guest.phone) + '</dd></div>',
+      '  </dl>',
+      '  <div class="hotel-review-total"><span>Illustrative total</span><strong>' + O.esc(formatMoney(lodging + service)) + '</strong><small>' + O.esc(formatMoney(lodging)) + ' lodging + ' + O.esc(formatMoney(service)) + ' estimated service fee</small></div>',
+      '  <p class="hotel-review-disclosure">This is a local demo reservation only. It does not check live availability, contact the property, or process payment.</p>',
+      '  <div class="hotel-review-actions">',
+      '    <button class="hotel-review-edit" type="button" data-close>EDIT DETAILS</button>',
+      '    <button class="hotel-review-confirm" type="button" data-confirm-booking>CONFIRM LOCAL RESERVATION</button>',
+      '  </div>',
+      '</section>'
+    ].join("\n"), { className: "hotel-booking-review-modal", label: "Review reservation details" });
+
+    review.root.querySelector("[data-confirm-booking]").addEventListener("click", function (confirmEvent) {
+      var confirmButton = confirmEvent.currentTarget;
+      confirmButton.disabled = true;
+      try {
+        var booking = O.hotelBookings.create(hotel, checkin.value, checkout.value, guestSelect.value, guest);
+        review.close();
+        status.setAttribute("role", "status");
+        status.textContent = "Reservation " + booking.id + " was saved on this browser. It was not sent to the hotel and is not confirmed.";
+        var bookButton = document.getElementById("hotel-book-now");
+        bookButton.disabled = true;
+        bookButton.textContent = "RESERVATION SAVED LOCALLY";
+        O.openModal([
+          '<section class="hotel-review-dialog hotel-confirmation-dialog" aria-labelledby="hotel-confirmation-title">',
+          '  <i class="bx bx-check-circle hotel-confirmation-icon" aria-hidden="true"></i>',
+          '  <p class="hotel-review-eyebrow">LOCAL RESERVATION SAVED</p>',
+          '  <h2 id="hotel-confirmation-title">Your details are saved</h2>',
+          '  <p class="hotel-confirmation-reference">Reference <strong>' + O.esc(booking.id) + '</strong></p>',
+          '  <p class="hotel-review-disclosure">The property has not received this reservation. Check current price and availability directly before making travel plans.</p>',
+          '  <div class="hotel-review-actions">',
+          '    <a class="hotel-review-edit" href="' + O.esc(O.root + "pages/reservations.html") + '">VIEW MY RESERVATIONS</a>',
+          '    <a class="hotel-review-confirm" href="' + O.esc(O.hotelSearchURL(hotel, checkin.value, checkout.value, guestSelect.value)) + '" target="_blank" rel="noopener noreferrer">CHECK PROVIDER OPTIONS <i class="bx bx-link-external" aria-hidden="true"></i></a>',
+          '  </div>',
+          '</section>'
+        ].join("\n"), { className: "hotel-booking-review-modal", label: "Local reservation saved" });
+      } catch (error) {
+        confirmButton.disabled = false;
+        review.close();
+        status.setAttribute("role", "alert");
+        status.textContent = error.message;
+      }
+    });
   });
 
 })();
