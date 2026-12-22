@@ -26,6 +26,14 @@ ul{padding:0;list-style:none}
 .nav-links{display:flex;align-items:center;gap:48px;font-weight:700;font-size:var(--text-navigation)}
 .nav-links a:not(.btn){transition:color .2s}
 .nav-links a:not(.btn):hover,.nav-links a[aria-current="page"]{color:var(--color-sand)}
+.nav-dropdown{position:relative}
+.nav-dropdown-toggle{display:inline-flex;align-items:center;gap:3px;padding:0;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer;transition:color .2s}
+.nav-dropdown-toggle:hover,.nav-dropdown.is-current>.nav-dropdown-toggle{color:var(--color-sand)}
+.nav-dropdown-toggle i{font-size:.9em}
+.nav-dropdown-menu{position:absolute;top:calc(100% + 14px);left:-18px;z-index:40;display:grid;min-width:190px;padding:8px;border:1px solid rgba(221,235,242,.2);border-radius:14px;background:var(--color-deep-ocean);box-shadow:0 14px 28px rgba(0,0,0,.25)}
+.nav-dropdown-menu[hidden]{display:none}
+.nav-dropdown-menu a{padding:11px 12px;border-radius:8px;font-size:var(--text-caption);white-space:nowrap}
+.nav-dropdown-menu a:hover{background:rgba(221,235,242,.1)}
 .nav-links .btn{font-size:20px;padding:13px 22px;margin-left:-4px}
 .nav-toggle{display:none;background:none;border:0;color:var(--color-mist);font-size:38px;cursor:pointer;line-height:1}
 
@@ -570,7 +578,7 @@ body[data-page="home"]{text-transform:uppercase}
 .hotel-detail-missing{min-height:60vh;padding-top:100px;color:var(--color-white)}
 .hotel-detail-missing h1{font-family:var(--font-editorial);font-size:var(--text-heading-lg)}
 .hotel-detail-missing p{margin:16px 0 24px}
-.hotel-booking-review-modal .modal-box{max-width:620px;padding:24px}
+.hotel-booking-review-modal .modal-box{max-width:620px;padding:24px;background:var(--color-white);color:var(--color-deep-ocean)}
 .hotel-review-dialog{padding:34px 8px 8px;color:var(--color-deep-ocean)}
 .hotel-review-eyebrow{font-size:var(--text-detail);font-weight:700;letter-spacing:.08em;color:var(--color-ocean)}
 .hotel-review-dialog h2{margin-top:8px;font-family:var(--font-editorial);font-size:var(--text-heading-xs);line-height:1.2}

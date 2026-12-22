@@ -48,6 +48,9 @@
   .nav-links{position:fixed;inset:0 0 auto 0;width:100%;max-height:calc(100vh - 20px);overflow-y:auto;background:var(--color-deep-ocean);flex-direction:column;align-items:center;text-align:center;padding:96px 30px 34px;gap:22px;font-size:24px;transform:translateY(-105%);transition:transform .3s;z-index:60;box-shadow:none}
   .nav-links.open{transform:none;box-shadow:0 24px 40px rgba(0,0,0,.45)}
   .nav-links .btn{margin:0;font-size:18px}
+  .nav-dropdown{display:grid;justify-items:center;width:100%}
+  .nav-dropdown-menu{position:static;min-width:0;margin-top:4px;padding:0;border:0;background:transparent;box-shadow:none}
+  .nav-dropdown-menu a{padding:8px 12px;font-size:18px}
   .hero-cards{grid-template-columns:1fr}.hc,.hc.tall,.hc.wide{height:260px;grid-column:auto}
   .hc.glass-card{height:auto;min-height:230px}
   .feature{height:300px;margin-top:40px}
