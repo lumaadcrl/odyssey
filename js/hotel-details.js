@@ -157,10 +157,45 @@
   var status = document.getElementById("hotel-booking-status");
   var continueLink = document.getElementById("hotel-continue");
   var providerLink = document.getElementById("hotel-provider-link");
+  var AUTH_SESSION_KEY = "odyssey.auth-session.v1";
+  var BOOKING_DRAFT_KEY = "odyssey.hotel-booking-draft.v1";
+  function getSignedInUser() {
+    try {
+      var user = JSON.parse(localStorage.getItem(AUTH_SESSION_KEY) || "null");
+      return user && typeof user.email === "string" && user.email ? user : null;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function restoreBookingDraft() {
+    try {
+      var draft = JSON.parse(sessionStorage.getItem(BOOKING_DRAFT_KEY) || "null");
+      if (!draft || draft.hotelId !== hotel.id) return;
+      checkin.value = dateValue(draft.checkin, checkin.value);
+      checkout.value = dateValue(draft.checkout, checkout.value);
+      guestSelect.value = String(Math.max(1, Math.min(5, Number(draft.guests) || Number(guestSelect.value))));
+      guestName.value = String(draft.name || "").slice(0, 100);
+      guestEmail.value = String(draft.email || "").slice(0, 254);
+      guestPhone.value = String(draft.phone || "").slice(0, 32);
+      var consent = document.getElementById("detail-local-consent");
+      if (consent) consent.checked = Boolean(draft.consent);
+      sessionStorage.removeItem(BOOKING_DRAFT_KEY);
+    } catch (error) {
+      // Ignore unavailable or malformed browser storage and keep the form usable.
+    }
+  }
+
   checkin.min = localDateString(today);
   checkin.value = checkinValue;
   checkout.value = checkoutValue > checkinValue ? checkoutValue : localDateString(secondDefault);
   guestSelect.value = guestValue;
+  var signedInUser = getSignedInUser();
+  if (signedInUser) {
+    if (!guestName.value) guestName.value = signedInUser.displayName || signedInUser.email.split("@")[0];
+    if (!guestEmail.value) guestEmail.value = signedInUser.email;
+  }
+  restoreBookingDraft();
 
   function formatMoney(amount) {
     return "PHP " + amount.toLocaleString("en-PH");
@@ -216,6 +251,37 @@
 
   bookingForm.addEventListener("submit", function (event) {
     event.preventDefault();
+    var signedInUser = getSignedInUser();
+    if (!signedInUser) {
+      try {
+        sessionStorage.setItem(BOOKING_DRAFT_KEY, JSON.stringify({
+          hotelId: hotel.id,
+          checkin: checkin.value,
+          checkout: checkout.value,
+          guests: guestSelect.value,
+          name: guestName.value.trim(),
+          email: guestEmail.value.trim(),
+          phone: guestPhone.value.trim(),
+          consent: document.getElementById("detail-local-consent").checked
+        }));
+      } catch (error) {
+        // Sign-in still works if storage is unavailable; the guest can re-enter the details.
+      }
+      var returnTo = window.location.pathname + window.location.search + window.location.hash;
+      var signInURL = O.root + "pages/auth/sign-in.html?redirect=" + encodeURIComponent(returnTo);
+      O.openModal([
+        '<section class="hotel-review-dialog" aria-labelledby="hotel-signin-required-title">',
+        '  <p class="hotel-review-eyebrow">SIGN IN REQUIRED</p>',
+        '  <h2 id="hotel-signin-required-title">Sign in to book this stay</h2>',
+        '  <p class="hotel-review-disclosure">Sign in before continuing with your reservation. We’ll return you to ' + O.esc(hotel.name) + ' afterward.</p>',
+        '  <div class="hotel-review-actions">',
+        '    <button class="hotel-review-edit" type="button" data-close>KEEP BROWSING</button>',
+        '    <a class="hotel-review-confirm" href="' + O.esc(signInURL) + '">SIGN IN TO CONTINUE</a>',
+        '  </div>',
+        '</section>'
+      ].join("\n"), { className: "hotel-booking-review-modal", label: "Sign in required to book" });
+      return;
+    }
     if (checkout.value <= checkin.value) {
       checkout.setCustomValidity("Check-out must be after check-in.");
       checkout.reportValidity();

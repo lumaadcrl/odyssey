@@ -15,6 +15,35 @@ const firebaseConfig = {
 };
 
 const hasFirebaseConfig = Object.values(firebaseConfig).every(Boolean);
+const AUTH_SESSION_KEY = "odyssey.auth-session.v1";
+
+function saveBrowserSession(user) {
+    const email = String(user.email || "").trim();
+    if (!email) return;
+    try {
+        localStorage.setItem(AUTH_SESSION_KEY, JSON.stringify({
+            email,
+            displayName: String(user.displayName || email.split("@")[0]),
+            signedInAt: new Date().toISOString()
+        }));
+    } catch (error) {
+        console.warn("Could not save the browser sign-in session:", error);
+    }
+}
+
+function redirectAfterSignIn() {
+    const redirect = new URLSearchParams(window.location.search).get("redirect");
+    if (!redirect) return false;
+    try {
+        const target = new URL(redirect, window.location.origin);
+        if (target.origin !== window.location.origin) return false;
+        window.location.assign(target.pathname + target.search + target.hash);
+        return true;
+    } catch {
+        return false;
+    }
+}
+
 const auth = hasFirebaseConfig
     ? getAuth(getApps().length ? getApps()[0] : initializeApp(firebaseConfig))
     : null;
@@ -119,7 +148,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
             signInWithPopup(auth, provider)
                 .then(({ user }) => {
+                    saveBrowserSession(user);
                     authFeedback.textContent = `Signed in as ${user.displayName || user.email || "your account"}.`;
+                    redirectAfterSignIn();
                 })
                 .catch((error) => {
                     if (error.code === "auth/popup-closed-by-user" || error.code === "auth/cancelled-popup-request") {
@@ -225,11 +256,13 @@ document.addEventListener("DOMContentLoaded", () => {
             const feedback = document.getElementById("signin-feedback");
 
             if (feedback) {
-
-                feedback.textContent = isValid
-                    ? "Your details look good. Connect this form to your authentication backend to sign in."
-                    : "";
-
+                feedback.textContent = "";
+            }
+            if (isValid) {
+                saveBrowserSession({ email, displayName: email.split("@")[0] });
+                if (!redirectAfterSignIn() && feedback) {
+                    feedback.textContent = `Signed in on this browser as ${email}.`;
+                }
             }
 
         });
